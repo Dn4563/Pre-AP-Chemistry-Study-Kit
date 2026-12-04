@@ -1,0 +1,311 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "questions": [
+    {
+     "id": "MB-05-1",
+     "type": "mcq",
+     "topic": "Ch 5: Roman numerals",
+     "stem": "What is the name of Fe₂(SO₄)₃?",
+     "options": [
+      "iron(II) sulfate, since the formula has two iron atoms in each unit",
+      "iron(III) sulfate",
+      "diiron trisulfate",
+      "iron sulfate"
+     ],
+     "ans": 1,
+     "exp": "3 sulfates × 2− = 6−, shared by 2 Fe, so each Fe is 3+.",
+     "why": [
+      "The numeral is the charge, not the count.",
+      "",
+      "No prefixes on ionic names.",
+      "Iron needs its charge shown."
+     ]
+    },
+    {
+     "id": "MB-05-2",
+     "type": "mcq",
+     "topic": "Ch 5: Roman numerals",
+     "stem": "What is the name of Cu₃(PO₄)₂?",
+     "options": [
+      "copper(III) phosphate, since there are three copper atoms in the formula",
+      "tricopper diphosphate",
+      "copper(II) phosphate",
+      "copper(I) phosphate"
+     ],
+     "ans": 2,
+     "exp": "Two phosphates (3− each) = 6−; ÷ 3 Cu = 2+ each.",
+     "why": [
+      "The numeral is the charge, not the count.",
+      "No prefixes on ionic names.",
+      "",
+      "2 × 3− = 6− over 3 Cu = 2+."
+     ]
+    },
+    {
+     "id": "MB-05-3",
+     "type": "mcq",
+     "topic": "Ch 5: Roman numerals",
+     "stem": "What is the name of PbO₂?",
+     "options": [
+      "lead(II) oxide, since lead is a main-group metal with a fixed charge",
+      "lead dioxide",
+      "lead oxide",
+      "lead(IV) oxide"
+     ],
+     "ans": 3,
+     "exp": "Two O²⁻ = 4−, so Pb is 4+.",
+     "why": [
+      "Lead can be 2+ or 4+, and here it's 4+.",
+      "Prefixes are for covalent compounds.",
+      "Lead needs its numeral.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-05-4",
+     "type": "mcq",
+     "topic": "Ch 5: Polyatomic",
+     "stem": "What is the formula of aluminum sulfate?",
+     "options": [
+      "Al₂SO₄₃, writing the extra subscript right after the sulfate's own four oxygens",
+      "Al₃(SO₄)₂",
+      "AlSO₄",
+      "Al₂(SO₄)₃"
+     ],
+     "ans": 3,
+     "exp": "Al³⁺ and SO₄²⁻ cross over: Al₂(SO₄)₃.",
+     "why": [
+      "Use parentheses for more than one polyatomic ion.",
+      "Subscripts are swapped.",
+      "Charges don't balance.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-05-5",
+     "type": "mcq",
+     "topic": "Ch 5: Polyatomic",
+     "stem": "What is the formula of calcium hydroxide?",
+     "options": [
+      "CaOH₂, because the 2 shows that calcium needs two hydroxide groups",
+      "Ca(OH)₂",
+      "CaOH",
+      "Ca₂OH"
+     ],
+     "ans": 1,
+     "exp": "Ca²⁺ needs two OH⁻: wrap the ion in parentheses.",
+     "why": [
+      "Without parentheses the 2 applies only to H.",
+      "",
+      "Charges don't balance.",
+      "Ca²⁺ needs two OH⁻."
+     ]
+    },
+    {
+     "id": "MB-05-6",
+     "type": "mcq",
+     "topic": "Ch 5: Polyatomic",
+     "stem": "What is the name of NaClO?",
+     "options": [
+      "sodium hypochlorite",
+      "sodium chlorite, since the ion has chlorine and oxygen together in it",
+      "sodium perchlorate",
+      "sodium chlorate"
+     ],
+     "ans": 0,
+     "exp": "hypo-…-ite has one fewer oxygen than -ite: ClO⁻.",
+     "why": [
+      "",
+      "Chlorite is ClO₂⁻; one fewer O is hypochlorite.",
+      "That's ClO₄⁻.",
+      "That's ClO₃⁻."
+     ]
+    },
+    {
+     "id": "MB-05-7",
+     "type": "mcq",
+     "topic": "Ch 5: Covalent",
+     "stem": "What is the formula of dinitrogen pentoxide?",
+     "options": [
+      "N₂O₅",
+      "NO₂, after reducing the formula to the lowest whole-number ratio of atoms",
+      "N₅O₂",
+      "N₂O₄"
+     ],
+     "ans": 0,
+     "exp": "Prefixes become subscripts: di- = 2 N, penta- = 5 O.",
+     "why": [
+      "",
+      "Covalent formulas are never reduced.",
+      "Prefixes are swapped.",
+      "Penta- is 5."
+     ]
+    },
+    {
+     "id": "MB-05-8",
+     "type": "mcq",
+     "topic": "Ch 5: Covalent",
+     "stem": "What is the name of CCl₄?",
+     "options": [
+      "monocarbon tetrachloride, putting a prefix on every element in the name",
+      "carbon tetrachloride",
+      "carbon(IV) chloride",
+      "carbon chloride"
+     ],
+     "ans": 1,
+     "exp": "Two nonmetals: prefixes count atoms; skip mono- on the first.",
+     "why": [
+      "No mono- on the first element.",
+      "",
+      "Roman numerals are for ionic metals.",
+      "Covalent names need prefixes."
+     ]
+    },
+    {
+     "id": "MB-05-9",
+     "type": "mcq",
+     "topic": "Ch 5: Acids",
+     "stem": "What is the name of HClO₂(aq)?",
+     "options": [
+      "chlorous acid",
+      "hydrochlorous acid, because the formula begins with hydrogen",
+      "chloric acid",
+      "hypochlorous acid"
+     ],
+     "ans": 0,
+     "exp": "ClO₂⁻ is chlorite; -ite becomes -ous: chlorous acid.",
+     "why": [
+      "",
+      "No hydro- for acids with oxygen.",
+      "That comes from chlorate, ClO₃⁻.",
+      "That comes from ClO⁻."
+     ]
+    },
+    {
+     "id": "MB-05-10",
+     "type": "mcq",
+     "topic": "Ch 5: Acids",
+     "stem": "What is the name of H₂SO₄(aq)?",
+     "options": [
+      "hydrosulfuric acid, since every acid formula starts with hydrogen",
+      "sulfurous acid",
+      "persulfuric acid",
+      "sulfuric acid"
+     ],
+     "ans": 3,
+     "exp": "Sulfate (-ate) becomes -ic: sulfuric acid.",
+     "why": [
+      "Oxyacids never take hydro-.",
+      "That comes from sulfite.",
+      "No per- ion here.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-05-11",
+     "type": "mcq",
+     "topic": "Ch 5: Acids",
+     "stem": "What is the name of HBr(aq)?",
+     "options": [
+      "bromic acid, since bromide follows the same -ate to -ic rule",
+      "hydrobromic acid",
+      "hydrobromous acid",
+      "hydrogen bromate"
+     ],
+     "ans": 1,
+     "exp": "One-element anion: hydro- + root + -ic.",
+     "why": [
+      "Binary acids use hydro- + root + -ic.",
+      "",
+      "Binary acids end in -ic.",
+      "There's no oxygen."
+     ]
+    },
+    {
+     "id": "MB-05-12",
+     "type": "mcq",
+     "topic": "Ch 5: Hydrates",
+     "stem": "What is the name of CuSO₄·5H₂O?",
+     "options": [
+      "copper(II) sulfate pentahydrate",
+      "copper sulfate pentahydrate, since a hydrate doesn't need the metal's charge",
+      "copper(II) sulfate hexahydrate",
+      "copper(II) pentasulfate hydrate"
+     ],
+     "ans": 0,
+     "exp": "Name the compound, then a prefix for the number of waters.",
+     "why": [
+      "",
+      "Copper still needs its numeral.",
+      "Penta- is 5.",
+      "The prefix counts the waters."
+     ]
+    },
+    {
+     "id": "MB-05-13",
+     "type": "mcq",
+     "topic": "Ch 5: Mistakes",
+     "stem": "Which name is written correctly?",
+     "options": [
+      "zinc(II) hydroxide, because zinc is a transition metal that sits in the middle",
+      "dipotassium chromate",
+      "silver bromide",
+      "iron nitrate"
+     ],
+     "ans": 2,
+     "exp": "Silver is always Ag⁺, so AgBr is silver bromide with no numeral.",
+     "why": [
+      "Zinc is always 2+, so no numeral.",
+      "No prefixes on ionic names.",
+      "",
+      "Iron needs its numeral."
+     ]
+    },
+    {
+     "id": "MB-05-14",
+     "type": "mcq",
+     "topic": "Ch 5: Which type",
+     "stem": "NH₄NO₃ has no metal. Which type of compound is it?",
+     "options": [
+      "Type III, because it is made only of nonmetals and should be named with prefixes",
+      "Type I, since ammonium acts like a metal",
+      "Type IV: contains polyatomic ions",
+      "Type V: an acid"
+     ],
+     "ans": 2,
+     "exp": "More than two elements and not an acid: Type IV (ammonium nitrate).",
+     "why": [
+      "It has polyatomic ions, so it's named by its ions.",
+      "It still contains polyatomic ions.",
+      "",
+      "It doesn't start with H."
+     ]
+    },
+    {
+     "id": "MB-05-15",
+     "type": "mcq",
+     "topic": "Ch 5: Formulas",
+     "stem": "Why is N₂O₄ left as it is, while Ca₂O₂ must be written CaO?",
+     "options": [
+      "Covalent formulas are reduced to the lowest ratio, while ionic formulas keep every atom",
+      "N₂O₄ is an acid",
+      "Only ionic formulas are reduced",
+      "CaO is a hydrate"
+     ],
+     "ans": 2,
+     "exp": "Ionic formulas use the lowest ratio; covalent formulas keep the real atom counts.",
+     "why": [
+      "It's the reverse.",
+      "It has no H.",
+      "",
+      "No water attached."
+     ]
+    }
+   ]
+  }
+ ]
+}

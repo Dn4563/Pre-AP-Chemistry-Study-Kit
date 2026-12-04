@@ -1,0 +1,291 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "questions": [
+    {
+     "id": "MB-04-1",
+     "type": "mcq",
+     "topic": "Ch 4: Ions",
+     "stem": "How many protons, neutrons and electrons are in ³²₁₆S²⁻?",
+     "options": [
+      "16 p, 16 n, 14 e, since the 2− charge means two electrons were lost",
+      "16 p, 32 n, 18 e",
+      "16 p, 16 n, 18 e",
+      "18 p, 16 n, 16 e"
+     ],
+     "ans": 2,
+     "exp": "Z = 16 protons; 32 − 16 = 16 neutrons; a 2− ion has 2 extra electrons: 18.",
+     "why": [
+      "A negative ion gained electrons.",
+      "Neutrons = 32 − 16.",
+      "",
+      "The nucleus doesn't change in an ion."
+     ]
+    },
+    {
+     "id": "MB-04-2",
+     "type": "mcq",
+     "topic": "Ch 4: Isotopes",
+     "stem": "⁴⁰₁₈Ar and ⁴⁰₂₀Ca have the same mass number. They are:",
+     "options": [
+      "Isotopes of the same element, because their mass numbers match exactly",
+      "Different elements",
+      "Two ions of one element",
+      "The same element with different charges"
+     ],
+     "ans": 1,
+     "exp": "Only a shared atomic number (Z) means the same element.",
+     "why": [
+      "Isotopes share Z, not A.",
+      "",
+      "Different atomic numbers.",
+      "Z differs."
+     ]
+    },
+    {
+     "id": "MB-04-3",
+     "type": "mcq",
+     "topic": "Ch 4: Atomic mass",
+     "stem": "An element has two isotopes: 20.0% with mass 10.0 amu and 80.0% with mass 11.0 amu. What is its average atomic mass?",
+     "options": [
+      "10.5 amu, the simple average of the two isotope masses",
+      "10.2 amu, from swapping the abundances",
+      "11.0 amu, the more common mass",
+      "10.8 amu"
+     ],
+     "ans": 3,
+     "exp": "0.200 × 10.0 + 0.800 × 11.0 = 2.00 + 8.80 = 10.8 amu.",
+     "why": [
+      "Weight each mass by its abundance.",
+      "The 80% isotope is the heavier one.",
+      "The lighter isotope still counts.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-04-4",
+     "type": "mcq",
+     "topic": "Ch 4: Isotopes",
+     "stem": "Compared with carbon-12, an atom of carbon-14 has:",
+     "options": [
+      "Two more neutrons",
+      "Two more protons, which is why its mass number is two higher",
+      "Two more electrons",
+      "A different atomic number"
+     ],
+     "ans": 0,
+     "exp": "C-12 has 6 neutrons; C-14 has 8.",
+     "why": [
+      "",
+      "Both are carbon: 6 protons.",
+      "Neutral carbon has 6 electrons either way.",
+      "Same element, same Z."
+     ]
+    },
+    {
+     "id": "MB-04-5",
+     "type": "mcq",
+     "topic": "Ch 4: Isotopes",
+     "stem": "Rhenium has atomic number 75. How many neutrons are in Re-187?",
+     "options": [
+      "187, because the number after the name is the count of neutrons in the nucleus",
+      "75",
+      "112",
+      "262"
+     ],
+     "ans": 2,
+     "exp": "187 − 75 = 112 neutrons.",
+     "why": [
+      "That's the mass number: protons + neutrons.",
+      "That's the proton count.",
+      "",
+      "Subtract, don't add."
+     ]
+    },
+    {
+     "id": "MB-04-6",
+     "type": "mcq",
+     "topic": "Ch 4: Ions",
+     "stem": "Barium (Z = 56) is in group 2. How many electrons does its usual ion have?",
+     "options": [
+      "58, because barium gains two electrons to complete its outer shell",
+      "56",
+      "55",
+      "54"
+     ],
+     "ans": 3,
+     "exp": "Ba loses 2 valence electrons: Ba²⁺ has 56 − 2 = 54.",
+     "why": [
+      "Metals lose electrons.",
+      "That's the neutral atom.",
+      "Group 2 loses two, not one.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-04-7",
+     "type": "mcq",
+     "topic": "Ch 4: Ions",
+     "stem": "Phosphorus (Z = 15) is in group 15. Which ion does it form?",
+     "options": [
+      "P³⁺ with 12 electrons, since it gives up three electrons like a metal",
+      "P⁵⁺ with 10 electrons",
+      "P³⁻ with 12 electrons",
+      "P³⁻ with 18 electrons"
+     ],
+     "ans": 3,
+     "exp": "Group 15 nonmetals gain 3 electrons: 15 + 3 = 18.",
+     "why": [
+      "Nonmetals gain electrons.",
+      "It gains 3 rather than losing 5.",
+      "Gaining 3 gives 18.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-04-8",
+     "type": "mcq",
+     "topic": "Ch 4: Ions",
+     "stem": "Why does chlorine form Cl⁻ rather than Cl⁷⁺?",
+     "options": [
+      "Gaining 1 electron completes its octet",
+      "Chlorine is a metal, so it loses electrons from its outer shell to become stable",
+      "Its nucleus gains a proton",
+      "It is a noble gas"
+     ],
+     "ans": 0,
+     "exp": "Halogens have 7 valence electrons; gaining one completes the octet.",
+     "why": [
+      "",
+      "Chlorine is a nonmetal, right of the staircase.",
+      "Ions change electrons, not the nucleus.",
+      "Chlorine is a halogen."
+     ]
+    },
+    {
+     "id": "MB-04-9",
+     "type": "mcq",
+     "topic": "Ch 4: Ions",
+     "stem": "Neon rarely forms ions. The BEST explanation is that:",
+     "options": [
+      "Its valence shell is already full",
+      "Its nucleus has no neutrons, so electrons can't be added or removed",
+      "It is a metal",
+      "It has only one electron"
+     ],
+     "ans": 0,
+     "exp": "Group 18 already has a complete valence shell.",
+     "why": [
+      "",
+      "Neon has neutrons; the reason is its full shell.",
+      "It's a noble gas.",
+      "Neon has 10."
+     ]
+    },
+    {
+     "id": "MB-04-10",
+     "type": "mcq",
+     "topic": "Ch 4: Formulas",
+     "stem": "Aluminum (group 13) bonds with sulfur (group 16). What is the formula?",
+     "options": [
+      "AlS, because one aluminum atom always pairs with one sulfur atom",
+      "Al₃S₂",
+      "Al₂S₃",
+      "AlS₃"
+     ],
+     "ans": 2,
+     "exp": "Al³⁺ and S²⁻ cross over: Al₂S₃ (+6 and −6).",
+     "why": [
+      "Charges must add to zero: +3 and −2.",
+      "Subscripts are swapped.",
+      "",
+      "Charges don't balance."
+     ]
+    },
+    {
+     "id": "MB-04-11",
+     "type": "mcq",
+     "topic": "Ch 4: Formulas",
+     "stem": "A white solid melts at a high temperature and conducts electricity only when dissolved in water. It is MOST likely:",
+     "options": [
+      "A covalent compound of two nonmetals sharing their electrons",
+      "An ionic compound",
+      "A metal element",
+      "A mixture of two gases"
+     ],
+     "ans": 1,
+     "exp": "Ionic compounds are brittle with high melting points and conduct only when melted or dissolved.",
+     "why": [
+      "Ionic compounds have high melting points and conduct when dissolved.",
+      "",
+      "Metals conduct as solids.",
+      "It's a solid."
+     ]
+    },
+    {
+     "id": "MB-04-12",
+     "type": "mcq",
+     "topic": "Ch 4: Moles",
+     "stem": "MgCl₂ has a molar mass of 95.21 g/mol. How many moles of chlorine atoms are in 190.42 g of MgCl₂?",
+     "options": [
+      "4.000 mol",
+      "2.000 mol, the number of moles of MgCl₂ in the sample",
+      "1.000 mol",
+      "8.000 mol"
+     ],
+     "ans": 0,
+     "exp": "190.42 ÷ 95.21 = 2.000 mol MgCl₂; × 2 Cl = 4.000 mol Cl.",
+     "why": [
+      "",
+      "Multiply by the subscript 2 for Cl.",
+      "190.42 ÷ 95.21 = 2, not 1.",
+      "Multiply by 2 only once."
+     ]
+    },
+    {
+     "id": "MB-04-13",
+     "type": "mcq",
+     "topic": "Ch 4: Moles",
+     "stem": "How many chlorine atoms are in 0.500 mol of CCl₄?",
+     "options": [
+      "3.01 × 10²³, from multiplying 0.500 mol by Avogadro's number",
+      "1.20 × 10²⁴",
+      "2.41 × 10²⁴",
+      "6.02 × 10²³"
+     ],
+     "ans": 1,
+     "exp": "0.500 mol × 4 = 2.00 mol Cl; × 6.022 × 10²³ = 1.20 × 10²⁴ atoms.",
+     "why": [
+      "That counts molecules; each has 4 Cl.",
+      "",
+      "That's 4 mol of Cl, not 2.",
+      "That's one mole of particles."
+     ]
+    },
+    {
+     "id": "MB-04-14",
+     "type": "mcq",
+     "topic": "Ch 4: Molar mass",
+     "stem": "How many atoms of each element are in one formula unit of Ca(CN)₂?",
+     "options": [
+      "1 Ca, 1 C, 2 N, because the subscript applies only to the last symbol",
+      "1 Ca, 2 C, 2 N",
+      "2 Ca, 2 C, 2 N",
+      "1 Ca, 2 C, 1 N"
+     ],
+     "ans": 1,
+     "exp": "A subscript after a bracketed group multiplies everything inside it.",
+     "why": [
+      "The subscript after parentheses multiplies everything inside.",
+      "",
+      "The 2 doesn't reach Ca.",
+      "N is inside the parentheses too."
+     ]
+    }
+   ]
+  }
+ ]
+}
