@@ -65,16 +65,18 @@ function resHTML(group) {
       const q = x.sec.byId[id],
         s = x.sec.st[id],
         f0 = frac(q, s),
-        f = f0 === null ? 0 : f0;
-      tot++;
+        /* An AAQ or EBQ counts its real points (7), like the section score; everything else counts 1. */
+        w = q.type === "wfr" ? q.parts.reduce((m, p) => m + (p.max || 1), 0) : 1,
+        f = f0 === null ? 0 : f0 * w;
+      tot += w;
       ok += f;
       if (f0 !== null) done++;
       const T = (byType[TYPE_NAME[q.type]] = byType[TYPE_NAME[q.type]] || { ok: 0, tot: 0, n: 0 });
-      T.tot++;
+      T.tot += w;
       T.ok += f;
       if (f0 !== null) T.n++;
       const P = (byTopic[topicOf(q)] = byTopic[topicOf(q)] || { ok: 0, tot: 0, bad: 0, none: 0 });
-      P.tot++;
+      P.tot += w;
       P.ok += f;
       if (f0 === null) P.none++;
       else if (f0 < 1) P.bad++;
