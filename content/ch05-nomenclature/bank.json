@@ -11,7 +11,7 @@
      "topic": "Ch 5: Roman numerals",
      "stem": "What is the name of Fe₂(SO₄)₃?",
      "options": [
-      "iron(II) sulfate, since the formula has two iron atoms in each unit",
+      "iron(II) trisulfate",
       "iron(III) sulfate",
       "diiron trisulfate",
       "iron sulfate"
@@ -31,7 +31,7 @@
      "topic": "Ch 5: Roman numerals",
      "stem": "What is the name of Cu₃(PO₄)₂?",
      "options": [
-      "copper(III) phosphate, since there are three copper atoms in the formula",
+      "copper(III) phosphate",
       "tricopper diphosphate",
       "copper(II) phosphate",
       "copper(I) phosphate"
@@ -51,7 +51,7 @@
      "topic": "Ch 5: Roman numerals",
      "stem": "What is the name of PbO₂?",
      "options": [
-      "lead(II) oxide, since lead is a main-group metal with a fixed charge",
+      "lead(II) dioxide",
       "lead dioxide",
       "lead oxide",
       "lead(IV) oxide"
@@ -71,7 +71,7 @@
      "topic": "Ch 5: Polyatomic",
      "stem": "What is the formula of aluminum sulfate?",
      "options": [
-      "Al₂SO₄₃, writing the extra subscript right after the sulfate's own four oxygens",
+      "Al₂(SO₄)₃·H₂O",
       "Al₃(SO₄)₂",
       "AlSO₄",
       "Al₂(SO₄)₃"
@@ -79,7 +79,7 @@
      "ans": 3,
      "exp": "Al³⁺ and SO₄²⁻ cross over: Al₂(SO₄)₃.",
      "why": [
-      "Use parentheses for more than one polyatomic ion.",
+      "Aluminum sulfate isn't a hydrate; use parentheses for more than one sulfate.",
       "Subscripts are swapped.",
       "Charges don't balance.",
       ""
@@ -91,17 +91,17 @@
      "topic": "Ch 5: Polyatomic",
      "stem": "What is the formula of calcium hydroxide?",
      "options": [
-      "CaOH₂, because the 2 shows that calcium needs two hydroxide groups",
+      "Ca(H₂O)₂",
       "Ca(OH)₂",
-      "CaOH",
+      "CaOH₂",
       "Ca₂OH"
      ],
      "ans": 1,
      "exp": "Ca²⁺ needs two OH⁻: wrap the ion in parentheses.",
      "why": [
-      "Without parentheses the 2 applies only to H.",
+      "That's water (H₂O), not hydroxide (OH⁻).",
       "",
-      "Charges don't balance.",
+      "Without parentheses the 2 applies only to H.",
       "Ca²⁺ needs two OH⁻."
      ]
     },
@@ -112,7 +112,7 @@
      "stem": "What is the name of NaClO?",
      "options": [
       "sodium hypochlorite",
-      "sodium chlorite, since the ion has chlorine and oxygen together in it",
+      "sodium chlorine oxide",
       "sodium perchlorate",
       "sodium chlorate"
      ],
@@ -120,7 +120,7 @@
      "exp": "hypo-…-ite has one fewer oxygen than -ite: ClO⁻.",
      "why": [
       "",
-      "Chlorite is ClO₂⁻; one fewer O is hypochlorite.",
+      "Ionic names use the ion's name: ClO⁻ is hypochlorite.",
       "That's ClO₄⁻.",
       "That's ClO₃⁻."
      ]
@@ -132,7 +132,7 @@
      "stem": "What is the formula of dinitrogen pentoxide?",
      "options": [
       "N₂O₅",
-      "NO₂, after reducing the formula to the lowest whole-number ratio of atoms",
+      "NO₂ (reduced)",
       "N₅O₂",
       "N₂O₄"
      ],
@@ -151,7 +151,7 @@
      "topic": "Ch 5: Covalent",
      "stem": "What is the name of CCl₄?",
      "options": [
-      "monocarbon tetrachloride, putting a prefix on every element in the name",
+      "monocarbon tetrachloride",
       "carbon tetrachloride",
       "carbon(IV) chloride",
       "carbon chloride"
@@ -172,7 +172,7 @@
      "stem": "What is the name of HClO₂(aq)?",
      "options": [
       "chlorous acid",
-      "hydrochlorous acid, because the formula begins with hydrogen",
+      "hydrochlorous acid",
       "chloric acid",
       "hypochlorous acid"
      ],
@@ -191,7 +191,7 @@
      "topic": "Ch 5: Acids",
      "stem": "What is the name of H₂SO₄(aq)?",
      "options": [
-      "hydrosulfuric acid, since every acid formula starts with hydrogen",
+      "hydrosulfuric acid",
       "sulfurous acid",
       "persulfuric acid",
       "sulfuric acid"
@@ -211,7 +211,7 @@
      "topic": "Ch 5: Acids",
      "stem": "What is the name of HBr(aq)?",
      "options": [
-      "bromic acid, since bromide follows the same -ate to -ic rule",
+      "bromic acid",
       "hydrobromic acid",
       "hydrobromous acid",
       "hydrogen bromate"
@@ -232,8 +232,8 @@
      "stem": "What is the name of CuSO₄·5H₂O?",
      "options": [
       "copper(II) sulfate pentahydrate",
-      "copper sulfate pentahydrate, since a hydrate doesn't need the metal's charge",
-      "copper(II) sulfate hexahydrate",
+      "copper sulfate pentahydrate",
+      "copper(II) sulfate with five hydrates",
       "copper(II) pentasulfate hydrate"
      ],
      "ans": 0,
@@ -241,7 +241,7 @@
      "why": [
       "",
       "Copper still needs its numeral.",
-      "Penta- is 5.",
+      "Name the waters with a prefix: pentahydrate.",
       "The prefix counts the waters."
      ]
     },
@@ -251,7 +251,7 @@
      "topic": "Ch 5: Mistakes",
      "stem": "Which name is written correctly?",
      "options": [
-      "zinc(II) hydroxide, because zinc is a transition metal that sits in the middle",
+      "zinc(II) hydroxide",
       "dipotassium chromate",
       "silver bromide",
       "iron nitrate"
@@ -271,7 +271,7 @@
      "topic": "Ch 5: Which type",
      "stem": "NH₄NO₃ has no metal. Which type of compound is it?",
      "options": [
-      "Type III, because it is made only of nonmetals and should be named with prefixes",
+      "Type III: named with prefixes",
       "Type I, since ammonium acts like a metal",
       "Type IV: contains polyatomic ions",
       "Type V: an acid"
@@ -291,7 +291,7 @@
      "topic": "Ch 5: Formulas",
      "stem": "Why is N₂O₄ left as it is, while Ca₂O₂ must be written CaO?",
      "options": [
-      "Covalent formulas are reduced to the lowest ratio, while ionic formulas keep every atom",
+      "Covalent formulas are reduced instead",
       "N₂O₄ is an acid",
       "Only ionic formulas are reduced",
       "CaO is a hydrate"

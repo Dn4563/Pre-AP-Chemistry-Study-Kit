@@ -11,7 +11,7 @@
      "topic": "Ch 4: Ions",
      "stem": "How many protons, neutrons and electrons are in ³²₁₆S²⁻?",
      "options": [
-      "16 p, 16 n, 14 e, since the 2− charge means two electrons were lost",
+      "16 p, 16 n, 14 e (2 lost)",
       "16 p, 32 n, 18 e",
       "16 p, 16 n, 18 e",
       "18 p, 16 n, 16 e"
@@ -31,10 +31,10 @@
      "topic": "Ch 4: Isotopes",
      "stem": "⁴⁰₁₈Ar and ⁴⁰₂₀Ca have the same mass number. They are:",
      "options": [
-      "Isotopes of the same element, because their mass numbers match exactly",
+      "Isotopes of the same element",
       "Different elements",
       "Two ions of one element",
-      "The same element with different charges"
+      "One element with two charges"
      ],
      "ans": 1,
      "exp": "Only a shared atomic number (Z) means the same element.",
@@ -52,8 +52,8 @@
      "stem": "An element has two isotopes: 20.0% with mass 10.0 amu and 80.0% with mass 11.0 amu. What is its average atomic mass?",
      "options": [
       "10.50 amu",
-      "10.2 amu, from swapping the abundances",
-      "11.0 amu, the more common mass",
+      "10.2 amu",
+      "11.0 amu",
       "10.8 amu"
      ],
      "ans": 3,
@@ -72,7 +72,7 @@
      "stem": "Compared with carbon-12, an atom of carbon-14 has:",
      "options": [
       "Two more neutrons",
-      "Two more protons, which is why its mass number is two higher",
+      "Two more protons",
       "Two more electrons",
       "A different atomic number"
      ],
@@ -131,7 +131,7 @@
      "topic": "Ch 4: Ions",
      "stem": "Phosphorus (Z = 15) is in group 15. Which ion does it form?",
      "options": [
-      "P³⁺ with 12 electrons, since it gives up three electrons like a metal",
+      "P³⁺ with only 12 electrons",
       "P⁵⁺ with 10 electrons",
       "P³⁻ with 12 electrons",
       "P³⁻ with 18 electrons"
@@ -152,7 +152,7 @@
      "stem": "Why does chlorine form Cl⁻ rather than Cl⁷⁺?",
      "options": [
       "Gaining 1 electron completes its octet",
-      "Chlorine is a metal, so it loses electrons from its outer shell to become stable",
+      "Chlorine is a metal, so it loses electrons",
       "Its nucleus gains a proton",
       "It is a noble gas"
      ],
@@ -172,7 +172,7 @@
      "stem": "Neon rarely forms ions. The BEST explanation is that:",
      "options": [
       "Its valence shell is already full",
-      "Its nucleus has no neutrons, so electrons can't be added or removed",
+      "Its nucleus has no neutrons to change",
       "It is a metal",
       "It has only one electron"
      ],
@@ -191,7 +191,7 @@
      "topic": "Ch 4: Formulas",
      "stem": "Aluminum (group 13) bonds with sulfur (group 16). What is the formula?",
      "options": [
-      "AlS, because one aluminum atom always pairs with one sulfur atom",
+      "AlS, one to one",
       "Al₃S₂",
       "Al₂S₃",
       "AlS₃"
@@ -211,7 +211,7 @@
      "topic": "Ch 4: Formulas",
      "stem": "A white solid melts at a high temperature and conducts electricity only when dissolved in water. It is MOST likely:",
      "options": [
-      "A covalent compound of two nonmetals sharing their electrons",
+      "A covalent compound",
       "An ionic compound",
       "A metal element",
       "A mixture of two gases"
@@ -271,7 +271,7 @@
      "topic": "Ch 4: Molar mass",
      "stem": "How many atoms of each element are in one formula unit of Ca(CN)₂?",
      "options": [
-      "1 Ca, 1 C, 2 N, because the subscript applies only to the last symbol",
+      "1 Ca, 1 C and 2 N",
       "1 Ca, 2 C, 2 N",
       "2 Ca, 2 C, 2 N",
       "1 Ca, 2 C, 1 N"
