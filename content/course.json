@@ -6,7 +6,15 @@
   "accent": "#2C5AA0",
   "accentDark": "#86AEEF",
   "examTab": "Full exam",
-  "midterm": {"date": "2026-12-17", "time": "8–10 A.M.", "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)", "mins": 120, "mc": 40, "verify": "Date and time: school schedule (Science day). Format and units not known yet; mock is a 40-question placeholder."},
+  "midterm": {
+    "date": "2026-12-17",
+    "time": "8–10 A.M.",
+    "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)",
+    "mins": 120,
+    "mc": 40,
+    "verify": "Date and time: school schedule (Science day). Units from David (Dec 4): Chapters 1–7; the kit has 3–5. Format not known; mock is a 40-question placeholder.",
+    "note": "It covers Chapters 1 to 7. This kit has Chapters 3, 4 and 5 so far; Chapters 1, 2, 6 and 7 come when their notes are added."
+  },
   "units": [
     {
       "id": "ch03",
