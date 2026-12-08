@@ -1,0 +1,181 @@
+{
+ "flows": [
+  {
+   "id": "F1",
+   "title": "Balancing an equation",
+   "deck": 1,
+   "steps": [
+    "Write correct formulas (diatomic elements as X₂)",
+    "Count atoms of each element on both sides",
+    "Change coefficients only, one element at a time (save H and O, or O₂, for last)",
+    "Treat a polyatomic ion that appears on both sides as one unit",
+    "Check every element; reduce to the lowest whole numbers"
+   ]
+  },
+  {
+   "id": "F2",
+   "title": "Predicting products",
+   "deck": 3,
+   "steps": [
+    "Classify: one reactant → decomposition; two elements → synthesis; element + compound → single displacement; two compounds → double displacement; fuel + O₂ → combustion",
+    "Single displacement: is the free element higher on the activity series? If not, NR",
+    "Double displacement: swap partners; NR unless a precipitate, water or gas forms",
+    "Write product formulas from ion charges (crisscross)",
+    "Balance"
+   ]
+  },
+  {
+   "id": "F3",
+   "title": "Mole problems",
+   "deck": 4,
+   "steps": [
+    "Balance the equation",
+    "Moles given × (coefficient wanted ÷ coefficient given) = moles wanted",
+    "Molecules wanted = moles wanted × 6.022 × 10²³",
+    "Given molecules? Divide by 6.022 × 10²³ first"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "The five reaction types (midterm guide)",
+   "deck": 2,
+   "rows": [
+    [
+     "Type",
+     "Pattern",
+     "Example"
+    ],
+    [
+     "Synthesis",
+     "A + X → AX",
+     "2Mg + O₂ → 2MgO"
+    ],
+    [
+     "Decomposition",
+     "AX → A + X",
+     "2HgO → 2Hg + O₂"
+    ],
+    [
+     "Single displacement",
+     "A + BX → AX + B; Y + AX → AY + X",
+     "Zn + CuSO₄ → ZnSO₄ + Cu"
+    ],
+    [
+     "Double displacement",
+     "AX + BY → AY + BX",
+     "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl"
+    ],
+    [
+     "Combustion",
+     "CₓHᵧ(OH) + O₂ → CO₂ + H₂O",
+     "CH₄ + 2O₂ → CO₂ + 2H₂O"
+    ]
+   ]
+  },
+  {
+   "title": "Activity series of metals (your Activity Series worksheet)",
+   "deck": 3,
+   "rows": [
+    [
+     "Rank",
+     "Metals",
+     "Notes"
+    ],
+    [
+     "Most active",
+     "Li, Rb, K, Cs, Ba, Sr, Ca, Na",
+     "Replace H from cold water and acids"
+    ],
+    [
+     "",
+     "Mg, Al, Ti, Mn, Zn, Cr, Fe, Co, Ni, Sn, Pb",
+     "Replace H from acids only"
+    ],
+    [
+     "",
+     "H",
+     "Hydrogen"
+    ],
+    [
+     "Least active",
+     "Cu, Hg, Ag, Pt, Au",
+     "Don't replace H"
+    ]
+   ]
+  },
+  {
+   "title": "Halogens",
+   "deck": 3,
+   "rows": [
+    [
+     "Most active → least"
+    ],
+    [
+     "F₂ > Cl₂ > Br₂ > I₂"
+    ]
+   ]
+  },
+  {
+   "title": "Decomposition patterns",
+   "deck": 2,
+   "rows": [
+    [
+     "Compound",
+     "Breaks into"
+    ],
+    [
+     "Binary compound",
+     "Its two elements"
+    ],
+    [
+     "Metal carbonate",
+     "Metal oxide + CO₂"
+    ],
+    [
+     "Metal chlorate",
+     "Metal chloride + O₂"
+    ],
+    [
+     "Metal hydroxide",
+     "Metal oxide + H₂O"
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Equation basics",
+   "kind": "list",
+   "items": [
+    "Reactants → products; → reads \"yields\"",
+    "(s) solid, (l) liquid, (g) gas, (aq) dissolved in water",
+    "Balance with coefficients, never subscripts; lowest whole numbers",
+    "Diatomic: H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂",
+    "Conservation of mass: mass of reactants = mass of products"
+   ]
+  },
+  {
+   "title": "Predicting",
+   "kind": "list",
+   "items": [
+    "Metal replaces any metal below it; else NR",
+    "Metals above H + acid → salt + H₂",
+    "Li, K, Ba, Sr, Ca, Na + cold water → hydroxide + H₂",
+    "Halogens: F₂ > Cl₂ > Br₂ > I₂",
+    "Double displacement needs a precipitate, water or gas; H₂CO₃ → CO₂ + H₂O",
+    "Metal oxide + water → base; nonmetal oxide + water → acid",
+    "Combustion → CO₂ + H₂O; balance C, H, then O"
+   ]
+  },
+  {
+   "title": "Moles",
+   "kind": "list",
+   "items": [
+    "1 mol = 6.022 × 10²³ particles",
+    "Mole ratio = coefficient wanted / coefficient given",
+    "mol → molecules: × 6.022 × 10²³; molecules → mol: ÷"
+   ]
+  }
+ ]
+}

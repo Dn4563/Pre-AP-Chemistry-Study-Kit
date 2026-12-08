@@ -1,0 +1,870 @@
+{
+ "sections": [
+  {
+   "name": "MCQ: equations and types",
+   "mode": "practice",
+   "tips": [
+    "Classify first: how many reactants and products, and are they elements or compounds?",
+    "Single displacement: check the activity series before writing products. Double displacement: look for a solid, water or gas.",
+    "Balance with coefficients only; write all coefficients including 1s when the question asks for them."
+   ],
+   "questions": [
+    {
+     "id": "A1",
+     "type": "mcq",
+     "topic": "Balancing",
+     "stem": "When Fe₃O₄ + Al → Al₂O₃ + Fe is balanced in lowest terms, what is the coefficient of Fe?",
+     "options": [
+      "3, because there are three iron atoms on the left side",
+      "4",
+      "8",
+      "9"
+     ],
+     "ans": 3,
+     "exp": "3Fe₃O₄ + 8Al → 4Al₂O₃ + 9Fe.",
+     "why": [
+      "Fe₃O₄ needs a coefficient of 3 first.",
+      "That's O in one Fe₃O₄.",
+      "That's Al.",
+      ""
+     ]
+    },
+    {
+     "id": "A2",
+     "type": "mcq",
+     "topic": "Balancing",
+     "stem": "Which is the correctly balanced combustion of propane?",
+     "options": [
+      "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+      "C₃H₈ + O₂ → CO₂ + H₂O, since every element appears on both sides",
+      "C₃H₈ + 3O₂ → 3CO₂ + 4H₂O",
+      "C₃H₈ + 5O₂ → 3CO₂ + 8H₂O"
+     ],
+     "ans": 0,
+     "exp": "C first (3), then H (4 H₂O), then O: 6 + 4 = 10 → 5 O₂.",
+     "why": [
+      "",
+      "Not balanced.",
+      "O: 6 vs 10.",
+      "H: 8 vs 16."
+     ]
+    },
+    {
+     "id": "A3",
+     "type": "mcq",
+     "topic": "Reaction types",
+     "stem": "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O is which type?",
+     "options": [
+      "Synthesis, because oxygen is combined with another substance",
+      "Decomposition",
+      "Combustion",
+      "Single displacement"
+     ],
+     "ans": 2,
+     "exp": "Hydrocarbon + O₂ → CO₂ + H₂O.",
+     "why": [
+      "Products are CO₂ and H₂O: combustion.",
+      "Two reactants.",
+      "",
+      "No free element swaps in."
+     ]
+    },
+    {
+     "id": "A4",
+     "type": "mcq",
+     "topic": "Reaction types",
+     "stem": "Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃ is which type?",
+     "options": [
+      "Single displacement, because iodine replaces the nitrate",
+      "Double displacement",
+      "Synthesis",
+      "Decomposition"
+     ],
+     "ans": 1,
+     "exp": "AX + BY → AY + BX.",
+     "why": [
+      "Two compounds swap partners.",
+      "",
+      "Two products.",
+      "Two reactants."
+     ]
+    },
+    {
+     "id": "A5",
+     "type": "mcq",
+     "topic": "Predicting products",
+     "stem": "Which reaction will NOT happen?",
+     "options": [
+      "Fe + CuSO₄ → Cu + FeSO₄, because iron is the cheaper of the two metals",
+      "Zn + 2HCl → ZnCl₂ + H₂",
+      "Cu + FeSO₄ → Fe + CuSO₄",
+      "Cl₂ + 2KI → 2KCl + I₂"
+     ],
+     "ans": 2,
+     "exp": "Cu is below Fe, so it can't replace it.",
+     "why": [
+      "Fe is above Cu, so this one happens.",
+      "Zn is above H.",
+      "",
+      "Cl₂ is above I₂."
+     ]
+    },
+    {
+     "id": "A6",
+     "type": "mcq",
+     "topic": "Predicting products",
+     "stem": "Aluminum is placed in silver nitrate. Which balanced equation is right?",
+     "options": [
+      "Al + AgNO₃ → AlNO₃ + Ag, since one atom swaps for one atom",
+      "Al + 3AgNO₃ → Al(NO₃)₃ + 3Ag",
+      "Ag + AlNO₃ → AgNO₃ + Al",
+      "NR"
+     ],
+     "ans": 1,
+     "exp": "Al³⁺ needs three NO₃⁻; three Ag form.",
+     "why": [
+      "Al is 3+: Al(NO₃)₃.",
+      "",
+      "Backward.",
+      "Al is above Ag."
+     ]
+    },
+    {
+     "id": "A7",
+     "type": "mcq",
+     "topic": "Conservation of mass",
+     "stem": "Why must equations be balanced?",
+     "options": [
+      "Coefficients always need to add up to the same total on both sides",
+      "To make products heavier",
+      "To show the speed",
+      "Atoms are neither created nor destroyed"
+     ],
+     "ans": 3,
+     "exp": "Conservation of mass: same atoms on both sides.",
+     "why": [
+      "Atoms balance, not coefficient sums.",
+      "Mass stays the same.",
+      "Equations don't show speed.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MCQ: activity series and moles",
+   "mode": "practice",
+   "tips": [
+    "Classify first: how many reactants and products, and are they elements or compounds?",
+    "Single displacement: check the activity series before writing products. Double displacement: look for a solid, water or gas.",
+    "Balance with coefficients only; write all coefficients including 1s when the question asks for them."
+   ],
+   "questions": [
+    {
+     "id": "B1",
+     "type": "mcq",
+     "topic": "Activity series",
+     "stem": "Metal X replaces copper from CuSO₄ but not zinc from ZnSO₄. Where is X?",
+     "options": [
+      "Between zinc and copper",
+      "Above zinc, because it was able to react with copper sulfate",
+      "Below copper",
+      "Below hydrogen and copper"
+     ],
+     "ans": 0,
+     "exp": "It's above Cu but below Zn.",
+     "why": [
+      "",
+      "Then it would replace zinc too.",
+      "Then it couldn't replace copper.",
+      "It replaced copper."
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "mcq",
+     "topic": "Activity series",
+     "stem": "Lithium is dropped into NaCl solution. What happens first?",
+     "options": [
+      "Li reacts with the water, making LiOH and H₂",
+      "Li replaces Na and solid sodium metal sinks to the bottom",
+      "Nothing; Li is below Na",
+      "Chlorine gas forms"
+     ],
+     "ans": 0,
+     "exp": "Very active metals react with cold water: 2Li + 2H₂O → 2LiOH + H₂.",
+     "why": [
+      "",
+      "Li reacts with water first; Na can't exist in water.",
+      "Li is above Na.",
+      "Li doesn't displace Cl."
+     ]
+    },
+    {
+     "id": "B3",
+     "type": "mcq",
+     "topic": "Moles",
+     "stem": "N₂ + 3F₂ → 2NF₃. How many moles of NF₃ form from 2.5 mol N₂?",
+     "options": [
+      "7.5 mol, because three fluorine molecules react with each nitrogen",
+      "5.0 mol",
+      "1.25 mol",
+      "2.5 mol"
+     ],
+     "ans": 1,
+     "exp": "2.5 × 2/1 = 5.0 mol NF₃.",
+     "why": [
+      "Use NF₃'s coefficient, 2.",
+      "",
+      "Ratio flipped.",
+      "Ratio isn't 1:1."
+     ]
+    },
+    {
+     "id": "B4",
+     "type": "mcq",
+     "topic": "Moles",
+     "stem": "2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O. How many mol O₂ react with 0.40 mol C₄H₁₀?",
+     "options": [
+      "5.2 mol, because 13 oxygen molecules react with each butane",
+      "0.062 mol",
+      "2.6 mol",
+      "1.6 mol"
+     ],
+     "ans": 2,
+     "exp": "0.40 × 13/2 = 2.6 mol O₂.",
+     "why": [
+      "Ratio is 13/2, not 13/1.",
+      "Ratio flipped.",
+      "",
+      "That's for CO₂."
+     ]
+    },
+    {
+     "id": "B5",
+     "type": "mcq",
+     "topic": "Moles",
+     "stem": "2H₂ + O₂ → 2H₂O. How many water molecules form from 1.5 mol H₂?",
+     "options": [
+      "1.8 × 10²⁴, because two water molecules form from each H₂",
+      "1.5",
+      "4.5 × 10²³",
+      "9.0 × 10²³"
+     ],
+     "ans": 3,
+     "exp": "1.5 mol H₂ → 1.5 mol H₂O × 6.022 × 10²³ = 9.0 × 10²³.",
+     "why": [
+      "Ratio is 2:2 = 1:1.",
+      "That's moles.",
+      "Ratio isn't ½.",
+      ""
+     ]
+    },
+    {
+     "id": "B6",
+     "type": "mcq",
+     "topic": "Moles",
+     "stem": "HBr + KHCO₃ → H₂O + KBr + CO₂. How many CO₂ molecules form from 0.25 mol HBr?",
+     "options": [
+      "6.0 × 10²³, since each mole of acid makes one mole of gas",
+      "0.25",
+      "1.5 × 10²³",
+      "4.2 × 10⁻²⁵"
+     ],
+     "ans": 2,
+     "exp": "1:1 ratio: 0.25 mol × 6.022 × 10²³ = 1.5 × 10²³.",
+     "why": [
+      "0.25 mol, not 1 mol.",
+      "That's moles.",
+      "",
+      "Divided instead of multiplied."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Which type is it?",
+   "mode": "practice",
+   "tips": [],
+   "questions": [
+    {
+     "id": "L1",
+     "type": "label",
+     "topic": "Reaction types",
+     "stem": "Classify each reaction.",
+     "labels": [
+      "Synthesis",
+      "Decomposition",
+      "Single displacement",
+      "Double displacement",
+      "Combustion"
+     ],
+     "items": [
+      {
+       "t": "CaO + CO₂ → CaCO₃",
+       "ans": 0,
+       "exp": "Two combine into one."
+      },
+      {
+       "t": "NH₄NO₃ → N₂O + 2H₂O",
+       "ans": 1,
+       "exp": "One breaks apart."
+      },
+      {
+       "t": "Cl₂ + 2NaBr → 2NaCl + Br₂",
+       "ans": 2,
+       "exp": "An element swaps in."
+      },
+      {
+       "t": "H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O",
+       "ans": 3,
+       "exp": "Partners swap."
+      },
+      {
+       "t": "C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O",
+       "ans": 4,
+       "exp": "Hydrocarbon burns."
+      },
+      {
+       "t": "PCl₃ + Cl₂ → PCl₅",
+       "ans": 0,
+       "exp": "Two combine."
+      },
+      {
+       "t": "2Al + 3CuCl₂ → 2AlCl₃ + 3Cu",
+       "ans": 2,
+       "exp": "Al replaces Cu."
+      },
+      {
+       "t": "Ca(OH)₂ → CaO + H₂O",
+       "ans": 1,
+       "exp": "Hydroxide breaks apart."
+      }
+     ]
+    },
+    {
+     "id": "L2",
+     "type": "label",
+     "topic": "Predicting products",
+     "stem": "Will each single displacement happen? Use the activity series.",
+     "labels": [
+      "Reaction",
+      "No reaction"
+     ],
+     "items": [
+      {
+       "t": "Zn + Pb(NO₃)₂",
+       "ans": 0,
+       "exp": "Zn is above Pb."
+      },
+      {
+       "t": "Cu + MgCl₂",
+       "ans": 1,
+       "exp": "Cu is below Mg."
+      },
+      {
+       "t": "Fe + 2HCl",
+       "ans": 0,
+       "exp": "Fe is above H."
+      },
+      {
+       "t": "Ag + HCl",
+       "ans": 1,
+       "exp": "Ag is below H."
+      },
+      {
+       "t": "Cl₂ + 2KBr",
+       "ans": 0,
+       "exp": "Cl₂ is above Br₂."
+      },
+      {
+       "t": "I₂ + 2NaCl",
+       "ans": 1,
+       "exp": "I₂ is below Cl₂."
+      },
+      {
+       "t": "Ca + 2H₂O",
+       "ans": 0,
+       "exp": "Ca reacts with cold water."
+      },
+      {
+       "t": "Ni + KCl",
+       "ans": 1,
+       "exp": "Ni is below K."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Typed: balance it",
+   "mode": "practice",
+   "tips": [
+    "Type the coefficients in order, separated by commas, including 1s (for example 2,1,2)."
+   ],
+   "questions": [
+    {
+     "id": "D1",
+     "type": "frq",
+     "topic": "Balancing",
+     "title": "Balance these",
+     "stem": "Give every coefficient in order.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "__Na + __Cl₂ → __NaCl",
+       "model": "2, 1, 2",
+       "accept": [
+        "2,1,2",
+        "2, 1, 2",
+        "2 1 2"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "__Fe + __O₂ → __Fe₂O₃",
+       "model": "4, 3, 2",
+       "accept": [
+        "4,3,2",
+        "4, 3, 2",
+        "4 3 2"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "__Al + __HCl → __AlCl₃ + __H₂",
+       "model": "2, 6, 2, 3",
+       "accept": [
+        "2,6,2,3",
+        "2, 6, 2, 3",
+        "2 6 2 3"
+       ]
+      },
+      {
+       "k": "d",
+       "prompt": "__N₂ + __H₂ → __NH₃",
+       "model": "1, 3, 2",
+       "accept": [
+        "1,3,2",
+        "1, 3, 2",
+        "1 3 2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "type": "frq",
+     "topic": "Balancing",
+     "title": "Balance these",
+     "stem": "Give every coefficient in order.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "__CaCl₂ + __Na₃PO₄ → __Ca₃(PO₄)₂ + __NaCl",
+       "model": "3, 2, 1, 6",
+       "accept": [
+        "3,2,1,6",
+        "3, 2, 1, 6",
+        "3 2 1 6"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "__C₄H₁₀ + __O₂ → __CO₂ + __H₂O",
+       "model": "2, 13, 8, 10",
+       "accept": [
+        "2,13,8,10",
+        "2, 13, 8, 10",
+        "2 13 8 10"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "__C₂H₅OH + __O₂ → __CO₂ + __H₂O",
+       "model": "1, 3, 2, 3",
+       "accept": [
+        "1,3,2,3",
+        "1, 3, 2, 3",
+        "1 3 2 3"
+       ]
+      },
+      {
+       "k": "d",
+       "prompt": "__KClO₃ → __KCl + __O₂",
+       "model": "2, 2, 3",
+       "accept": [
+        "2,2,3",
+        "2, 2, 3",
+        "2 2 3"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Typed: predict the products",
+   "mode": "practice",
+   "tips": [
+    "Type the products, unbalanced is fine (for example ZnCl2 + Cu), or NR if there is no reaction."
+   ],
+   "questions": [
+    {
+     "id": "P1",
+     "type": "frq",
+     "topic": "Predicting products",
+     "title": "Single displacement",
+     "stem": "Use the activity series.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Zn + CuSO₄ →",
+       "model": "ZnSO₄ + Cu",
+       "accept": [
+        "ZnSO4+Cu",
+        "ZnSO4 + Cu",
+        "Cu + ZnSO4"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "Mg + HCl →",
+       "model": "MgCl₂ + H₂",
+       "accept": [
+        "MgCl2+H2",
+        "MgCl2 + H2",
+        "H2 + MgCl2"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "Cu + ZnSO₄ →",
+       "model": "NR (Cu is below Zn)",
+       "accept": [
+        "NR",
+        "NR",
+        "no reaction",
+        "nr"
+       ]
+      },
+      {
+       "k": "d",
+       "prompt": "Cl₂ + NaI →",
+       "model": "NaCl + I₂",
+       "accept": [
+        "NaCl+I2",
+        "NaCl + I2",
+        "I2 + NaCl"
+       ]
+      },
+      {
+       "k": "e",
+       "prompt": "Na + H₂O →",
+       "model": "NaOH + H₂",
+       "accept": [
+        "NaOH+H2",
+        "NaOH + H2",
+        "H2 + NaOH"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "P2",
+     "type": "frq",
+     "topic": "Predicting products",
+     "title": "Synthesis and decomposition",
+     "stem": "Predict the products.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "K + Br₂ →",
+       "model": "KBr",
+       "accept": [
+        "KBr"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "BaCO₃ → (heat)",
+       "model": "BaO + CO₂",
+       "accept": [
+        "BaO+CO2",
+        "BaO + CO2",
+        "CO2 + BaO"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "SO₂ + H₂O →",
+       "model": "H₂SO₃",
+       "accept": [
+        "H2SO3"
+       ]
+      },
+      {
+       "k": "d",
+       "prompt": "Li₂O + H₂O →",
+       "model": "LiOH",
+       "accept": [
+        "LiOH"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Typed: mole ratios",
+   "mode": "practice",
+   "tips": [
+    "Write the mole ratio from the balanced equation: wanted on top, given on the bottom.",
+    "Type the number with its unit, like 4.0 mol."
+   ],
+   "questions": [
+    {
+     "id": "R1",
+     "type": "frq",
+     "topic": "Moles",
+     "title": "Mole to mole",
+     "stem": "2Al + 3Cl₂ → 2AlCl₃",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Moles of AlCl₃ from 0.90 mol Cl₂?",
+       "model": "0.90 × 2/3 = 0.60 mol",
+       "accept": [
+        "0.60 mol",
+        "0.60",
+        "0.6 mol",
+        "0.6"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "Moles of Cl₂ needed for 5.0 mol Al?",
+       "model": "5.0 × 3/2 = 7.5 mol",
+       "accept": [
+        "7.5 mol",
+        "7.5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "R2",
+     "type": "frq",
+     "topic": "Moles",
+     "title": "Mole to mole",
+     "stem": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Moles of O₂ to burn 2.5 mol C₃H₈?",
+       "model": "2.5 × 5 = 12.5 mol",
+       "accept": [
+        "12.5 mol",
+        "12.5",
+        "13 mol"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "Moles of H₂O from 0.60 mol C₃H₈?",
+       "model": "0.60 × 4 = 2.4 mol",
+       "accept": [
+        "2.4 mol",
+        "2.4"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "Moles of CO₂ from 10. mol O₂?",
+       "model": "10. × 3/5 = 6.0 mol",
+       "accept": [
+        "6.0 mol",
+        "6.0",
+        "6 mol",
+        "6"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mock test",
+   "mode": "exam",
+   "exam": "Mock test",
+   "examTips": [
+    "Your Chapter 6 practice test mixes multiple choice on types, balancing and the activity series with balance-and-predict problems. This mock follows that shape.",
+    "Turn the Timer on; finish both parts before you check."
+   ],
+   "tips": [
+    "Classify first: how many reactants and products, and are they elements or compounds?",
+    "Single displacement: check the activity series before writing products. Double displacement: look for a solid, water or gas.",
+    "Balance with coefficients only; write all coefficients including 1s when the question asks for them."
+   ],
+   "questions": [
+    {
+     "id": "M1",
+     "type": "mcq",
+     "topic": "Reaction types",
+     "stem": "2HgO → 2Hg + O₂ is an example of…",
+     "options": [
+      "Decomposition",
+      "Single displacement, because mercury is freed from oxygen",
+      "Synthesis",
+      "Combustion"
+     ],
+     "ans": 0,
+     "exp": "One compound → elements.",
+     "why": [
+      "",
+      "One reactant breaking up is decomposition.",
+      "One reactant.",
+      "No fuel burning."
+     ]
+    },
+    {
+     "id": "M2",
+     "type": "mcq",
+     "topic": "Activity series",
+     "stem": "Which is the best reason aluminum replaces iron in Fe₂O₃?",
+     "options": [
+      "Iron is a heavier metal and is easier to push out of the compound",
+      "Aluminum is higher on the activity series",
+      "Aluminum is a nonmetal",
+      "Iron is more reactive"
+     ],
+     "ans": 1,
+     "exp": "A higher metal displaces a lower one.",
+     "why": [
+      "Mass doesn't decide it.",
+      "",
+      "It's a metal.",
+      "Then it wouldn't be replaced."
+     ]
+    },
+    {
+     "id": "M3",
+     "type": "mcq",
+     "topic": "Balancing",
+     "stem": "In the balanced equation __Na + __H₂O → __NaOH + __H₂, the coefficient of H₂O is…",
+     "options": [
+      "1, because one water molecule reacts with each sodium atom",
+      "3",
+      "4",
+      "2"
+     ],
+     "ans": 3,
+     "exp": "2Na + 2H₂O → 2NaOH + H₂.",
+     "why": [
+      "H: 2 in H₂O vs 1 + 2 on the right; needs 2.",
+      "Too many.",
+      "Not lowest terms.",
+      ""
+     ]
+    },
+    {
+     "id": "M4",
+     "type": "mcq",
+     "topic": "Moles",
+     "stem": "2C₆H₁₀ + 17O₂ → 12CO₂ + 10H₂O. Moles of H₂O from 0.017 mol O₂?",
+     "options": [
+      "0.029 mol, because you multiply by 17 and divide by 10",
+      "0.17 mol",
+      "0.0034 mol",
+      "0.010 mol"
+     ],
+     "ans": 3,
+     "exp": "0.017 × 10/17 = 0.010 mol.",
+     "why": [
+      "Ratio is wanted/given = 10/17.",
+      "Times 10 only.",
+      "Wrong ratio.",
+      ""
+     ]
+    },
+    {
+     "id": "M5",
+     "type": "frq",
+     "topic": "Balancing",
+     "title": "Balance",
+     "stem": "Type the coefficients in order, separated by commas, including 1s (for example 2,1,2).",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "__Mg + __HNO₃ → __Mg(NO₃)₂ + __H₂",
+       "model": "1, 2, 1, 1",
+       "accept": [
+        "1,2,1,1",
+        "1, 2, 1, 1",
+        "1 2 1 1"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "__Fe₂O₃ + __C → __Fe + __CO₂",
+       "model": "2, 3, 4, 3",
+       "accept": [
+        "2,3,4,3",
+        "2, 3, 4, 3",
+        "2 3 4 3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M6",
+     "type": "frq",
+     "topic": "Predicting products",
+     "title": "Predict",
+     "stem": "Type the products, unbalanced is fine (for example ZnCl₂ + Cu), or NR if there is no reaction.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Fe + CuCl₂ →",
+       "model": "FeCl₂ + Cu",
+       "accept": [
+        "FeCl2+Cu",
+        "FeCl2 + Cu",
+        "Cu + FeCl2"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "Au + HCl →",
+       "model": "NR",
+       "accept": [
+        "NR",
+        "NR",
+        "no reaction",
+        "nr"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "Br₂ + KI →",
+       "model": "KBr + I₂",
+       "accept": [
+        "KBr+I2",
+        "KBr + I2",
+        "I2 + KBr"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

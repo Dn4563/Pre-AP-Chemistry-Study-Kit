@@ -1,0 +1,1811 @@
+{
+ "Chemistry": [
+  {
+   "q": "Which question is MOST clearly a chemistry question?",
+   "right": "Why does an iron nail rust in water?",
+   "wrong": [
+    [
+     "How many moons orbit the planet Jupiter today?",
+     "That's astronomy, not matter changing."
+    ],
+    [
+     "Which animals live in a rain forest?",
+     "That's biology."
+    ],
+    [
+     "Who won the first modern Olympics?",
+     "That's history."
+    ]
+   ],
+   "exp": "Rusting is matter changing into a new substance: chemistry."
+  }
+ ],
+ "Scientific method": [
+  {
+   "q": "A student tests whether salt makes ice melt faster. What should come right after stating the purpose?",
+   "right": "A hypothesis",
+   "wrong": [
+    [
+     "A conclusion based on what she already believes",
+     "The conclusion comes after the data."
+    ],
+    [
+     "An analysis of the data",
+     "No data yet."
+    ],
+    [
+     "A natural law",
+     "Laws come from many repeated results."
+    ]
+   ],
+   "exp": "Purpose → hypothesis → experiment and observations → analysis → conclusion."
+  }
+ ],
+ "Purpose": [
+  {
+   "q": "Which sentence is a lab PURPOSE?",
+   "right": "To find how temperature affects dissolving time",
+   "wrong": [
+    [
+     "If water is warmer, sugar dissolves faster than in cold water",
+     "That's a hypothesis (if…then prediction)."
+    ],
+    [
+     "Sugar dissolved in 42 s at 50 °C",
+     "That's an observation."
+    ],
+    [
+     "Warm water dissolved sugar faster",
+     "That's a conclusion."
+    ]
+   ],
+   "exp": "The purpose states the question the experiment answers."
+  }
+ ],
+ "Hypothesis": [
+  {
+   "q": "Which is a testable hypothesis?",
+   "right": "If a plant gets more light, then it grows taller",
+   "wrong": [
+    [
+     "Plants are the most beautiful living things on Earth",
+     "An opinion can't be tested."
+    ],
+    [
+     "Plants need light",
+     "A fact, not a prediction to test."
+    ],
+    [
+     "Measure the plant daily",
+     "That's a procedure step."
+    ]
+   ],
+   "exp": "A hypothesis is a testable if…then prediction."
+  }
+ ],
+ "Independent variable": [
+  {
+   "q": "A student changes the mass of salt in water and measures the boiling point. What is the independent variable?",
+   "right": "The mass of salt",
+   "wrong": [
+    [
+     "The boiling point of the water in each of the trials",
+     "That's measured: the dependent variable."
+    ],
+    [
+     "The thermometer",
+     "That's equipment."
+    ],
+    [
+     "The type of pot",
+     "Kept the same: a control."
+    ]
+   ],
+   "exp": "The independent variable is the one you change on purpose."
+  }
+ ],
+ "Dependent variable": [
+  {
+   "q": "In a test of how ramp height affects a car's speed, what is the dependent variable?",
+   "right": "The car's speed",
+   "wrong": [
+    [
+     "The height of the ramp that the student sets each time",
+     "That's changed on purpose: independent."
+    ],
+    [
+     "The car's color",
+     "Not part of the test."
+    ],
+    [
+     "The stopwatch",
+     "That's a tool."
+    ]
+   ],
+   "exp": "The dependent variable responds and is measured."
+  }
+ ],
+ "Observations": [
+  {
+   "q": "Which is an observation?",
+   "right": "The solution turned blue",
+   "wrong": [
+    [
+     "The solution probably contains copper because blue usually means copper",
+     "That's an inference."
+    ],
+    [
+     "Copper makes things blue",
+     "A general claim."
+    ],
+    [
+     "Add 5 mL of acid",
+     "A procedure step."
+    ]
+   ],
+   "exp": "Observations are what you directly see, hear, smell or measure."
+  }
+ ],
+ "Measurement": [
+  {
+   "q": "Which of these is a measurement?",
+   "right": "The block's mass is 12.4 g",
+   "wrong": [
+    [
+     "The block is heavy, shiny and feels cold to the touch",
+     "Qualitative: no number and unit."
+    ],
+    [
+     "The block is red",
+     "No number."
+    ],
+    [
+     "The block weighs 12.4",
+     "No unit."
+    ]
+   ],
+   "exp": "A measurement needs a number AND a unit."
+  }
+ ],
+ "Analysis": [
+  {
+   "q": "After a lab, a student graphs time vs. temperature and finds the slope. Which step is that?",
+   "right": "Analysis",
+   "wrong": [
+    [
+     "Hypothesis, because the graph shows what she expected",
+     "Predictions come before the data."
+    ],
+    [
+     "Purpose",
+     "The purpose is the question."
+    ],
+    [
+     "Observation",
+     "Graphing interprets data already taken."
+    ]
+   ],
+   "exp": "Analysis organizes data (graphs, calculations) to find patterns."
+  }
+ ],
+ "Conclusion": [
+  {
+   "q": "Data show salt raised the boiling point by 2 °C. Which is the best conclusion?",
+   "right": "Adding salt raised the boiling point, supporting the hypothesis",
+   "wrong": [
+    [
+     "Salt will always raise the boiling point of every liquid by exactly 2 °C",
+     "One experiment can't support a claim this broad."
+    ],
+    [
+     "Boiling is a chemical change",
+     "Not what was tested."
+    ],
+    [
+     "Repeat with sugar",
+     "A next step, not a conclusion."
+    ]
+   ],
+   "exp": "A conclusion answers the purpose and says if the data supported the hypothesis."
+  }
+ ],
+ "Theory": [
+  {
+   "q": "Which statement is a theory?",
+   "right": "Matter is made of atoms that combine in fixed ratios",
+   "wrong": [
+    [
+     "Mass is never lost or gained in any chemical reaction that happens",
+     "Describes what happens: a law."
+    ],
+    [
+     "Water boils at 100 °C at sea level",
+     "An observation."
+    ],
+    [
+     "Gas volume doubles as pressure halves",
+     "A law (describes)."
+    ]
+   ],
+   "exp": "A theory explains WHY; atomic theory explains how matter behaves."
+  }
+ ],
+ "Natural law": [
+  {
+   "q": "Every time a sealed reaction is weighed, the mass stays the same. This is summarized as a…",
+   "right": "Natural law",
+   "wrong": [
+    [
+     "Theory, since it explains why atoms are never destroyed",
+     "It only describes what happens."
+    ],
+    [
+     "Hypothesis",
+     "It has been tested many times."
+    ],
+    [
+     "Observation",
+     "It sums up many observations."
+    ]
+   ],
+   "exp": "A law describes WHAT always happens; it doesn't explain why."
+  }
+ ],
+ "Goggles": [
+  {
+   "q": "A student takes off goggles to see better while heating water. Why is that unsafe?",
+   "right": "Hot liquid can splash into unprotected eyes",
+   "wrong": [
+    [
+     "Goggles change the temperature reading on the thermometer",
+     "They don't affect readings."
+    ],
+    [
+     "It isn't; water is safe",
+     "Hot water can still burn eyes."
+    ],
+    [
+     "Goggles stop fumes",
+     "They protect from splashes and glass, not fumes."
+    ]
+   ],
+   "exp": "Goggles stay on whenever heat, chemicals or glass are in use."
+  }
+ ],
+ "Apron": [
+  {
+   "q": "What does a lab apron protect against?",
+   "right": "Spills soaking your clothes and skin",
+   "wrong": [
+    [
+     "Breathing in fumes from the chemicals on the bench",
+     "That's the fume hood's job."
+    ],
+    [
+     "Broken glass in the sink",
+     "Use a dustpan."
+    ],
+    [
+     "Fire spreading",
+     "That's the fire blanket."
+    ]
+   ],
+   "exp": "An apron keeps splashes off your body and clothing."
+  }
+ ],
+ "Gloves": [
+  {
+   "q": "When are gloves MOST needed?",
+   "right": "When handling a corrosive acid",
+   "wrong": [
+    [
+     "When writing down your measurements in the notebook",
+     "No chemical contact there."
+    ],
+    [
+     "When reading a thermometer",
+     "No hazard."
+    ],
+    [
+     "When using a flame",
+     "Gloves can melt near flames."
+    ]
+   ],
+   "exp": "Gloves protect hands from chemicals that can harm skin."
+  }
+ ],
+ "Glass safety": [
+  {
+   "q": "A beaker shatters on the floor. What should you do?",
+   "right": "Tell the teacher and use a broom and dustpan",
+   "wrong": [
+    [
+     "Pick up the larger pieces with your bare hands first",
+     "You can cut yourself."
+    ],
+    [
+     "Kick it under the bench",
+     "Someone else gets hurt."
+    ],
+    [
+     "Throw it in the trash with paper",
+     "Broken glass has its own container."
+    ]
+   ],
+   "exp": "Never handle broken glass bare-handed; report it."
+  }
+ ],
+ "Fire safety": [
+  {
+   "q": "Which student is at the MOST risk near a burner?",
+   "right": "One with long hair left loose",
+   "wrong": [
+    [
+     "One wearing goggles and an apron while working carefully",
+     "That's correct safety gear."
+    ],
+    [
+     "One with hair tied back",
+     "That's the rule."
+    ],
+    [
+     "One standing at arm's length",
+     "Safe distance."
+    ]
+   ],
+   "exp": "Tie back hair and loose clothing near open flames."
+  }
+ ],
+ "Chemical safety": [
+  {
+   "q": "How should you check a chemical's identity?",
+   "right": "Read its label",
+   "wrong": [
+    [
+     "Taste a tiny amount from the tip of a clean spatula",
+     "Never taste chemicals."
+    ],
+    [
+     "Smell it directly from the bottle",
+     "Never sniff directly."
+    ],
+    [
+     "Guess from its color",
+     "Many chemicals look alike."
+    ]
+   ],
+   "exp": "Read labels; never taste or directly sniff chemicals."
+  }
+ ],
+ "Safety of movement": [
+  {
+   "q": "Why is running in the lab dangerous?",
+   "right": "You can knock over chemicals or glassware",
+   "wrong": [
+    [
+     "Running makes your measurements more precise and faster",
+     "It's dangerous, not helpful."
+    ],
+    [
+     "It's only a problem with flames",
+     "Spills and glass too."
+    ],
+    [
+     "It isn't dangerous",
+     "Accidents happen while moving."
+    ]
+   ],
+   "exp": "Walk, keep aisles clear, and carry things carefully."
+  }
+ ],
+ "Beaker": [
+  {
+   "q": "You need exactly 25.0 mL of water. Why NOT use a beaker?",
+   "right": "Its markings are only rough estimates",
+   "wrong": [
+    [
+     "Beakers are only for holding solids, never for any liquids",
+     "Beakers hold liquids all the time."
+    ],
+    [
+     "Beakers can't be heated",
+     "They can."
+    ],
+    [
+     "Beakers are too small",
+     "Size isn't the problem."
+    ]
+   ],
+   "exp": "Beakers hold and mix; graduated cylinders measure."
+  }
+ ],
+ "Graduated cylinder": [
+  {
+   "q": "Which tool gives the MOST precise 40 mL of water?",
+   "right": "A 50 mL graduated cylinder",
+   "wrong": [
+    [
+     "A 250 mL beaker that has marks every 50 mL on the side",
+     "Rough markings."
+    ],
+    [
+     "A test tube",
+     "No markings."
+    ],
+    [
+     "A thermometer",
+     "Measures temperature."
+    ]
+   ],
+   "exp": "Graduated cylinders have fine markings for volume."
+  }
+ ],
+ "Test tube": [
+  {
+   "q": "A student wants to mix two drops of solution and watch for a color change. Which is the best container?",
+   "right": "A test tube",
+   "wrong": [
+    [
+     "A 1-liter beaker so there is plenty of room around the drops",
+     "Too big for drops."
+    ],
+    [
+     "A graduated cylinder",
+     "For measuring volume."
+    ],
+    [
+     "A thermometer",
+     "Not a container."
+    ]
+   ],
+   "exp": "Test tubes hold small amounts for mixing or heating."
+  }
+ ],
+ "Pipette": [
+  {
+   "q": "Which tool transfers exactly 2.00 mL of acid?",
+   "right": "A pipette",
+   "wrong": [
+    [
+     "A beaker with a spout, poured very slowly and carefully",
+     "Not precise."
+    ],
+    [
+     "A test tube",
+     "No markings."
+    ],
+    [
+     "A funnel",
+     "Funnels don't measure."
+    ]
+   ],
+   "exp": "A pipette draws up and delivers small exact volumes."
+  }
+ ],
+ "Thermometer": [
+  {
+   "q": "Which tool would show that a reaction released heat?",
+   "right": "A thermometer",
+   "wrong": [
+    [
+     "A graduated cylinder, because the volume always rises when heated",
+     "It measures volume, not heat."
+    ],
+    [
+     "A balance",
+     "Measures mass."
+    ],
+    [
+     "A pipette",
+     "Moves liquid."
+    ]
+   ],
+   "exp": "A rising temperature shows heat given off."
+  }
+ ],
+ "Meniscus": [
+  {
+   "q": "Water in a graduated cylinder curves down in the middle. Where do you read it?",
+   "right": "The bottom of the curve, at eye level",
+   "wrong": [
+    [
+     "The top edge where the water touches the glass walls",
+     "Read the bottom of the meniscus."
+    ],
+    [
+     "From above, looking down",
+     "Causes a reading error."
+    ],
+    [
+     "Average of top and bottom",
+     "Read the bottom."
+    ]
+   ],
+   "exp": "Read the bottom of the meniscus with your eye level with it."
+  }
+ ],
+ "Scientific notation": [
+  {
+   "q": "Which number is written correctly in scientific notation?",
+   "right": "6.02 × 10²³",
+   "wrong": [
+    [
+     "60.2 × 10²² because both numbers have three digits shown",
+     "Coefficient must be from 1 to 10."
+    ],
+    [
+     "0.602 × 10²⁴",
+     "Coefficient below 1."
+    ],
+    [
+     "602 × 10²¹",
+     "Coefficient above 10."
+    ]
+   ],
+   "exp": "One nonzero digit before the decimal: 6.02."
+  },
+  {
+   "q": "Write 48,500 in scientific notation.",
+   "right": "4.85 × 10⁴",
+   "wrong": [
+    [
+     "48.5 × 10³ because that is the same value as 48,500",
+     "Equal value, but not proper form."
+    ],
+    [
+     "4.85 × 10³",
+     "That's 4,850."
+    ],
+    [
+     "4.85 × 10⁻⁴",
+     "Negative exponent means a small number."
+    ]
+   ],
+   "exp": "Move the decimal 4 places left: exponent +4."
+  }
+ ],
+ "Negative exponent": [
+  {
+   "q": "What is 7.3 × 10⁻⁴ in standard form?",
+   "right": "0.00073",
+   "wrong": [
+    [
+     "73,000 because the exponent says to move the decimal four places",
+     "Negative exponent: move left."
+    ],
+    [
+     "0.0073",
+     "That's 10⁻³."
+    ],
+    [
+     "0.000073",
+     "That's 10⁻⁵."
+    ]
+   ],
+   "exp": "Move the decimal 4 places left."
+  }
+ ],
+ "Moving the decimal": [
+  {
+   "q": "Rewrite 0.52 × 10⁵ in proper scientific notation.",
+   "right": "5.2 × 10⁴",
+   "wrong": [
+    [
+     "5.2 × 10⁶ because moving the decimal right raises the exponent",
+     "Coefficient got bigger, so exponent goes down."
+    ],
+    [
+     "52 × 10³",
+     "Not proper form."
+    ],
+    [
+     "0.52 × 10⁵",
+     "Coefficient below 1."
+    ]
+   ],
+   "exp": "The coefficient grew ×10, so the exponent drops by 1."
+  }
+ ],
+ "Multiplying in scientific notation": [
+  {
+   "q": "(3.0 × 10⁴)(2.0 × 10³) = ?",
+   "right": "6.0 × 10⁷",
+   "wrong": [
+    [
+     "6.0 × 10¹² because the exponents are multiplied together",
+     "Add exponents when multiplying."
+    ],
+    [
+     "5.0 × 10⁷",
+     "Multiply coefficients, don't add."
+    ],
+    [
+     "6.0 × 10¹",
+     "Add the exponents, don't subtract."
+    ]
+   ],
+   "exp": "3.0 × 2.0 = 6.0; 4 + 3 = 7."
+  }
+ ],
+ "Dividing in scientific notation": [
+  {
+   "q": "(8.0 × 10⁶) ÷ (2.0 × 10²) = ?",
+   "right": "4.0 × 10⁴",
+   "wrong": [
+    [
+     "4.0 × 10⁸ because the exponents are added when dividing",
+     "Subtract exponents when dividing."
+    ],
+    [
+     "6.0 × 10⁴",
+     "Divide the coefficients."
+    ],
+    [
+     "4.0 × 10³",
+     "6 − 2 = 4."
+    ]
+   ],
+   "exp": "8.0 ÷ 2.0 = 4.0; 6 − 2 = 4."
+  }
+ ],
+ "Adding in scientific notation": [
+  {
+   "q": "What is the first step to add 3.1 × 10³ and 2.0 × 10²?",
+   "right": "Rewrite both with the same exponent",
+   "wrong": [
+    [
+     "Add the coefficients and add the exponents together",
+     "That gives 5.1 × 10⁵, which is wrong."
+    ],
+    [
+     "Multiply the coefficients",
+     "This is addition."
+    ],
+    [
+     "Drop the smaller number",
+     "It still counts."
+    ]
+   ],
+   "exp": "3.1 × 10³ + 0.20 × 10³ = 3.3 × 10³."
+  }
+ ],
+ "English system": [
+  {
+   "q": "Which unit belongs to the English system?",
+   "right": "Gallon",
+   "wrong": [
+    [
+     "Liter, because it is used to sell soda bottles in the U.S.",
+     "Liter is metric."
+    ],
+    [
+     "Gram",
+     "Metric."
+    ],
+    [
+     "Meter",
+     "Metric."
+    ]
+   ],
+   "exp": "Gallons, inches, feet and pounds are English units."
+  }
+ ],
+ "Metric system (SI)": [
+  {
+   "q": "Why is SI easier to convert than the English system?",
+   "right": "Its units change by powers of 10",
+   "wrong": [
+    [
+     "Its units are larger, so there are fewer numbers to write down",
+     "Size isn't the reason."
+    ],
+    [
+     "It has only one unit",
+     "It has many units."
+    ],
+    [
+     "It uses fractions",
+     "It uses decimals."
+    ]
+   ],
+   "exp": "Converting in SI is just moving the decimal."
+  }
+ ],
+ "Base unit": [
+  {
+   "q": "Which is a base unit, not a derived unit?",
+   "right": "Meter",
+   "wrong": [
+    [
+     "Cubic centimeter, since it measures something simple like space",
+     "Built from length × length × length."
+    ],
+    [
+     "g/mL",
+     "Built from mass and volume."
+    ],
+    [
+     "m²",
+     "Built from length."
+    ]
+   ],
+   "exp": "Base units stand alone; derived units combine base units."
+  }
+ ],
+ "Base unit of length": [
+  {
+   "q": "A scientist records a length in SI base units. Which unit does she use?",
+   "right": "Meter",
+   "wrong": [
+    [
+     "Centimeter, because it is the most common unit in labs",
+     "Common, but the base unit is the meter."
+    ],
+    [
+     "Kilometer",
+     "A multiple of the meter."
+    ],
+    [
+     "Inch",
+     "English unit."
+    ]
+   ],
+   "exp": "The SI base unit of length is the meter."
+  }
+ ],
+ "Base unit of mass": [
+  {
+   "q": "What is the SI base unit of mass?",
+   "right": "Kilogram",
+   "wrong": [
+    [
+     "Gram, because the other mass units are all built from it",
+     "The base unit is the kilogram."
+    ],
+    [
+     "Pound",
+     "English unit."
+    ],
+    [
+     "Newton",
+     "That's force."
+    ]
+   ],
+   "exp": "The kilogram is the base unit of mass, though labs often use grams."
+  }
+ ],
+ "Base unit of time": [
+  {
+   "q": "Which is the SI base unit of time?",
+   "right": "Second",
+   "wrong": [
+    [
+     "Minute, because experiments usually last several minutes",
+     "Minutes aren't the base unit."
+    ],
+    [
+     "Hour",
+     "Not the base unit."
+    ],
+    [
+     "Day",
+     "Not the base unit."
+    ]
+   ],
+   "exp": "The second is the base unit of time."
+  }
+ ],
+ "Base unit of temperature": [
+  {
+   "q": "Which temperature unit is the SI base unit?",
+   "right": "Kelvin",
+   "wrong": [
+    [
+     "Degree Celsius, because thermometers in the lab use it",
+     "Celsius is common, not the base unit."
+    ],
+    [
+     "Degree Fahrenheit",
+     "English system."
+    ],
+    [
+     "Joule",
+     "That's energy."
+    ]
+   ],
+   "exp": "The kelvin is the SI base unit of temperature."
+  }
+ ],
+ "Derived unit": [
+  {
+   "q": "Why is g/cm³ a derived unit?",
+   "right": "It combines mass and length units",
+   "wrong": [
+    [
+     "It is the unit chosen by scientists in Paris to keep as a standard",
+     "Standards don't make a unit derived."
+    ],
+    [
+     "It measures temperature",
+     "It measures density."
+    ],
+    [
+     "It's an English unit",
+     "It's metric."
+    ]
+   ],
+   "exp": "Density's unit is built from mass ÷ volume."
+  }
+ ],
+ "Volume": [
+  {
+   "q": "A cube is 2.0 cm on each side. What is its volume?",
+   "right": "8.0 cm³",
+   "wrong": [
+    [
+     "6.0 cm³ because volume adds the three sides together",
+     "Volume multiplies the sides."
+    ],
+    [
+     "4.0 cm³",
+     "That's one face's area."
+    ],
+    [
+     "8.0 cm",
+     "Volume needs cubic units."
+    ]
+   ],
+   "exp": "2.0 × 2.0 × 2.0 = 8.0 cm³ (= 8.0 mL)."
+  }
+ ],
+ "Mass": [
+  {
+   "q": "An astronaut takes a 5.0 kg rock to the Moon. What is its mass there?",
+   "right": "5.0 kg",
+   "wrong": [
+    [
+     "Less than 5.0 kg because gravity on the Moon is weaker",
+     "Weight changes; mass doesn't."
+    ],
+    [
+     "0 kg",
+     "It still has matter."
+    ],
+    [
+     "More than 5.0 kg",
+     "Mass doesn't change."
+    ]
+   ],
+   "exp": "Mass is the amount of matter; it doesn't depend on gravity."
+  }
+ ],
+ "Kilo- (k)": [
+  {
+   "q": "Convert 3.5 km to meters.",
+   "right": "3500 m",
+   "wrong": [
+    [
+     "0.0035 m because kilo- means the unit is smaller",
+     "Kilo means 1000×, so more meters."
+    ],
+    [
+     "350 m",
+     "1 km = 1000 m."
+    ],
+    [
+     "35 m",
+     "Off by 100."
+    ]
+   ],
+   "exp": "3.5 km × 1000 m/km = 3500 m."
+  }
+ ],
+ "Centi- (c)": [
+  {
+   "q": "How many grams are in 450 cg?",
+   "right": "4.50 g",
+   "wrong": [
+    [
+     "45,000 g because there are 100 cg in every gram",
+     "Divide by 100, don't multiply."
+    ],
+    [
+     "45.0 g",
+     "100 cg = 1 g."
+    ],
+    [
+     "0.450 g",
+     "Off by 10."
+    ]
+   ],
+   "exp": "450 cg ÷ 100 cg/g = 4.50 g."
+  }
+ ],
+ "Milli- (m)": [
+  {
+   "q": "Convert 0.85 g to milligrams.",
+   "right": "850 mg",
+   "wrong": [
+    [
+     "0.00085 mg because milli- means one thousandth",
+     "There are 1000 mg in 1 g, so multiply."
+    ],
+    [
+     "85 mg",
+     "Off by 10."
+    ],
+    [
+     "8.5 mg",
+     "Off by 100."
+    ]
+   ],
+   "exp": "0.85 g × 1000 mg/g = 850 mg."
+  }
+ ],
+ "Micro- (µ)": [
+  {
+   "q": "How many milligrams are in 3600 µg?",
+   "right": "3.6 mg",
+   "wrong": [
+    [
+     "3,600,000 mg because micro- means a million",
+     "1000 µg = 1 mg, so divide."
+    ],
+    [
+     "36 mg",
+     "Off by 10."
+    ],
+    [
+     "0.36 mg",
+     "Off by 10."
+    ]
+   ],
+   "exp": "1 mg = 1000 µg, so 3600 ÷ 1000 = 3.6 mg."
+  }
+ ],
+ "Pico- (p)": [
+  {
+   "q": "Which is the smallest volume?",
+   "right": "1 pL",
+   "wrong": [
+    [
+     "1 mL, because milli- is the smallest prefix used in labs",
+     "Pico- is far smaller."
+    ],
+    [
+     "1 µL",
+     "10⁻⁶ L: bigger than pL."
+    ],
+    [
+     "1 cL",
+     "10⁻² L."
+    ]
+   ],
+   "exp": "Pico = 10⁻¹², smaller than micro (10⁻⁶) or milli (10⁻³)."
+  }
+ ],
+ "Uncertainty in measurement": [
+  {
+   "q": "Two students measure the same pencil: 15.32 cm and 15.34 cm. Why can both be fine?",
+   "right": "The last digit of each is an estimate",
+   "wrong": [
+    [
+     "One of them must have misread the ruler by a whole centimeter",
+     "They differ only in the estimated digit."
+    ],
+    [
+     "Pencils change length",
+     "They don't."
+    ],
+    [
+     "Rulers are never accurate",
+     "The ruler is fine."
+    ]
+   ],
+   "exp": "Every measurement's last digit is estimated, so small differences are expected."
+  }
+ ],
+ "Estimating one more digit": [
+  {
+   "q": "A graduated cylinder is marked every 1 mL. How should a reading be recorded?",
+   "right": "To the nearest 0.1 mL, like 32.4 mL",
+   "wrong": [
+    [
+     "To the nearest 1 mL, like 32 mL, since that's the marking",
+     "Estimate one place past the marks."
+    ],
+    [
+     "To 0.01 mL",
+     "Two estimated digits."
+    ],
+    [
+     "To the nearest 10 mL",
+     "Throws away certain digits."
+    ]
+   ],
+   "exp": "Record one estimated digit past the smallest marking."
+  }
+ ],
+ "Significant figures": [
+  {
+   "q": "A balance reads 12.47 g. How many digits are certain and how many estimated?",
+   "right": "3 certain, 1 estimated",
+   "wrong": [
+    [
+     "4 certain and none estimated, since the balance is digital",
+     "The last digit is still uncertain."
+    ],
+    [
+     "2 certain, 2 estimated",
+     "Only one is estimated."
+    ],
+    [
+     "All 4 estimated",
+     "Only the last."
+    ]
+   ],
+   "exp": "Sig figs = all certain digits + one estimated digit."
+  }
+ ],
+ "Nonzero digits": [
+  {
+   "q": "How many significant figures are in 3.875 g?",
+   "right": "4",
+   "wrong": [
+    [
+     "3 because the decimal point takes the place of a digit",
+     "The point isn't a digit."
+    ],
+    [
+     "2",
+     "Every nonzero digit counts."
+    ],
+    [
+     "5",
+     "Count the digits."
+    ]
+   ],
+   "exp": "Nonzero digits always count: 4."
+  }
+ ],
+ "Zeros between digits": [
+  {
+   "q": "How many significant figures does 30.07 have?",
+   "right": "4",
+   "wrong": [
+    [
+     "2 because zeros never count as significant figures",
+     "Sandwiched zeros count."
+    ],
+    [
+     "3",
+     "Both zeros are between nonzero digits."
+    ],
+    [
+     "5",
+     "The point isn't a digit."
+    ]
+   ],
+   "exp": "Zeros between nonzero digits are significant: 4."
+  }
+ ],
+ "Zeros used with a decimal for accuracy": [
+  {
+   "q": "How many significant figures does 2.500 have?",
+   "right": "4",
+   "wrong": [
+    [
+     "2 because trailing zeros are only placeholders",
+     "With a decimal point they count."
+    ],
+    [
+     "1",
+     "Nonzero digits always count."
+    ],
+    [
+     "3",
+     "Both trailing zeros count."
+    ]
+   ],
+   "exp": "Trailing zeros after a decimal show precision: 4."
+  },
+  {
+   "q": "How many significant figures does 400. (with a decimal point) have?",
+   "right": "3",
+   "wrong": [
+    [
+     "1 because the zeros come after the last nonzero digit",
+     "The decimal point makes them count."
+    ],
+    [
+     "2",
+     "Both zeros count."
+    ],
+    [
+     "Infinite",
+     "It's a measurement."
+    ]
+   ],
+   "exp": "The decimal point shows the zeros were measured: 3."
+  }
+ ],
+ "Space-holder zeros": [
+  {
+   "q": "How many significant figures are in 0.00560?",
+   "right": "3",
+   "wrong": [
+    [
+     "6 because every digit written down is part of the measurement",
+     "Leading zeros only hold place."
+    ],
+    [
+     "2",
+     "The trailing zero after the decimal counts."
+    ],
+    [
+     "5",
+     "Leading zeros don't count."
+    ]
+   ],
+   "exp": "5, 6 and the final 0 count; the leading zeros don't: 3."
+  },
+  {
+   "q": "How many significant figures does 4200 (no decimal point) have?",
+   "right": "2",
+   "wrong": [
+    [
+     "4 because the zeros are part of the number as written",
+     "Without a decimal point they're placeholders."
+    ],
+    [
+     "3",
+     "Neither trailing zero counts."
+    ],
+    [
+     "Infinite",
+     "It's not a count."
+    ]
+   ],
+   "exp": "Trailing zeros without a decimal point only hold place: 2."
+  }
+ ],
+ "Counting numbers": [
+  {
+   "q": "A recipe uses 3 eggs and 2.25 cups of flour. How many sig figs does the 3 have?",
+   "right": "Infinite",
+   "wrong": [
+    [
+     "1 because it is a single nonzero digit",
+     "Counted items are exact."
+    ],
+    [
+     "3",
+     "It's one digit, and it's exact."
+    ],
+    [
+     "0",
+     "It counts infinitely."
+    ]
+   ],
+   "exp": "Exact counts have infinite sig figs and never limit an answer."
+  }
+ ],
+ "Rounding off": [
+  {
+   "q": "Round 6.2347 to 3 significant figures.",
+   "right": "6.23",
+   "wrong": [
+    [
+     "6.24 because any digit after the last kept one rounds it up",
+     "The next digit is 4: leave it."
+    ],
+    [
+     "6.2",
+     "That's 2 sig figs."
+    ],
+    [
+     "6.235",
+     "That's 4 sig figs."
+    ]
+   ],
+   "exp": "The dropped digit is 4 (0–4 leaves): 6.23."
+  },
+  {
+   "q": "Round 0.08467 to 2 significant figures.",
+   "right": "0.085",
+   "wrong": [
+    [
+     "0.084 because you always drop digits without rounding",
+     "The dropped 6 rounds up."
+    ],
+    [
+     "0.08",
+     "That's 1 sig fig."
+    ],
+    [
+     "0.0847",
+     "That's 3 sig figs."
+    ]
+   ],
+   "exp": "Keep 8 and 4; the next digit is 6, so 4 rounds up: 0.085."
+  }
+ ],
+ "Adding and subtracting with sig figs": [
+  {
+   "q": "12.11 g + 3.2 g = ?",
+   "right": "15.3 g",
+   "wrong": [
+    [
+     "15.31 g because the answer keeps every decimal place shown",
+     "3.2 has one decimal place."
+    ],
+    [
+     "15 g",
+     "Keep one decimal place."
+    ],
+    [
+     "15.310 g",
+     "Too many digits."
+    ]
+   ],
+   "exp": "Round to the fewest decimal places (one): 15.3 g."
+  },
+  {
+   "q": "100.0 mL − 0.27 mL = ?",
+   "right": "99.7 mL",
+   "wrong": [
+    [
+     "99.73 mL because 0.27 has two decimal places",
+     "100.0 has only one."
+    ],
+    [
+     "100 mL",
+     "Keep one decimal place."
+    ],
+    [
+     "99.8 mL",
+     "99.73 rounds down."
+    ]
+   ],
+   "exp": "Fewest decimal places is one: 99.73 → 99.7 mL."
+  }
+ ],
+ "Multiplying and dividing with sig figs": [
+  {
+   "q": "4.52 cm × 2.1 cm = ?",
+   "right": "9.5 cm²",
+   "wrong": [
+    [
+     "9.492 cm² because the calculator shows four digits",
+     "2.1 has only 2 sig figs."
+    ],
+    [
+     "9.49 cm²",
+     "That's 3 sig figs."
+    ],
+    [
+     "9 cm²",
+     "That's 1 sig fig."
+    ]
+   ],
+   "exp": "Fewest sig figs (2): 9.492 → 9.5 cm²."
+  },
+  {
+   "q": "8.4 g ÷ 2.115 mL = ?",
+   "right": "4.0 g/mL",
+   "wrong": [
+    [
+     "3.97 g/mL because 2.115 has the most significant figures",
+     "Use the FEWEST sig figs."
+    ],
+    [
+     "4 g/mL",
+     "That's 1 sig fig."
+    ],
+    [
+     "3.972 g/mL",
+     "Too many."
+    ]
+   ],
+   "exp": "8.4 has 2 sig figs: 3.97 → 4.0 g/mL."
+  }
+ ],
+ "Accuracy": [
+  {
+   "q": "The accepted density of a liquid is 1.13 g/mL. Which result is MOST accurate?",
+   "right": "1.14 g/mL",
+   "wrong": [
+    [
+     "1.25 g/mL, since three trials gave this same value each time",
+     "Repeating a value is precision, not accuracy."
+    ],
+    [
+     "1.02 g/mL",
+     "Farther off."
+    ],
+    [
+     "0.98 g/mL",
+     "Farthest off."
+    ]
+   ],
+   "exp": "Accuracy = closeness to the accepted value."
+  }
+ ],
+ "Precision": [
+  {
+   "q": "Trials give 2.84, 2.85 and 2.80 g/mL; the accepted value is 2.40 g/mL. The results are…",
+   "right": "Precise but not accurate",
+   "wrong": [
+    [
+     "Accurate but not precise, since they are close to each other",
+     "Close to each other = precise."
+    ],
+    [
+     "Both accurate and precise",
+     "They're far from 2.40."
+    ],
+    [
+     "Neither",
+     "They agree closely."
+    ]
+   ],
+   "exp": "Close together (precise), far from the accepted value (not accurate)."
+  }
+ ],
+ "Accepted value": [
+  {
+   "q": "To find percent error for the density of aluminum, what else do you need besides your result?",
+   "right": "The accepted density of aluminum",
+   "wrong": [
+    [
+     "A second trial result to compare your first trial to",
+     "That shows precision, not error."
+    ],
+    [
+     "The mass of water",
+     "Not needed."
+    ],
+    [
+     "The room temperature",
+     "Not part of the formula."
+    ]
+   ],
+   "exp": "Percent error compares your value to the accepted value."
+  }
+ ],
+ "Percent error": [
+  {
+   "q": "A measured density is 1.21 g/mL; the accepted value is 1.13 g/mL. What is the percent error?",
+   "right": "7.1%",
+   "wrong": [
+    [
+     "6.6% because you divide the error by the measured value",
+     "Divide by the accepted value."
+    ],
+    [
+     "0.08%",
+     "Multiply by 100."
+    ],
+    [
+     "93%",
+     "That's the ratio, not the error."
+    ]
+   ],
+   "exp": "|1.21 − 1.13| ÷ 1.13 × 100 = 7.1%."
+  }
+ ],
+ "Absolute deviation": [
+  {
+   "q": "Trials: 10.2, 10.4 and 10.3 g (mean 10.3 g). What is the absolute deviation of 10.2?",
+   "right": "0.1 g",
+   "wrong": [
+    [
+     "−0.1 g because 10.2 is below the mean value",
+     "Absolute deviation ignores the sign."
+    ],
+    [
+     "10.2 g",
+     "That's the trial itself."
+    ],
+    [
+     "0.3 g",
+     "Compare to the mean, not to zero."
+    ]
+   ],
+   "exp": "|10.2 − 10.3| = 0.1 g."
+  }
+ ],
+ "Average deviation": [
+  {
+   "q": "Absolute deviations are 0.1, 0.1 and 0.0 g; the mean is 10.3 g. How is the result reported?",
+   "right": "10.3 ± 0.07 g",
+   "wrong": [
+    [
+     "10.3 ± 0.2 g because you add up all the deviations",
+     "Average them, don't add."
+    ],
+    [
+     "10.3 ± 0.1 g",
+     "The average is 0.067."
+    ],
+    [
+     "0.07 ± 10.3 g",
+     "Mean first, then ±."
+    ]
+   ],
+   "exp": "(0.1 + 0.1 + 0.0) ÷ 3 ≈ 0.07: 10.3 ± 0.07 g."
+  }
+ ],
+ "Conversion factor": [
+  {
+   "q": "Which conversion factor turns grams into kilograms?",
+   "right": "1 kg / 1000 g",
+   "wrong": [
+    [
+     "1000 g / 1 kg, since it shows how many grams are in a kilogram",
+     "That would leave g² on top."
+    ],
+    [
+     "1 kg / 100 g",
+     "Wrong number."
+    ],
+    [
+     "1000 kg / 1 g",
+     "Backward and wrong."
+    ]
+   ],
+   "exp": "Put grams on the bottom to cancel them."
+  }
+ ],
+ "Dimensional analysis": [
+  {
+   "q": "Convert 2.33 × 10⁴ g to kilograms.",
+   "right": "23.3 kg",
+   "wrong": [
+    [
+     "2.33 × 10⁷ kg because you multiply by 1000",
+     "Going to a bigger unit: divide."
+    ],
+    [
+     "233 kg",
+     "Off by 10."
+    ],
+    [
+     "2.33 kg",
+     "Off by 10."
+    ]
+   ],
+   "exp": "2.33 × 10⁴ g × 1 kg/1000 g = 23.3 kg."
+  }
+ ],
+ "Setting up a conversion factor": [
+  {
+   "q": "To convert 12.0 in to cm (1 in = 2.54 cm), which setup is right?",
+   "right": "12.0 in × 2.54 cm / 1 in",
+   "wrong": [
+    [
+     "12.0 in × 1 in / 2.54 cm, since inches must be on top",
+     "Inches would not cancel."
+    ],
+    [
+     "12.0 in ÷ 2.54 cm",
+     "Units don't cancel."
+    ],
+    [
+     "12.0 cm × 2.54 in",
+     "Starts in the wrong unit."
+    ]
+   ],
+   "exp": "Inches on the bottom cancel: 30.5 cm."
+  }
+ ],
+ "Multi-step conversions": [
+  {
+   "q": "Convert 0.0052 km to centimeters.",
+   "right": "520 cm",
+   "wrong": [
+    [
+     "5.2 cm because there are 1000 meters in a kilometer",
+     "Then convert meters to cm too."
+    ],
+    [
+     "52 cm",
+     "Off by 10."
+    ],
+    [
+     "5200 cm",
+     "Off by 10."
+    ]
+   ],
+   "exp": "0.0052 km × 1000 m/km × 100 cm/m = 520 cm."
+  },
+  {
+   "q": "A recipe calls for ¾ tsp of vanilla (1 tsp = 5.00 mL). How many mL is that?",
+   "right": "3.75 mL",
+   "wrong": [
+    [
+     "6.67 mL because you divide 5.00 mL by ¾",
+     "Multiply ¾ by 5.00."
+    ],
+    [
+     "0.15 mL",
+     "Divided the wrong way."
+    ],
+    [
+     "7.5 mL",
+     "That's 1.5 tsp."
+    ]
+   ],
+   "exp": "0.75 tsp × 5.00 mL/tsp = 3.75 mL."
+  }
+ ],
+ "Celsius scale": [
+  {
+   "q": "Water freezes at 0 °C. At what Celsius temperature does it boil at sea level?",
+   "right": "100 °C",
+   "wrong": [
+    [
+     "212 °C, the boiling point you see on many stove recipes",
+     "That's 212 °F."
+    ],
+    [
+     "373 °C",
+     "That's 373 K."
+    ],
+    [
+     "32 °C",
+     "32 °F is freezing."
+    ]
+   ],
+   "exp": "Celsius: 0 freezing, 100 boiling."
+  }
+ ],
+ "Kelvin scale": [
+  {
+   "q": "Which temperature is impossible?",
+   "right": "−15 K",
+   "wrong": [
+    [
+     "−15 °C, since that is colder than the freezing point",
+     "Below 0 °C is common."
+    ],
+    [
+     "15 K",
+     "Very cold but possible."
+    ],
+    [
+     "300 K",
+     "About room temperature."
+    ]
+   ],
+   "exp": "Kelvin starts at absolute zero, so it can't be negative."
+  }
+ ],
+ "Absolute zero": [
+  {
+   "q": "Why is Kelvin called an absolute scale?",
+   "right": "Its zero is the lowest possible temperature",
+   "wrong": [
+    [
+     "It was the first temperature scale that was ever invented",
+     "History isn't the reason."
+    ],
+    [
+     "It uses degrees",
+     "Kelvin uses no degree sign."
+    ],
+    [
+     "Water freezes at 0 K",
+     "Water freezes at 273 K."
+    ]
+   ],
+   "exp": "0 K is absolute zero; nothing can be colder."
+  }
+ ],
+ "Celsius to Kelvin": [
+  {
+   "q": "Convert 25 °C to kelvins.",
+   "right": "298 K",
+   "wrong": [
+    [
+     "−248 K because you subtract 273 to get kelvins",
+     "Add 273 going to K."
+    ],
+    [
+     "25 K",
+     "Must add 273."
+    ],
+    [
+     "77 K",
+     "That's a Fahrenheit-style mistake."
+    ]
+   ],
+   "exp": "K = 25 + 273 = 298 K."
+  }
+ ],
+ "Kelvin to Celsius": [
+  {
+   "q": "Convert 350 K to °C.",
+   "right": "77 °C",
+   "wrong": [
+    [
+     "623 °C because you add 273 to every temperature",
+     "Subtract 273 going to °C."
+    ],
+    [
+     "350 °C",
+     "Must subtract 273."
+    ],
+    [
+     "−77 °C",
+     "350 − 273 is positive."
+    ]
+   ],
+   "exp": "°C = 350 − 273 = 77 °C."
+  }
+ ],
+ "Fahrenheit to Celsius": [
+  {
+   "q": "Convert 98.6 °F to Celsius.",
+   "right": "37.0 °C",
+   "wrong": [
+    [
+     "54.8 °C because you multiply by 5/9 and then subtract 32",
+     "Subtract 32 first."
+    ],
+    [
+     "66.6 °C",
+     "Forgot the 5/9."
+    ],
+    [
+     "98.6 °C",
+     "No conversion."
+    ]
+   ],
+   "exp": "5/9 × (98.6 − 32) = 5/9 × 66.6 = 37.0 °C."
+  }
+ ],
+ "Density": [
+  {
+   "q": "A liquid has a mass of 45.0 g and a volume of 15.0 mL. What is its density?",
+   "right": "3.00 g/mL",
+   "wrong": [
+    [
+     "675 g/mL because density multiplies mass by volume",
+     "Divide mass by volume."
+    ],
+    [
+     "0.333 g/mL",
+     "Volume ÷ mass: upside down."
+    ],
+    [
+     "30.0 g/mL",
+     "Subtracted."
+    ]
+   ],
+   "exp": "D = 45.0 g ÷ 15.0 mL = 3.00 g/mL."
+  },
+  {
+   "q": "A metal has a density of 7.9 g/cm³. What is the mass of 2.0 cm³?",
+   "right": "16 g",
+   "wrong": [
+    [
+     "0.25 g because you divide the volume by the density",
+     "m = D × V."
+    ],
+    [
+     "3.9 g",
+     "Divided."
+    ],
+    [
+     "9.9 g",
+     "Added."
+    ]
+   ],
+   "exp": "m = 7.9 × 2.0 = 15.8 → 16 g (2 sig figs)."
+  }
+ ],
+ "Volume of a regular solid": [
+  {
+   "q": "A block is 2.0 cm × 3.0 cm × 5.0 cm and has a mass of 81 g. What is its density?",
+   "right": "2.7 g/cm³",
+   "wrong": [
+    [
+     "8.1 g/cm³ because you add the sides to get the volume",
+     "V = L × W × H = 30. cm³."
+    ],
+    [
+     "0.37 g/cm³",
+     "Upside down."
+    ],
+    [
+     "81 g/cm³",
+     "Forgot to divide."
+    ]
+   ],
+   "exp": "V = 30. cm³; D = 81 ÷ 30. = 2.7 g/cm³."
+  }
+ ],
+ "Water displacement": [
+  {
+   "q": "Water rises from 20.0 mL to 26.5 mL when a 17.2 g rock is dropped in. What is the rock's density?",
+   "right": "2.65 g/mL",
+   "wrong": [
+    [
+     "0.860 g/mL because you divide by the final water level",
+     "The rock's volume is the change: 6.5 mL."
+    ],
+    [
+     "0.649 g/mL",
+     "Divided by 26.5."
+    ],
+    [
+     "17.2 g/mL",
+     "Forgot the volume."
+    ]
+   ],
+   "exp": "V = 26.5 − 20.0 = 6.5 mL; 17.2 ÷ 6.5 = 2.65 g/mL."
+  }
+ ],
+ "Floating and sinking": [
+  {
+   "q": "Oil (0.92 g/mL) is poured onto water (1.00 g/mL). What happens?",
+   "right": "The oil floats on the water",
+   "wrong": [
+    [
+     "The oil sinks because it is thicker and feels heavier",
+     "Lower density floats."
+    ],
+    [
+     "They mix evenly",
+     "Oil and water separate."
+    ],
+    [
+     "The water floats on top",
+     "Water is denser."
+    ]
+   ],
+   "exp": "The less dense liquid floats on top."
+  },
+  {
+   "q": "Why is it easier to float in the Dead Sea than in a pool?",
+   "right": "Its salty water is denser",
+   "wrong": [
+    [
+     "Its water is warmer, so people become less dense in it",
+     "Temperature isn't the reason."
+    ],
+    [
+     "It has waves",
+     "Not the reason."
+    ],
+    [
+     "Salt makes you lighter",
+     "Your mass doesn't change."
+    ]
+   ],
+   "exp": "Denser salt water pushes up more, so a person floats higher."
+  }
+ ],
+ "Specific gravity": [
+  {
+   "q": "A rock has a density of 2.65 g/mL; water is 1.00 g/mL. What is its specific gravity?",
+   "right": "2.65",
+   "wrong": [
+    [
+     "2.65 g/mL because it keeps the same unit as density",
+     "Specific gravity has no units."
+    ],
+    [
+     "0.377",
+     "Upside down."
+    ],
+    [
+     "1.65",
+     "Divide, don't subtract."
+    ]
+   ],
+   "exp": "2.65 g/mL ÷ 1.00 g/mL = 2.65 (no units)."
+  }
+ ]
+}

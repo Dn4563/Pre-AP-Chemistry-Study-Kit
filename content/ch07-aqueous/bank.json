@@ -1,0 +1,311 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "questions": [
+    {
+     "id": "MB-07-1",
+     "type": "mcq",
+     "topic": "Ch 7: Solubility",
+     "stem": "Which compound is insoluble in water?",
+     "options": [
+      "Pb(NO₃)₂",
+      "NH₄Cl",
+      "PbCl₂",
+      "ZnCl₂"
+     ],
+     "ans": 2,
+     "exp": "Halides are soluble except with Ag⁺, Pb²⁺ and Hg₂²⁺.",
+     "why": [
+      "Nitrates are always soluble.",
+      "Ammonium compounds are soluble.",
+      "",
+      "Zinc isn't a halide exception."
+     ]
+    },
+    {
+     "id": "MB-07-2",
+     "type": "mcq",
+     "topic": "Ch 7: Solubility",
+     "stem": "Which list has only insoluble compounds?",
+     "options": [
+      "BaSO₄, CaCO₃, Fe(OH)₃",
+      "BaSO₄, Na₂CO₃, Fe(OH)₃",
+      "AgCl, KOH, CaCO₃",
+      "PbI₂, AgNO₃, CuS"
+     ],
+     "ans": 0,
+     "exp": "Barium sulfate, a carbonate and a hydroxide (not group 1) are insoluble.",
+     "why": [
+      "",
+      "Na₂CO₃ is soluble: sodium.",
+      "KOH is soluble: group 1.",
+      "AgNO₃ is soluble: nitrate."
+     ]
+    },
+    {
+     "id": "MB-07-3",
+     "type": "mcq",
+     "topic": "Ch 7: Precipitates",
+     "stem": "Which pair of solutions forms a precipitate when mixed?",
+     "options": [
+      "K₂CO₃ and NaCl",
+      "K₂CO₃ and CaCl₂",
+      "NH₄NO₃ and KCl(aq)",
+      "NaOH and KNO₃"
+     ],
+     "ans": 1,
+     "exp": "CaCO₃ is an insoluble carbonate.",
+     "why": [
+      "KCl and Na₂CO₃ are both soluble.",
+      "",
+      "All possible products are soluble.",
+      "All possible products are soluble."
+     ]
+    },
+    {
+     "id": "MB-07-4",
+     "type": "mcq",
+     "topic": "Ch 7: Precipitates",
+     "stem": "Mixing Na₃PO₄(aq) with which solution forms NO precipitate?",
+     "options": [
+      "CaCl₂(aq)",
+      "AgNO₃(aq)",
+      "Mg(NO₃)₂(aq)",
+      "KNO₃(aq)"
+     ],
+     "ans": 3,
+     "exp": "K₃PO₄ and NaNO₃ are both soluble.",
+     "why": [
+      "Ca₃(PO₄)₂ is insoluble.",
+      "Ag₃PO₄ is insoluble.",
+      "Mg₃(PO₄)₂ is insoluble.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-07-5",
+     "type": "mcq",
+     "topic": "Ch 7: Net ionic",
+     "stem": "What is the net ionic equation for CuCl₂(aq) + 2NaOH(aq)?",
+     "options": [
+      "Cu²⁺ + 2OH⁻ → Cu(OH)₂(s)",
+      "Na⁺ + Cl⁻ → NaCl(s)",
+      "Cu²⁺ + OH⁻ → CuOH(s)",
+      "Cu²⁺(aq) + 2Cl⁻ → CuCl₂(s)"
+     ],
+     "ans": 0,
+     "exp": "Only Cu²⁺ and OH⁻ form the solid.",
+     "why": [
+      "",
+      "NaCl is soluble: those are spectators.",
+      "Cu²⁺ needs two OH⁻.",
+      "CuCl₂ is soluble."
+     ]
+    },
+    {
+     "id": "MB-07-6",
+     "type": "mcq",
+     "topic": "Ch 7: Net ionic",
+     "stem": "What is the net ionic equation for K₂SO₄(aq) + Ba(NO₃)₂(aq)?",
+     "options": [
+      "2K⁺ + 2NO₃⁻ → 2KNO₃(s)",
+      "Ba²⁺ + SO₄²⁻ → BaSO₄(s)",
+      "Ba²⁺ + 2NO₃⁻ → Ba(NO₃)₂",
+      "No reaction; all soluble"
+     ],
+     "ans": 1,
+     "exp": "Barium sulfate precipitates.",
+     "why": [
+      "KNO₃ is soluble.",
+      "",
+      "That's a reactant, not a change.",
+      "BaSO₄ is insoluble."
+     ]
+    },
+    {
+     "id": "MB-07-7",
+     "type": "mcq",
+     "topic": "Ch 7: Spectators",
+     "stem": "In 2KOH(aq) + MgCl₂(aq) → Mg(OH)₂(s) + 2KCl(aq), which ions are spectators?",
+     "options": [
+      "Mg²⁺ and OH⁻",
+      "K⁺ and OH⁻",
+      "K⁺ and Cl⁻",
+      "Mg²⁺ and Cl⁻"
+     ],
+     "ans": 2,
+     "exp": "K⁺ and Cl⁻ stay dissolved on both sides.",
+     "why": [
+      "They form the precipitate.",
+      "OH⁻ reacts.",
+      "",
+      "Mg²⁺ reacts."
+     ]
+    },
+    {
+     "id": "MB-07-8",
+     "type": "mcq",
+     "topic": "Ch 7: Complete ionic",
+     "stem": "In a complete ionic equation, how is 3Ca(NO₃)₂(aq) written?",
+     "options": [
+      "3Ca²⁺ + 3NO₃⁻",
+      "Ca₃²⁺ + (NO₃)₆⁻",
+      "3Ca + 6N + 18O",
+      "3Ca²⁺ + 6NO₃⁻"
+     ],
+     "ans": 3,
+     "exp": "3 × 1 Ca²⁺ and 3 × 2 NO₃⁻.",
+     "why": [
+      "Each Ca(NO₃)₂ has two nitrates.",
+      "Coefficients go in front of each ion.",
+      "Polyatomic ions stay whole.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-07-9",
+     "type": "mcq",
+     "topic": "Ch 7: Driving forces",
+     "stem": "HCl(aq) is added to Na₂CO₃(aq) and it fizzes. Which driving force is at work?",
+     "options": [
+      "A solid forms",
+      "Electrons move",
+      "Nothing; it's NR",
+      "A gas forms"
+     ],
+     "ans": 3,
+     "exp": "The H₂CO₃ formed breaks into CO₂ gas and water.",
+     "why": [
+      "Nothing cloudy: the products stay dissolved or leave as gas.",
+      "No charges change.",
+      "The bubbles show a reaction.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-07-10",
+     "type": "mcq",
+     "topic": "Ch 7: Acids and bases",
+     "stem": "What are the products of 2HNO₃ + Ca(OH)₂?",
+     "options": [
+      "Ca(NO₃)₂ + 2H₂O",
+      "CaNO₃ + H₂O",
+      "CaH₂ + 2HNO₃OH(aq)",
+      "No reaction"
+     ],
+     "ans": 0,
+     "exp": "Salt from the base's cation and the acid's anion, plus water.",
+     "why": [
+      "",
+      "Ca²⁺ needs two NO₃⁻.",
+      "Not the products.",
+      "Acid + base → salt + water."
+     ]
+    },
+    {
+     "id": "MB-07-11",
+     "type": "mcq",
+     "topic": "Ch 7: Acids and bases",
+     "stem": "Which is the net ionic equation for H₂SO₄(aq) + 2NaOH(aq)?",
+     "options": [
+      "2Na⁺ + SO₄²⁻ → Na₂SO₄(s)",
+      "H⁺ + OH⁻ → H₂O",
+      "H₂SO₄ → 2H⁺ + SO₄²⁻",
+      "Na⁺ + OH⁻ → NaOH"
+     ],
+     "ans": 1,
+     "exp": "Strong acid + strong base nets to H⁺ + OH⁻ → H₂O.",
+     "why": [
+      "Na₂SO₄ is soluble: spectators.",
+      "",
+      "That's just the acid splitting.",
+      "NaOH is a strong base."
+     ]
+    },
+    {
+     "id": "MB-07-12",
+     "type": "mcq",
+     "topic": "Ch 7: Redox",
+     "stem": "In Fe + CuSO₄ → FeSO₄ + Cu, which is oxidized?",
+     "options": [
+      "Fe",
+      "Cu²⁺",
+      "SO₄²⁻",
+      "Neither"
+     ],
+     "ans": 0,
+     "exp": "Fe loses two electrons: oxidized.",
+     "why": [
+      "",
+      "Cu²⁺ → Cu gains electrons: reduced.",
+      "A spectator.",
+      "Fe goes 0 → +2."
+     ]
+    },
+    {
+     "id": "MB-07-13",
+     "type": "mcq",
+     "topic": "Ch 7: Redox",
+     "stem": "In 2Mg + O₂ → 2MgO, what happens to oxygen?",
+     "options": [
+      "Oxidized, 0 to −2",
+      "Reduced, −2 to 0",
+      "Reduced, 0 to −2",
+      "No change"
+     ],
+     "ans": 2,
+     "exp": "O gains electrons (0 → −2): reduced; Mg is oxidized.",
+     "why": [
+      "Charge going down is reduction.",
+      "O₂ starts at 0.",
+      "",
+      "It goes from 0 to −2."
+     ]
+    },
+    {
+     "id": "MB-07-14",
+     "type": "mcq",
+     "topic": "Ch 7: Redox",
+     "stem": "What is the charge (oxidation number) of S in H₂SO₄? (H +1, O −2)",
+     "options": [
+      "−2 (as in S²⁻)",
+      "+6",
+      "+4",
+      "+2"
+     ],
+     "ans": 1,
+     "exp": "2 + S − 8 = 0 → S = +6.",
+     "why": [
+      "That's S²⁻ alone; in H₂SO₄ the charges must add to 0.",
+      "",
+      "2(+1) + S + 4(−2) = 0 → S = +6.",
+      "Sum doesn't reach 0."
+     ]
+    },
+    {
+     "id": "MB-07-15",
+     "type": "mcq",
+     "topic": "Ch 7: Redox",
+     "stem": "Which reaction is NOT redox?",
+     "options": [
+      "Zn + 2HCl → ZnCl₂ + H₂",
+      "2Na + Cl₂ → 2NaCl",
+      "NaCl + AgNO₃ → AgCl + NaNO₃",
+      "CH₄(g) + 2O₂ → CO₂ + 2H₂O(g)"
+     ],
+     "ans": 2,
+     "exp": "In a double displacement every ion keeps its charge.",
+     "why": [
+      "Zn 0 → +2; H +1 → 0.",
+      "Na 0 → +1; Cl 0 → −1.",
+      "",
+      "C −4 → +4; O 0 → −2."
+     ]
+    }
+   ]
+  }
+ ]
+}

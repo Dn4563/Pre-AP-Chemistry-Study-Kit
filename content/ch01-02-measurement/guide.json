@@ -1,0 +1,217 @@
+{
+ "flows": [
+  {
+   "id": "F1",
+   "title": "Steps of the scientific method",
+   "deck": 1,
+   "steps": [
+    "Purpose: the question",
+    "Hypothesis: a testable if…then prediction",
+    "Experiment: change the independent variable, measure the dependent one",
+    "Observations and measurements",
+    "Analysis: tables, graphs, calculations",
+    "Conclusion: answer the purpose; was the hypothesis supported?"
+   ]
+  },
+  {
+   "id": "F2",
+   "title": "Counting significant figures",
+   "deck": 4,
+   "steps": [
+    "Nonzero digits always count",
+    "Zeros between digits count",
+    "Trailing zeros count only if there's a decimal point",
+    "Leading zeros never count",
+    "Exact counts have infinite sig figs"
+   ]
+  },
+  {
+   "id": "F3",
+   "title": "Rounding an answer",
+   "deck": 4,
+   "steps": [
+    "+ or −: keep the fewest decimal places",
+    "× or ÷: keep the fewest sig figs",
+    "Drop digit 0–4: leave; 6–9: round up"
+   ]
+  },
+  {
+   "id": "F4",
+   "title": "Dimensional analysis",
+   "deck": 5,
+   "steps": [
+    "Write the given number and unit",
+    "Multiply by a conversion factor with the old unit on the bottom",
+    "Chain factors if there's no direct one",
+    "Cancel units; only the wanted unit is left",
+    "Round to the right sig figs"
+   ]
+  },
+  {
+   "id": "F5",
+   "title": "Percent error and uncertainty",
+   "deck": 4,
+   "steps": [
+    "Percent error = |observed − accepted| ÷ accepted × 100",
+    "Mean = average of the trials",
+    "Absolute deviation = |trial − mean|",
+    "Average deviation = average of those; report mean ± average deviation"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Metric prefixes (from your study guide)",
+   "deck": 3,
+   "rows": [
+    [
+     "Prefix",
+     "Meaning",
+     "Example"
+    ],
+    [
+     "kilo- (k)",
+     "1000 ×",
+     "1000 m = 1 km; 1000 g = 1 kg"
+    ],
+    [
+     "(base)",
+     "1",
+     "m, g, L"
+    ],
+    [
+     "centi- (c)",
+     "1/100",
+     "100 cm = 1 m; 100 cg = 1 g"
+    ],
+    [
+     "milli- (m)",
+     "1/1000",
+     "1000 mm = 1 m; 10 mm = 1 cm; 10 mg = 1 cg"
+    ],
+    [
+     "micro- (µ)",
+     "10⁻⁶",
+     "10⁶ µg = 1 g"
+    ],
+    [
+     "pico- (p)",
+     "10⁻¹²",
+     "10¹² pL = 1 L"
+    ]
+   ]
+  },
+  {
+   "title": "SI base units",
+   "deck": 3,
+   "rows": [
+    [
+     "Quantity",
+     "Base unit"
+    ],
+    [
+     "Length",
+     "meter (m)"
+    ],
+    [
+     "Mass",
+     "kilogram (kg)"
+    ],
+    [
+     "Time",
+     "second (s)"
+    ],
+    [
+     "Temperature",
+     "kelvin (K)"
+    ]
+   ]
+  },
+  {
+   "title": "Sig-fig examples",
+   "deck": 4,
+   "rows": [
+    [
+     "Number",
+     "Sig figs",
+     "Why"
+    ],
+    [
+     "0.0042",
+     "2",
+     "Leading zeros hold place"
+    ],
+    [
+     "1005",
+     "4",
+     "Zeros between digits count"
+    ],
+    [
+     "400.",
+     "3",
+     "Decimal point: trailing zeros count"
+    ],
+    [
+     "4200",
+     "2",
+     "No decimal: trailing zeros don't count"
+    ],
+    [
+     "0.0400",
+     "3",
+     "Trailing zeros after the decimal count"
+    ],
+    [
+     "49 puppies",
+     "Infinite",
+     "Counted"
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Formulas",
+   "kind": "list",
+   "items": [
+    "Density: D = m / V (g/mL or g/cm³); 1 mL = 1 cm³",
+    "Volume of a box: L × W × H",
+    "K = °C + 273 (273.15 on the midterm guide); °C = K − 273",
+    "°C = 5/9 × (°F − 32)",
+    "Percent error = |observed − accepted| ÷ accepted × 100",
+    "Average deviation = average of |trial − mean|; report mean ± it"
+   ]
+  },
+  {
+   "title": "Sig-fig rules",
+   "kind": "list",
+   "items": [
+    "Nonzero digits count; zeros between digits count",
+    "Trailing zeros count only with a decimal point; leading zeros never count",
+    "Counted numbers: infinite",
+    "+/−: fewest decimal places. ×/÷: fewest sig figs",
+    "Read instruments one place past the smallest marking"
+   ]
+  },
+  {
+   "title": "Scientific notation",
+   "kind": "list",
+   "items": [
+    "One digit (1–9) before the decimal",
+    "Decimal moves left → exponent up; right → exponent down",
+    "× : multiply coefficients, add exponents",
+    "÷ : divide coefficients, subtract exponents",
+    "+/− : match exponents first"
+   ]
+  },
+  {
+   "title": "Scientific method",
+   "kind": "list",
+   "items": [
+    "Purpose → hypothesis → experiment → observations → analysis → conclusion",
+    "Independent variable: you change it. Dependent: you measure it",
+    "Theory explains why; law describes what"
+   ]
+  }
+ ]
+}

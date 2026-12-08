@@ -1,0 +1,977 @@
+{
+ "sections": [
+  {
+   "name": "MCQ: scientific method and lab",
+   "mode": "practice",
+   "tips": [
+    "Write the setup on paper before you pick an answer: units on every number.",
+    "Sig figs: decide the rule (+/− uses decimal places, ×/÷ uses sig figs) before you round."
+   ],
+   "questions": [
+    {
+     "id": "A1",
+     "type": "mcq",
+     "topic": "Scientific method",
+     "stem": "A student tests whether the mass of a paper airplane affects how far it flies. Which pair is the independent and dependent variable?",
+     "options": [
+      "Distance flown; mass of the airplane being tested",
+      "Paper type; distance",
+      "Mass; paper type",
+      "Mass; distance flown"
+     ],
+     "ans": 3,
+     "exp": "The variable changed on purpose is independent; the one measured is dependent.",
+     "why": [
+      "Reversed: distance is measured, mass is changed.",
+      "Paper type is kept the same.",
+      "Paper type isn't measured.",
+      ""
+     ]
+    },
+    {
+     "id": "A2",
+     "type": "mcq",
+     "topic": "Scientific method",
+     "stem": "Which sentence from a lab report is the analysis?",
+     "options": [
+      "Heavier objects will fall more slowly than light ones",
+      "The ball fell 2.0 m in 0.64 s",
+      "The graph shows time doubles when mass doubles",
+      "To find how mass affects fall time"
+     ],
+     "ans": 2,
+     "exp": "Analysis interprets the data to find patterns.",
+     "why": [
+      "That's a prediction: hypothesis.",
+      "That's a raw measurement.",
+      "",
+      "That's the purpose."
+     ]
+    },
+    {
+     "id": "A3",
+     "type": "mcq",
+     "topic": "Theory and law",
+     "stem": "What is the difference between a theory and a natural law?",
+     "options": [
+      "A law is just a theory that has been proven true forever",
+      "A theory explains why; a law describes what",
+      "A theory is a guess",
+      "They mean the same"
+     ],
+     "ans": 1,
+     "exp": "Theories explain; laws describe what always happens.",
+     "why": [
+      "Theories never 'become' laws; they do different jobs.",
+      "",
+      "Theories are well tested.",
+      "They differ."
+     ]
+    },
+    {
+     "id": "A4",
+     "type": "mcq",
+     "topic": "Lab equipment",
+     "stem": "Which reading of a graduated cylinder marked every 1 mL is recorded correctly?",
+     "options": [
+      "36.5 mL",
+      "36 mL, since the markings are only every 1 mL apart",
+      "36.52 mL",
+      "40 mL"
+     ],
+     "ans": 0,
+     "exp": "Read to one decimal past the smallest marking.",
+     "why": [
+      "",
+      "Estimate one place past the marks.",
+      "Two estimated digits.",
+      "Too rough."
+     ]
+    },
+    {
+     "id": "A5",
+     "type": "mcq",
+     "topic": "Lab safety",
+     "stem": "Which is a reason to wear goggles even when only water is being heated?",
+     "options": [
+      "Goggles help you read the thermometer more precisely",
+      "Water gives off toxic fumes",
+      "It's only a rule for acids",
+      "Boiling water can splash and burn your eyes"
+     ],
+     "ans": 3,
+     "exp": "Heat, chemicals and glass are all eye hazards.",
+     "why": [
+      "They don't affect readings.",
+      "It doesn't.",
+      "Goggles are for all lab work.",
+      ""
+     ]
+    },
+    {
+     "id": "A6",
+     "type": "mcq",
+     "topic": "Lab equipment",
+     "stem": "To measure 7.50 mL of acid exactly, which tool should you use?",
+     "options": [
+      "A 100 mL beaker, because it has a spout for pouring",
+      "A test tube",
+      "A pipette",
+      "A thermometer"
+     ],
+     "ans": 2,
+     "exp": "Pipettes deliver small exact volumes.",
+     "why": [
+      "Beakers are not precise.",
+      "No markings.",
+      "",
+      "Measures temperature."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MCQ: notation, sig figs and units",
+   "mode": "practice",
+   "tips": [
+    "Write the setup on paper before you pick an answer: units on every number.",
+    "Sig figs: decide the rule (+/− uses decimal places, ×/÷ uses sig figs) before you round."
+   ],
+   "questions": [
+    {
+     "id": "B1",
+     "type": "mcq",
+     "topic": "Sig figs",
+     "stem": "Which measurement has 4 significant figures?",
+     "options": [
+      "0.04020 g",
+      "4020 g, since it has four digits that are written down",
+      "0.0402 g",
+      "40.2 g"
+     ],
+     "ans": 0,
+     "exp": "4, 0 (between), 2 and the final 0 after the decimal: 4.",
+     "why": [
+      "",
+      "The trailing zero has no decimal: 3 sig figs.",
+      "3 sig figs.",
+      "3 sig figs."
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "mcq",
+     "topic": "Sig figs",
+     "stem": "(4.0 × 10³)(2.11 × 10⁻¹) = ? with correct sig figs",
+     "options": [
+      "8.44 × 10² because 2.11 has three significant figures",
+      "8.4 × 10²",
+      "8.4 × 10⁻³",
+      "6.1 × 10²"
+     ],
+     "ans": 1,
+     "exp": "4.0 × 2.11 = 8.44 → 8.4 (2 sig figs); 10³⁺⁽⁻¹⁾ = 10².",
+     "why": [
+      "4.0 has only two.",
+      "",
+      "Add exponents: 3 + (−1) = 2.",
+      "Multiply, don't add."
+     ]
+    },
+    {
+     "id": "B3",
+     "type": "mcq",
+     "topic": "Sig figs",
+     "stem": "A student adds 25.0 g + 1.255 g + 0.43 g. What does she report?",
+     "options": [
+      "26.685 g, because the calculator shows that number exactly",
+      "26.7 g",
+      "26.69 g",
+      "27 g"
+     ],
+     "ans": 1,
+     "exp": "26.685 → 26.7 g (one decimal place).",
+     "why": [
+      "Round to one decimal place.",
+      "",
+      "25.0 has one decimal place.",
+      "Too few digits."
+     ]
+    },
+    {
+     "id": "B4",
+     "type": "mcq",
+     "topic": "Scientific notation",
+     "stem": "2.3 × 10³ + 4.1 × 10² = ?",
+     "options": [
+      "6.4 × 10⁵ because you add the coefficients and exponents",
+      "6.4 × 10³",
+      "2.7 × 10³",
+      "2.71 × 10²"
+     ],
+     "ans": 2,
+     "exp": "2300 + 410 = 2710; tenths of 10³ place → 2.7 × 10³.",
+     "why": [
+      "Match exponents first.",
+      "4.1 × 10² is 0.41 × 10³.",
+      "",
+      "Wrong exponent."
+     ]
+    },
+    {
+     "id": "B5",
+     "type": "mcq",
+     "topic": "Conversions",
+     "stem": "How many micrograms are in 0.025 g?",
+     "options": [
+      "0.000000025 µg because micro- is a very tiny prefix",
+      "25 µg",
+      "2500 µg",
+      "25,000 µg"
+     ],
+     "ans": 3,
+     "exp": "0.025 g × 10⁶ µg/g = 25,000 µg.",
+     "why": [
+      "Small unit → more of them.",
+      "That's mg.",
+      "Off by 10.",
+      ""
+     ]
+    },
+    {
+     "id": "B6",
+     "type": "mcq",
+     "topic": "Conversions",
+     "stem": "A runner goes 3.10 mi (1 mi = 1.609 km). How many meters is that?",
+     "options": [
+      "4990 m",
+      "4.99 m, since 3.10 mi is 4.99 when it is converted",
+      "1930 m",
+      "499 m"
+     ],
+     "ans": 0,
+     "exp": "3.10 × 1.609 = 4.99 km = 4990 m (3 sig figs).",
+     "why": [
+      "",
+      "That's in km; convert to m.",
+      "Divided by 1.609.",
+      "Off by 10."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MCQ: density, temperature, error",
+   "mode": "practice",
+   "tips": [
+    "Write the setup on paper before you pick an answer: units on every number.",
+    "Sig figs: decide the rule (+/− uses decimal places, ×/÷ uses sig figs) before you round."
+   ],
+   "questions": [
+    {
+     "id": "C1",
+     "type": "mcq",
+     "topic": "Density",
+     "stem": "A 54.0 g metal cube is 3.00 cm on each side. Which liquid would it float in?",
+     "options": [
+      "Water (1.00 g/mL), because metals always float on water",
+      "Mercury (13.6 g/mL)",
+      "Oil (0.92 g/mL)",
+      "Alcohol (0.79 g/mL)"
+     ],
+     "ans": 1,
+     "exp": "V = 27.0 cm³; D = 2.00 g/cm³; it floats only in a denser liquid.",
+     "why": [
+      "Its density is 2.00 g/cm³: it sinks in water.",
+      "",
+      "Sinks.",
+      "Sinks."
+     ]
+    },
+    {
+     "id": "C2",
+     "type": "mcq",
+     "topic": "Density",
+     "stem": "Gold is 19.3 g/cm³. What volume does 96.5 g of gold take up?",
+     "options": [
+      "5.00 cm³",
+      "1860 cm³ because volume equals density times mass",
+      "0.200 cm³",
+      "77.2 cm³"
+     ],
+     "ans": 0,
+     "exp": "V = 96.5 ÷ 19.3 = 5.00 cm³.",
+     "why": [
+      "",
+      "V = m ÷ D.",
+      "D ÷ m.",
+      "Subtracted."
+     ]
+    },
+    {
+     "id": "C3",
+     "type": "mcq",
+     "topic": "Temperature",
+     "stem": "Which is the same temperature as −40 °C?",
+     "options": [
+      "−313 K, since you subtract 273 from the Celsius value",
+      "313 K",
+      "40 K",
+      "233 K"
+     ],
+     "ans": 3,
+     "exp": "K = −40 + 273 = 233 K.",
+     "why": [
+      "Add 273 to go to K.",
+      "−40 + 273 = 233.",
+      "Sign error.",
+      ""
+     ]
+    },
+    {
+     "id": "C4",
+     "type": "mcq",
+     "topic": "Percent error",
+     "stem": "A student measures 9.6 m/s² for gravity; accepted is 9.81 m/s². Percent error?",
+     "options": [
+      "2.2% because you divide the difference by the measured value",
+      "0.21%",
+      "2.1%",
+      "98%"
+     ],
+     "ans": 2,
+     "exp": "|9.6 − 9.81| ÷ 9.81 × 100 = 2.1%.",
+     "why": [
+      "Divide by the accepted value.",
+      "Multiply by 100.",
+      "",
+      "That's the ratio."
+     ]
+    },
+    {
+     "id": "C5",
+     "type": "mcq",
+     "topic": "Accuracy and precision",
+     "stem": "Three trials: 1.13, 1.12, 1.14 g/mL; accepted 1.13 g/mL. Which describes them?",
+     "options": [
+      "Precise but not accurate, since they differ slightly",
+      "Accurate but not precise",
+      "Accurate and precise",
+      "Neither"
+     ],
+     "ans": 2,
+     "exp": "Close to each other AND to the accepted value.",
+     "why": [
+      "They match the accepted value too.",
+      "They're close together.",
+      "",
+      "Both apply."
+     ]
+    },
+    {
+     "id": "C6",
+     "type": "mcq",
+     "topic": "Accuracy and precision",
+     "stem": "Which data set has the best precision?",
+     "options": [
+      "4.50, 4.51, 4.50 g",
+      "4.80, 4.20, 4.50 g, since they average to 4.50 g exactly",
+      "4.1, 4.9, 4.6 g",
+      "3.0, 4.5, 6.0 g"
+     ],
+     "ans": 0,
+     "exp": "Precision = smallest spread between trials.",
+     "why": [
+      "",
+      "A good average isn't precision; the spread is big.",
+      "Wide spread.",
+      "Widest spread."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "True or false",
+   "mode": "practice",
+   "tips": [],
+   "questions": [
+    {
+     "id": "T1",
+     "type": "tf",
+     "topic": "Scientific method",
+     "stem": "A hypothesis is written after the conclusion.",
+     "ans": false,
+     "exp": "The hypothesis comes before the experiment."
+    },
+    {
+     "id": "T2",
+     "type": "tf",
+     "topic": "Theory and law",
+     "stem": "A natural law explains why something happens.",
+     "ans": false,
+     "exp": "Laws describe what happens; theories explain why."
+    },
+    {
+     "id": "T3",
+     "type": "tf",
+     "topic": "Lab equipment",
+     "stem": "A beaker is the best tool for measuring an exact volume.",
+     "ans": false,
+     "exp": "Use a graduated cylinder or pipette."
+    },
+    {
+     "id": "T4",
+     "type": "tf",
+     "topic": "Sig figs",
+     "stem": "The zeros in 0.0042 are significant.",
+     "ans": false,
+     "exp": "Leading zeros only hold place."
+    },
+    {
+     "id": "T5",
+     "type": "tf",
+     "topic": "Sig figs",
+     "stem": "400. (with a decimal point) has 3 significant figures.",
+     "ans": true,
+     "exp": "The decimal point makes the trailing zeros count."
+    },
+    {
+     "id": "T6",
+     "type": "tf",
+     "topic": "Sig figs",
+     "stem": "When multiplying, round to the fewest decimal places.",
+     "ans": false,
+     "exp": "×/÷ uses the fewest sig figs; +/− uses decimal places."
+    },
+    {
+     "id": "T7",
+     "type": "tf",
+     "topic": "Temperature",
+     "stem": "Kelvin temperatures can be negative.",
+     "ans": false,
+     "exp": "Kelvin starts at absolute zero."
+    },
+    {
+     "id": "T8",
+     "type": "tf",
+     "topic": "Density",
+     "stem": "An object less dense than water floats in water.",
+     "ans": true,
+     "exp": "Less dense floats."
+    },
+    {
+     "id": "T9",
+     "type": "tf",
+     "topic": "Units",
+     "stem": "1 mL equals 1 cm³.",
+     "ans": true,
+     "exp": "Same volume."
+    },
+    {
+     "id": "T10",
+     "type": "tf",
+     "topic": "Accuracy and precision",
+     "stem": "Results can be precise without being accurate.",
+     "ans": true,
+     "exp": "Close together but far from the accepted value."
+    }
+   ]
+  },
+  {
+   "name": "Count the sig figs",
+   "mode": "practice",
+   "tips": [],
+   "questions": [
+    {
+     "id": "L1",
+     "type": "label",
+     "topic": "Sig figs",
+     "stem": "How many significant figures does each number have?",
+     "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "Infinite"
+     ],
+     "items": [
+      {
+       "t": "0.0070",
+       "ans": 1,
+       "exp": "Leading zeros don't count; the final 0 after the decimal does: 7 and 0."
+      },
+      {
+       "t": "3010",
+       "ans": 2,
+       "exp": "No decimal point: the trailing 0 doesn't count; the middle 0 does."
+      },
+      {
+       "t": "3010.",
+       "ans": 3,
+       "exp": "The decimal point makes the trailing zero count."
+      },
+      {
+       "t": "20.50",
+       "ans": 3,
+       "exp": "2, 0 (between), 5 and the final 0 after the decimal: 4."
+      },
+      {
+       "t": "24 students",
+       "ans": 4,
+       "exp": "Counted: infinite."
+      },
+      {
+       "t": "5 × 10³",
+       "ans": 0,
+       "exp": "Only the coefficient's digits count: 5."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Typed: conversions and calculations",
+   "mode": "practice",
+   "tips": [
+    "Type the number with its unit, like 4.50 g, then press Check Answer. If your answer is right but written differently, use I got it."
+   ],
+   "questions": [
+    {
+     "id": "D1",
+     "type": "frq",
+     "topic": "Metric conversions",
+     "title": "Metric conversions",
+     "stem": "Convert. Give the number and unit.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "275 cg to g",
+       "model": "2.75 g",
+       "accept": [
+        "2.75 g",
+        "2.75g",
+        "2.75"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "6.2 kg to g",
+       "model": "6200 g",
+       "accept": [
+        "6200 g",
+        "6200",
+        "6,200 g",
+        "6.2×10^3 g"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "0.45 g to mg",
+       "model": "450 mg",
+       "accept": [
+        "450 mg",
+        "450"
+       ]
+      },
+      {
+       "k": "d",
+       "prompt": "8500 µg to mg",
+       "model": "8.5 mg",
+       "accept": [
+        "8.5 mg",
+        "8.5"
+       ]
+      },
+      {
+       "k": "e",
+       "prompt": "0.73 km to m",
+       "model": "730 m",
+       "accept": [
+        "730 m",
+        "730"
+       ]
+      },
+      {
+       "k": "f",
+       "prompt": "42 mm to cm",
+       "model": "4.2 cm",
+       "accept": [
+        "4.2 cm",
+        "4.2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "D2",
+     "type": "frq",
+     "topic": "English-metric",
+     "title": "English and metric",
+     "stem": "Convert, using 1 in = 2.54 cm, 1 tsp = 5.00 mL and 12 in = 1 ft.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "8.00 in to cm",
+       "model": "8.00 in × 2.54 cm/in = 20.3 cm",
+       "accept": [
+        "20.3 cm",
+        "20.3"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "2.50 tsp to mL",
+       "model": "2.50 tsp × 5.00 mL/tsp = 12.5 mL",
+       "accept": [
+        "12.5 mL",
+        "12.5"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "3.00 ft to cm",
+       "model": "3.00 ft × 12 in/ft × 2.54 cm/in = 91.4 cm",
+       "accept": [
+        "91.4 cm",
+        "91.4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "D3",
+     "type": "frq",
+     "topic": "Temperature",
+     "title": "Temperature",
+     "stem": "Convert. Use K = °C + 273.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "37 °C to K",
+       "model": "310 K",
+       "accept": [
+        "310 K",
+        "310"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "200 K to °C",
+       "model": "−73 °C",
+       "accept": [
+        "-73 °C",
+        "−73 °C",
+        "-73",
+        "−73",
+        "-73 C",
+        "-73°C"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "50 °F to °C",
+       "model": "5/9 × (50 − 32) = 10 °C",
+       "accept": [
+        "10 °C",
+        "10",
+        "10 C",
+        "10°C"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "D4",
+     "type": "frq",
+     "topic": "Density",
+     "title": "Density problems",
+     "stem": "Show the formula, then type the answer with its unit.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "A 30.0 g sample takes up 12.0 mL. Density?",
+       "model": "D = 30.0 ÷ 12.0 = 2.50 g/mL",
+       "accept": [
+        "2.50 g/mL",
+        "2.50g/mL",
+        "2.50"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "Water rises from 15.0 mL to 19.0 mL when a 34.0 g object sinks. Density?",
+       "model": "V = 4.0 mL; D = 34.0 ÷ 4.0 = 8.5 g/mL",
+       "accept": [
+        "8.5 g/mL",
+        "8.5"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "A liquid's density is 0.80 g/mL. Mass of 50.0 mL?",
+       "model": "m = 0.80 × 50.0 = 40. g",
+       "accept": [
+        "40. g",
+        "40 g",
+        "40.",
+        "40"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "D5",
+     "type": "frq",
+     "topic": "Sig figs",
+     "title": "Calculate with sig figs",
+     "stem": "Give each answer with the right number of significant figures (no unit needed).",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "14.2 + 0.355",
+       "model": "14.555 → 14.6 (one decimal place)",
+       "accept": [
+        "14.6"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "6.0 × 3.14",
+       "model": "18.84 → 19 (2 sig figs)",
+       "accept": [
+        "19"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "9.871 − 2.1",
+       "model": "7.771 → 7.8",
+       "accept": [
+        "7.8"
+       ]
+      },
+      {
+       "k": "d",
+       "prompt": "125 ÷ 2.50",
+       "model": "50.0 (3 sig figs)",
+       "accept": [
+        "50.0"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mock test",
+   "mode": "exam",
+   "exam": "Mock test",
+   "examTips": [
+    "Your Ch 1-2 study guide lists the test as 15 vocabulary MCQ, 10 theory MCQ, 1 SI conversion, 1 SI↔English conversion and 1 percent error problem. This mock follows that shape on a smaller scale.",
+    "Turn the Timer on and finish before you check results."
+   ],
+   "tips": [
+    "Write the setup on paper before you pick an answer: units on every number.",
+    "Sig figs: decide the rule (+/− uses decimal places, ×/÷ uses sig figs) before you round."
+   ],
+   "questions": [
+    {
+     "id": "M1",
+     "type": "mcq",
+     "topic": "Scientific method",
+     "stem": "A student changes water temperature and times how long sugar takes to dissolve. What is the time?",
+     "options": [
+      "The independent variable, since it's set by the stopwatch",
+      "The hypothesis",
+      "The purpose",
+      "The dependent variable"
+     ],
+     "ans": 3,
+     "exp": "Measured response = dependent variable.",
+     "why": [
+      "Time is measured, not chosen.",
+      "Not a prediction.",
+      "Not the question.",
+      ""
+     ]
+    },
+    {
+     "id": "M2",
+     "type": "mcq",
+     "topic": "Theory and law",
+     "stem": "\"Energy is never created or destroyed\" is best called a…",
+     "options": [
+      "Theory, because it explains why energy behaves this way",
+      "Natural law",
+      "Hypothesis",
+      "Conclusion"
+     ],
+     "ans": 1,
+     "exp": "It describes what always happens: a law.",
+     "why": [
+      "It describes, not explains.",
+      "",
+      "Tested countless times.",
+      "Not one experiment's answer."
+     ]
+    },
+    {
+     "id": "M3",
+     "type": "mcq",
+     "topic": "Sig figs",
+     "stem": "How many significant figures does 0.002050 have?",
+     "options": [
+      "4",
+      "7, because every digit shown after the decimal point counts",
+      "3",
+      "2"
+     ],
+     "ans": 0,
+     "exp": "2, 0, 5, 0: 4 sig figs.",
+     "why": [
+      "",
+      "Leading zeros don't count.",
+      "The final zero counts.",
+      "Middle and final zeros count."
+     ]
+    },
+    {
+     "id": "M4",
+     "type": "mcq",
+     "topic": "Units",
+     "stem": "Which list has only SI base units?",
+     "options": [
+      "Meter, gram, minute and degree Celsius, all used in the lab",
+      "Liter, kilogram, second, kelvin",
+      "Meter, kilogram, second, kelvin",
+      "Inch, pound, second"
+     ],
+     "ans": 2,
+     "exp": "Length m, mass kg, time s, temperature K.",
+     "why": [
+      "Gram, minute and °C aren't base units.",
+      "Liter is derived.",
+      "",
+      "English units."
+     ]
+    },
+    {
+     "id": "M5",
+     "type": "mcq",
+     "topic": "Temperature",
+     "stem": "Why can't a Kelvin temperature be negative?",
+     "options": [
+      "Kelvin thermometers do not have a minus sign printed on them",
+      "0 K is the coldest possible temperature",
+      "0 K is water's freezing point",
+      "Kelvin is only for hot things"
+     ],
+     "ans": 1,
+     "exp": "Kelvin starts at absolute zero.",
+     "why": [
+      "It's physics, not the thermometer.",
+      "",
+      "That's 273 K.",
+      "It covers all temperatures."
+     ]
+    },
+    {
+     "id": "M6",
+     "type": "mcq",
+     "topic": "Density",
+     "stem": "Ice floats on water. What does that tell you?",
+     "options": [
+      "Ice has more mass than the same volume of liquid water",
+      "Ice is lighter in total",
+      "Ice is denser",
+      "Ice is less dense than liquid water"
+     ],
+     "ans": 3,
+     "exp": "Less dense objects float.",
+     "why": [
+      "More mass per volume would sink.",
+      "Floating depends on density, not total mass.",
+      "Then it would sink.",
+      ""
+     ]
+    },
+    {
+     "id": "M7",
+     "type": "frq",
+     "topic": "Metric conversions",
+     "title": "SI conversion",
+     "stem": "Convert, showing the conversion factor.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "0.0384 kg to g",
+       "model": "0.0384 kg × 1000 g/kg = 38.4 g",
+       "accept": [
+        "38.4 g",
+        "38.4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M8",
+     "type": "frq",
+     "topic": "English-metric",
+     "title": "SI ↔ English conversion",
+     "stem": "Use 1 in = 2.54 cm.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "A board is 76.2 cm long. How long is it in inches?",
+       "model": "76.2 cm × 1 in/2.54 cm = 30.0 in",
+       "accept": [
+        "30.0 in",
+        "30.0",
+        "30 in"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M9",
+     "type": "frq",
+     "topic": "Percent error",
+     "title": "Percent error",
+     "stem": "A student measures a block: 3.0 cm × 4.0 cm × 2.5 cm. The accepted volume is 31.6 cm³.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Volume from the measurements (cm³)?",
+       "model": "3.0 × 4.0 × 2.5 = 30. cm³",
+       "accept": [
+        "30. cm³",
+        "30 cm³",
+        "30.",
+        "30",
+        "30 cm3"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "Percent error?",
+       "model": "|30. − 31.6| ÷ 31.6 × 100 = 5.1%",
+       "accept": [
+        "5.1%",
+        "5.1",
+        "5.1 %"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

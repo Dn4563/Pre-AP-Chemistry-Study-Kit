@@ -1,0 +1,772 @@
+{
+ "sections": [
+  {
+   "name": "MCQ: solubility and precipitates",
+   "mode": "practice",
+   "tips": [
+    "Solubility: start at rule 1 and stop at the first rule that fits.",
+    "Only (aq) strong electrolytes split into ions; (s), (l) and (g) stay together.",
+    "Oxidized = charge goes up (lost e⁻); reduced = charge goes down (gained e⁻)."
+   ],
+   "questions": [
+    {
+     "id": "A1",
+     "type": "mcq",
+     "topic": "Solubility",
+     "stem": "Which list has only soluble compounds?",
+     "options": [
+      "Silver chloride, sodium nitrate and potassium sulfate in water",
+      "Barium sulfate, sodium chloride, KNO₃",
+      "Calcium nitrate, copper(II) chloride, ammonium phosphate",
+      "Calcium carbonate, KCl, NaNO₃"
+     ],
+     "ans": 2,
+     "exp": "Nitrate, chloride (not Ag/Pb/Hg₂), and ammonium: all soluble.",
+     "why": [
+      "AgCl is insoluble.",
+      "BaSO₄ is insoluble.",
+      "",
+      "CaCO₃ is insoluble."
+     ]
+    },
+    {
+     "id": "A2",
+     "type": "mcq",
+     "topic": "Precipitates",
+     "stem": "AgNO₃(aq) + CuCl₂(aq) are mixed. What is the precipitate?",
+     "options": [
+      "Cu(NO₃)₂, because copper compounds are colored solids",
+      "CuAg",
+      "No precipitate",
+      "AgCl"
+     ],
+     "ans": 3,
+     "exp": "Ag⁺ + Cl⁻ → AgCl(s).",
+     "why": [
+      "Nitrates are soluble.",
+      "Not a compound.",
+      "AgCl forms.",
+      ""
+     ]
+    },
+    {
+     "id": "A3",
+     "type": "mcq",
+     "topic": "Precipitates",
+     "stem": "Which mixture forms a precipitate?",
+     "options": [
+      "AgNO₃(aq) + NaOH(aq)",
+      "KCl(aq) + NaNO₃(aq), because two salt solutions always react",
+      "NaCl(aq) + KNO₃(aq)",
+      "HCl(aq) + NaNO₃(aq)"
+     ],
+     "ans": 0,
+     "exp": "AgOH is an insoluble hydroxide.",
+     "why": [
+      "",
+      "All products soluble.",
+      "All soluble.",
+      "All soluble."
+     ]
+    },
+    {
+     "id": "A4",
+     "type": "mcq",
+     "topic": "Solubility",
+     "stem": "Which is insoluble in water?",
+     "options": [
+      "Cu(NO₃)₂, because copper is a heavy transition metal",
+      "Cu(OH)₂",
+      "CuSO₄",
+      "CuCl₂"
+     ],
+     "ans": 1,
+     "exp": "Hydroxides are insoluble except group 1 and NH₄⁺.",
+     "why": [
+      "Nitrates are always soluble.",
+      "",
+      "Soluble (Cu isn't an exception).",
+      "Soluble."
+     ]
+    },
+    {
+     "id": "A5",
+     "type": "mcq",
+     "topic": "Microchemistry",
+     "stem": "In a well plate, SrCl₂ is mixed with each sodium salt. Which gives NO precipitate?",
+     "options": [
+      "Na₂CO₃, since sodium carbonate is soluble in water by itself",
+      "Na₂SO₄",
+      "NaNO₃",
+      "Na₃PO₄"
+     ],
+     "ans": 2,
+     "exp": "Sr(NO₃)₂ and NaCl are both soluble.",
+     "why": [
+      "SrCO₃ forms and is insoluble.",
+      "SrSO₄ is insoluble.",
+      "",
+      "Sr₃(PO₄)₂ is insoluble."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MCQ: ionic equations",
+   "mode": "practice",
+   "tips": [
+    "Solubility: start at rule 1 and stop at the first rule that fits.",
+    "Only (aq) strong electrolytes split into ions; (s), (l) and (g) stay together.",
+    "Oxidized = charge goes up (lost e⁻); reduced = charge goes down (gained e⁻)."
+   ],
+   "questions": [
+    {
+     "id": "B1",
+     "type": "mcq",
+     "topic": "Net ionic",
+     "stem": "What is the net ionic equation for BaCl₂(aq) + Na₂SO₄(aq)?",
+     "options": [
+      "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+      "2Na⁺(aq) + 2Cl⁻(aq) → 2NaCl(s), the salt from the swap",
+      "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl",
+      "Ba²⁺ + 2Cl⁻ → BaCl₂(s)"
+     ],
+     "ans": 0,
+     "exp": "Only Ba²⁺ and SO₄²⁻ change.",
+     "why": [
+      "",
+      "NaCl is soluble; those are spectators.",
+      "Molecular equation.",
+      "BaCl₂ is soluble."
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "mcq",
+     "topic": "Spectators",
+     "stem": "Which pair could be spectator ions in a reaction?",
+     "options": [
+      "Ag⁺ and Cl⁻, since both are common ions found in solutions",
+      "Ba²⁺ and SO₄²⁻",
+      "H⁺ and OH⁻",
+      "NH₄⁺ and Cl⁻"
+     ],
+     "ans": 3,
+     "exp": "NH₄⁺ and Cl⁻ stay dissolved.",
+     "why": [
+      "They form AgCl(s).",
+      "Form BaSO₄(s).",
+      "Form water.",
+      ""
+     ]
+    },
+    {
+     "id": "B3",
+     "type": "mcq",
+     "topic": "Net ionic",
+     "stem": "Fe₂(SO₄)₃(aq) + 3Na₂S(aq) → Fe₂S₃(s) + 3Na₂SO₄(aq). Net ionic equation?",
+     "options": [
+      "Fe³⁺(aq) + S²⁻(aq) → FeS(s), using one ion of each kind",
+      "2Fe³⁺(aq) + 3S²⁻(aq) → Fe₂S₃(s)",
+      "6Na⁺ + 3SO₄²⁻ → 3Na₂SO₄",
+      "Fe₂S₃(s) → 2Fe³⁺ + 3S²⁻"
+     ],
+     "ans": 1,
+     "exp": "2 Fe³⁺ and 3 S²⁻ make Fe₂S₃.",
+     "why": [
+      "Charges and the formula must match Fe₂S₃.",
+      "",
+      "Spectators.",
+      "Backward."
+     ]
+    },
+    {
+     "id": "B4",
+     "type": "mcq",
+     "topic": "Complete ionic",
+     "stem": "In the complete ionic equation for Pb(NO₃)₂(aq) + 2KCl(aq), how is the left side written?",
+     "options": [
+      "Pb²⁺ + NO₃⁻ + K⁺ + Cl⁻, one ion of each type",
+      "Pb(NO₃)₂ + 2KCl",
+      "Pb²⁺ + 2NO₃⁻ + 2K⁺ + 2Cl⁻",
+      "Pb + 2N + 6O + 2K + 2Cl"
+     ],
+     "ans": 2,
+     "exp": "Each (aq) splits into ions with counts.",
+     "why": [
+      "Coefficients and subscripts set ion counts.",
+      "Not split.",
+      "",
+      "Polyatomic ions stay whole."
+     ]
+    },
+    {
+     "id": "B5",
+     "type": "mcq",
+     "topic": "Net ionic",
+     "stem": "Al(C₂H₃O₂)₃(aq) + 3LiOH(aq) → ? Which net ionic equation is right?",
+     "options": [
+      "Al³⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s)",
+      "Li⁺(aq) + C₂H₃O₂⁻(aq) → LiC₂H₃O₂(s), lithium acetate solid",
+      "Al³⁺ + OH⁻ → AlOH",
+      "No reaction"
+     ],
+     "ans": 0,
+     "exp": "Al(OH)₃ is insoluble.",
+     "why": [
+      "",
+      "Acetates and Li⁺ are soluble.",
+      "Charges don't balance.",
+      "Al(OH)₃ precipitates."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MCQ: acids, bases and redox",
+   "mode": "practice",
+   "tips": [
+    "Solubility: start at rule 1 and stop at the first rule that fits.",
+    "Only (aq) strong electrolytes split into ions; (s), (l) and (g) stay together.",
+    "Oxidized = charge goes up (lost e⁻); reduced = charge goes down (gained e⁻)."
+   ],
+   "questions": [
+    {
+     "id": "C1",
+     "type": "mcq",
+     "topic": "Acids and bases",
+     "stem": "H₂SO₄(aq) + 2KOH(aq) → ? What are the products?",
+     "options": [
+      "KSO₄(aq) + H₂O(l), one potassium for the sulfate ion",
+      "K₂S + H₂O₂",
+      "No reaction",
+      "K₂SO₄(aq) + 2H₂O(l)"
+     ],
+     "ans": 3,
+     "exp": "Acid + base → salt + water, balanced.",
+     "why": [
+      "SO₄²⁻ needs two K⁺.",
+      "Not the products.",
+      "Water forms.",
+      ""
+     ]
+    },
+    {
+     "id": "C2",
+     "type": "mcq",
+     "topic": "Redox",
+     "stem": "Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag. Which is oxidized?",
+     "options": [
+      "Ag⁺, because it turns into shiny silver metal on the wire",
+      "Cu",
+      "NO₃⁻",
+      "Nothing"
+     ],
+     "ans": 1,
+     "exp": "Cu: 0 → +2, oxidized.",
+     "why": [
+      "Ag⁺ gains an electron: reduced.",
+      "",
+      "Spectator.",
+      "Cu loses electrons."
+     ]
+    },
+    {
+     "id": "C3",
+     "type": "mcq",
+     "topic": "Redox",
+     "stem": "Cl₂ + 2NaI → 2NaCl + I₂. What happens to iodine?",
+     "options": [
+      "I⁻ is oxidized to I₂",
+      "I⁻ is reduced, since it ends up as a free element",
+      "I is a spectator",
+      "I gains electrons"
+     ],
+     "ans": 0,
+     "exp": "−1 → 0: oxidized; Cl is reduced.",
+     "why": [
+      "",
+      "−1 → 0 is a loss of electrons.",
+      "Its charge changes.",
+      "It loses them."
+     ]
+    },
+    {
+     "id": "C4",
+     "type": "mcq",
+     "topic": "Redox",
+     "stem": "CH₄ + 2O₂ → CO₂ + 2H₂O. What happens to carbon?",
+     "options": [
+      "Reduced, from +4 to −4, as oxygen is added to it",
+      "No change: it's combustion",
+      "Oxidized, from −4 to +4",
+      "Oxidized, from 0 to +4"
+     ],
+     "ans": 2,
+     "exp": "H is +1, so C is −4 in CH₄; in CO₂ it's +4.",
+     "why": [
+      "It goes −4 → +4: oxidized.",
+      "Charges change.",
+      "",
+      "C in CH₄ is −4."
+     ]
+    },
+    {
+     "id": "C5",
+     "type": "mcq",
+     "topic": "Acids and bases",
+     "stem": "What is the net ionic equation for HCl(aq) + NaOH(aq)?",
+     "options": [
+      "Na⁺(aq) + Cl⁻(aq) → NaCl(s), since salt is formed",
+      "HCl + NaOH → NaCl + H₂O",
+      "H⁺ + Cl⁻ → HCl",
+      "H⁺(aq) + OH⁻(aq) → H₂O(l)"
+     ],
+     "ans": 3,
+     "exp": "Strong acid + strong base: H⁺ + OH⁻ → H₂O.",
+     "why": [
+      "NaCl is soluble: spectators.",
+      "Molecular.",
+      "HCl is a strong acid.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Soluble or not?",
+   "mode": "practice",
+   "tips": [],
+   "questions": [
+    {
+     "id": "L1",
+     "type": "label",
+     "topic": "Solubility",
+     "stem": "Use the solubility rules: soluble (aq) or insoluble (s)?",
+     "labels": [
+      "Soluble",
+      "Insoluble"
+     ],
+     "items": [
+      {
+       "t": "NaCl",
+       "ans": 0,
+       "exp": "Sodium compounds are soluble."
+      },
+      {
+       "t": "CaCO₃",
+       "ans": 1,
+       "exp": "Carbonates are insoluble except group 1 and NH₄⁺."
+      },
+      {
+       "t": "AlPO₄",
+       "ans": 1,
+       "exp": "Phosphates are insoluble except group 1 and NH₄⁺."
+      },
+      {
+       "t": "AgNO₃",
+       "ans": 0,
+       "exp": "Nitrates are soluble."
+      },
+      {
+       "t": "Ca(OH)₂",
+       "ans": 1,
+       "exp": "Hydroxides are insoluble except group 1 and NH₄⁺ (your notes' rule)."
+      },
+      {
+       "t": "HNO₃",
+       "ans": 0,
+       "exp": "Nitrates (and strong acids) dissolve."
+      },
+      {
+       "t": "Na₂SO₄",
+       "ans": 0,
+       "exp": "Sodium compounds and most sulfates are soluble."
+      },
+      {
+       "t": "PbSO₄",
+       "ans": 1,
+       "exp": "Pb²⁺ is a sulfate exception."
+      },
+      {
+       "t": "Li₂S",
+       "ans": 0,
+       "exp": "Lithium compounds are soluble."
+      },
+      {
+       "t": "BeSO₄",
+       "ans": 0,
+       "exp": "Be isn't one of the sulfate exceptions."
+      },
+      {
+       "t": "Cu₃(PO₄)₂",
+       "ans": 1,
+       "exp": "Phosphate."
+      },
+      {
+       "t": "KI",
+       "ans": 0,
+       "exp": "Potassium compounds are soluble."
+      }
+     ]
+    },
+    {
+     "id": "L2",
+     "type": "label",
+     "topic": "Driving forces",
+     "stem": "Which driving force makes each reaction go?",
+     "labels": [
+      "A solid forms",
+      "Water forms",
+      "Electrons transfer",
+      "A gas forms"
+     ],
+     "items": [
+      {
+       "t": "Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq)",
+       "ans": 0,
+       "exp": "Precipitate."
+      },
+      {
+       "t": "HCl(aq) + KOH(aq) → KCl(aq) + H₂O(l)",
+       "ans": 1,
+       "exp": "Acid-base."
+      },
+      {
+       "t": "Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)",
+       "ans": 2,
+       "exp": "Redox."
+      },
+      {
+       "t": "K₂CO₃(aq) + 2HNO₃(aq) → 2KNO₃(aq) + H₂O(l) + CO₂(g)",
+       "ans": 3,
+       "exp": "CO₂ bubbles."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Typed: find the precipitate",
+   "mode": "practice",
+   "tips": [
+    "Type the formula of the precipitate (for example PbI2), or none if no precipitate forms. Formulas are case-sensitive: Co is not CO."
+   ],
+   "questions": [
+    {
+     "id": "P1",
+     "type": "frq",
+     "topic": "Precipitates",
+     "title": "Which product is the precipitate?",
+     "stem": "Predict the products and type the precipitate's formula, or none.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Ba(NO₃)₂(aq) + K₂SO₄(aq)",
+       "model": "BaSO₄",
+       "accept": [
+        "BaSO4"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "AgNO₃(aq) + NaBr(aq)",
+       "model": "AgBr",
+       "accept": [
+        "AgBr"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "NiCl₂(aq) + 2NaOH(aq)",
+       "model": "Ni(OH)₂",
+       "accept": [
+        "Ni(OH)2"
+       ]
+      },
+      {
+       "k": "d",
+       "prompt": "KCl(aq) + NaNO₃(aq)",
+       "model": "none: KNO₃ and NaCl are both soluble",
+       "accept": [
+        "none",
+        "NR",
+        "nr",
+        "no precipitate"
+       ]
+      },
+      {
+       "k": "e",
+       "prompt": "2AgNO₃(aq) + K₂CO₃(aq)",
+       "model": "Ag₂CO₃",
+       "accept": [
+        "Ag2CO3"
+       ]
+      },
+      {
+       "k": "f",
+       "prompt": "Pb(ClO₄)₂(aq) + 2NaI(aq)",
+       "model": "PbI₂",
+       "accept": [
+        "PbI2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "P2",
+     "type": "frq",
+     "topic": "Spectators",
+     "title": "Name a spectator",
+     "stem": "Type ONE spectator ion's formula without its charge (for example Na).",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Na₂SO₄(aq) + CaBr₂(aq) → CaSO₄(s) + 2NaBr(aq)",
+       "model": "Na⁺ or Br⁻",
+       "accept": [
+        "Na",
+        "Br"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "Fe₂(SO₄)₃(aq) + 3Na₂S(aq) → Fe₂S₃(s) + 3Na₂SO₄(aq)",
+       "model": "Na⁺ or SO₄²⁻",
+       "accept": [
+        "Na",
+        "SO4"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "HNO₃(aq) + KOH(aq) → KNO₃(aq) + H₂O(l)",
+       "model": "K⁺ or NO₃⁻",
+       "accept": [
+        "K",
+        "NO3"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Write all three equations",
+   "mode": "practice",
+   "tips": [
+    "Follow your notes' steps: predict, states, balance, complete ionic, cancel spectators.",
+    "Self-mark against the model, or use Grade with Gemini if you've set it up."
+   ],
+   "questions": [
+    {
+     "id": "W1",
+     "type": "frq",
+     "topic": "Net ionic",
+     "title": "Molecular, complete ionic, net ionic",
+     "stem": "AgNO₃(aq) + K₃PO₄(aq)",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Balanced molecular equation with states",
+       "model": "3AgNO₃(aq) + K₃PO₄(aq) → Ag₃PO₄(s) + 3KNO₃(aq)"
+      },
+      {
+       "k": "b",
+       "prompt": "Complete ionic equation",
+       "model": "3Ag⁺(aq) + 3NO₃⁻(aq) + 3K⁺(aq) + PO₄³⁻(aq) → Ag₃PO₄(s) + 3K⁺(aq) + 3NO₃⁻(aq)"
+      },
+      {
+       "k": "c",
+       "prompt": "Net ionic equation",
+       "model": "3Ag⁺(aq) + PO₄³⁻(aq) → Ag₃PO₄(s)"
+      },
+      {
+       "k": "d",
+       "prompt": "Spectator ions",
+       "model": "K⁺ and NO₃⁻"
+      }
+     ]
+    },
+    {
+     "id": "W2",
+     "type": "frq",
+     "topic": "Net ionic",
+     "title": "Molecular, complete ionic, net ionic",
+     "stem": "HClO₄(aq) + LiOH(aq)",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Balanced molecular equation with states",
+       "model": "HClO₄(aq) + LiOH(aq) → LiClO₄(aq) + H₂O(l)"
+      },
+      {
+       "k": "b",
+       "prompt": "Complete ionic equation",
+       "model": "H⁺(aq) + ClO₄⁻(aq) + Li⁺(aq) + OH⁻(aq) → Li⁺(aq) + ClO₄⁻(aq) + H₂O(l)"
+      },
+      {
+       "k": "c",
+       "prompt": "Net ionic equation",
+       "model": "H⁺(aq) + OH⁻(aq) → H₂O(l)"
+      },
+      {
+       "k": "d",
+       "prompt": "Spectator ions",
+       "model": "Li⁺ and ClO₄⁻"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mock test",
+   "mode": "exam",
+   "exam": "Mock test",
+   "examTips": [
+    "Your midterm guide asks for solubility, net ionic steps, acid-base products and what's oxidized or reduced. This mock covers each once.",
+    "Turn the Timer on; finish before you check."
+   ],
+   "tips": [
+    "Solubility: start at rule 1 and stop at the first rule that fits.",
+    "Only (aq) strong electrolytes split into ions; (s), (l) and (g) stay together.",
+    "Oxidized = charge goes up (lost e⁻); reduced = charge goes down (gained e⁻)."
+   ],
+   "questions": [
+    {
+     "id": "M1",
+     "type": "mcq",
+     "topic": "Solubility",
+     "stem": "Which of these is soluble?",
+     "options": [
+      "Ca₃(PO₄)₂, since calcium compounds are found dissolved in milk",
+      "(NH₄)₃PO₄",
+      "AlPO₄",
+      "Ag₃PO₄"
+     ],
+     "ans": 1,
+     "exp": "Ammonium compounds are soluble.",
+     "why": [
+      "Phosphates are insoluble except group 1 and NH₄⁺.",
+      "",
+      "Insoluble.",
+      "Insoluble."
+     ]
+    },
+    {
+     "id": "M2",
+     "type": "mcq",
+     "topic": "Net ionic",
+     "stem": "Net ionic equation for 2AgNO₃(aq) + (NH₄)₂S(aq)?",
+     "options": [
+      "2Ag⁺(aq) + S²⁻(aq) → Ag₂S(s)",
+      "2NH₄⁺(aq) + 2NO₃⁻(aq) → 2NH₄NO₃(s), a new solid salt",
+      "Ag⁺ + S²⁻ → AgS(s)",
+      "No reaction"
+     ],
+     "ans": 0,
+     "exp": "Sulfides precipitate with Ag⁺.",
+     "why": [
+      "",
+      "NH₄NO₃ is soluble.",
+      "Charges: Ag₂S.",
+      "Ag₂S precipitates."
+     ]
+    },
+    {
+     "id": "M3",
+     "type": "mcq",
+     "topic": "Spectators",
+     "stem": "In Pb(NO₃)₂(aq) + 2NaCl(aq) → PbCl₂(s) + 2NaNO₃(aq), the spectators are…",
+     "options": [
+      "Pb²⁺ and Cl⁻, since they start out as dissolved ions",
+      "Na⁺ and Cl⁻",
+      "Na⁺ and NO₃⁻",
+      "Pb²⁺ and NO₃⁻"
+     ],
+     "ans": 2,
+     "exp": "Ions unchanged on both sides.",
+     "why": [
+      "They form PbCl₂(s).",
+      "Cl⁻ reacts.",
+      "",
+      "Pb²⁺ reacts."
+     ]
+    },
+    {
+     "id": "M4",
+     "type": "mcq",
+     "topic": "Redox",
+     "stem": "2Al + 3CuCl₂ → 2AlCl₃ + 3Cu. Which is reduced?",
+     "options": [
+      "Al, because aluminum ends up inside a compound with chlorine",
+      "Cu²⁺",
+      "Cl⁻",
+      "AlCl₃"
+     ],
+     "ans": 1,
+     "exp": "Cu²⁺ → Cu: gains electrons.",
+     "why": [
+      "Al: 0 → +3 is oxidation.",
+      "",
+      "Spectator.",
+      "A product, not a change."
+     ]
+    },
+    {
+     "id": "M5",
+     "type": "mcq",
+     "topic": "Acids and bases",
+     "stem": "Which pair is an Arrhenius acid and an Arrhenius base?",
+     "options": [
+      "NaCl and H₂O, since both form when an acid meets a base",
+      "NaOH and KOH",
+      "HCl and H₂SO₄",
+      "HNO₃ and KOH"
+     ],
+     "ans": 3,
+     "exp": "Acid gives H⁺; base gives OH⁻.",
+     "why": [
+      "Those are products.",
+      "Two bases.",
+      "Two acids.",
+      ""
+     ]
+    },
+    {
+     "id": "M6",
+     "type": "frq",
+     "topic": "Precipitates",
+     "title": "Precipitate",
+     "stem": "Type the formula of the precipitate (for example PbI₂), or none if no precipitate forms. Formulas are case-sensitive: Co is not CO.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "CuSO₄(aq) + 2KOH(aq)",
+       "model": "Cu(OH)₂",
+       "accept": [
+        "Cu(OH)2"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "NH₄Cl(aq) + NaNO₃(aq)",
+       "model": "none",
+       "accept": [
+        "none",
+        "NR",
+        "nr",
+        "no precipitate"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

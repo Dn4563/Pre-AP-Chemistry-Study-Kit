@@ -1,0 +1,1031 @@
+{
+ "Chemical reaction": [
+  {
+   "q": "Which change is a chemical reaction?",
+   "right": "Baking soda fizzing in vinegar",
+   "wrong": [
+    [
+     "Ice melting into liquid water on a warm kitchen counter",
+     "Same substance: physical change."
+    ],
+    [
+     "Sugar dissolving",
+     "Physical."
+    ],
+    [
+     "Cutting paper",
+     "Physical."
+    ]
+   ],
+   "exp": "Fizzing shows a gas forming: a new substance."
+  }
+ ],
+ "Reactants": [
+  {
+   "q": "In 2Mg + O₂ → 2MgO, what are the reactants?",
+   "right": "Mg and O₂",
+   "wrong": [
+    [
+     "MgO, because it is the substance that is written down twice",
+     "MgO is the product."
+    ],
+    [
+     "Mg only",
+     "O₂ also reacts."
+    ],
+    [
+     "O₂ and MgO",
+     "MgO is formed."
+    ]
+   ],
+   "exp": "Reactants are left of the arrow."
+  }
+ ],
+ "Products": [
+  {
+   "q": "In CaCO₃ → CaO + CO₂, what are the products?",
+   "right": "CaO and CO₂",
+   "wrong": [
+    [
+     "CaCO₃, because it is the substance that the reaction starts with",
+     "That's the reactant."
+    ],
+    [
+     "CaO only",
+     "CO₂ also forms."
+    ],
+    [
+     "Ca, C and O",
+     "Elements aren't formed here."
+    ]
+   ],
+   "exp": "Products are right of the arrow."
+  }
+ ],
+ "Yields arrow (→)": [
+  {
+   "q": "How is \"2H₂ + O₂ → 2H₂O\" read aloud?",
+   "right": "Two H₂ plus one O₂ yields two H₂O",
+   "wrong": [
+    [
+     "Two H₂ plus O₂ equals four hydrogen and oxygen atoms total",
+     "The arrow means yields."
+    ],
+    [
+     "H₂O makes H₂ and O₂",
+     "Backward."
+    ],
+    [
+     "Two waters plus oxygen",
+     "Misreads the formulas."
+    ]
+   ],
+   "exp": "The arrow is read \"yields\" or \"produces.\""
+  }
+ ],
+ "Word equation": [
+  {
+   "q": "Which word equation matches 2Na + Cl₂ → 2NaCl?",
+   "right": "Sodium plus chlorine yields sodium chloride",
+   "wrong": [
+    [
+     "Sodium chloride yields sodium plus chlorine when it is heated",
+     "That's the reverse reaction."
+    ],
+    [
+     "Sodium plus chloride yields salt",
+     "The element is chlorine."
+    ],
+    [
+     "Two sodiums make chlorine",
+     "Wrong product."
+    ]
+   ],
+   "exp": "Words in the same order as the formulas."
+  }
+ ],
+ "Coefficient": [
+  {
+   "q": "In 3O₂, what does the 3 mean?",
+   "right": "Three O₂ molecules",
+   "wrong": [
+    [
+     "Three oxygen atoms in total, one in each of three molecules",
+     "Each O₂ has 2 atoms: 6 atoms."
+    ],
+    [
+     "O has a 3+ charge",
+     "Not a charge."
+    ],
+    [
+     "A new substance O₃",
+     "That would be a subscript."
+    ]
+   ],
+   "exp": "A coefficient counts whole formula units: 3 × O₂ = 6 O atoms."
+  }
+ ],
+ "Subscript": [
+  {
+   "q": "Why can't you balance H₂ + O₂ → H₂O by writing H₂O₂?",
+   "right": "It changes water into a different substance",
+   "wrong": [
+    [
+     "H₂O₂ has too few atoms in it to balance the oxygen side",
+     "It would balance O, but it's peroxide, not water."
+    ],
+    [
+     "Subscripts must be odd",
+     "No such rule."
+    ],
+    [
+     "O₂ can't have a coefficient",
+     "It can."
+    ]
+   ],
+   "exp": "Subscripts set identity; H₂O₂ is hydrogen peroxide."
+  }
+ ],
+ "(s)": [
+  {
+   "q": "Which formula with its state shows a solid that formed?",
+   "right": "AgCl(s)",
+   "wrong": [
+    [
+     "AgCl(aq), since silver chloride dissolves when it is formed",
+     "AgCl is a solid precipitate."
+    ],
+    [
+     "H₂O(l)",
+     "Liquid."
+    ],
+    [
+     "CO₂(g)",
+     "Gas."
+    ]
+   ],
+   "exp": "(s) marks a solid."
+  }
+ ],
+ "(l)": [
+  {
+   "q": "In 2H₂(g) + O₂(g) → 2H₂O(l), what state is the water?",
+   "right": "Liquid",
+   "wrong": [
+    [
+     "Aqueous, because water is what things are dissolved in",
+     "Pure water is (l)."
+    ],
+    [
+     "Gas",
+     "That would be (g)."
+    ],
+    [
+     "Solid",
+     "That would be (s)."
+    ]
+   ],
+   "exp": "(l) = liquid."
+  }
+ ],
+ "(g)": [
+  {
+   "q": "Zinc fizzes in acid. How is the bubbling product written?",
+   "right": "H₂(g)",
+   "wrong": [
+    [
+     "H₂(aq), since it is formed inside the water of the acid",
+     "Bubbles leave as a gas."
+    ],
+    [
+     "H(g)",
+     "Hydrogen is diatomic."
+    ],
+    [
+     "H₂(l)",
+     "Not liquid."
+    ]
+   ],
+   "exp": "Bubbles mean a gas: (g)."
+  }
+ ],
+ "(aq)": [
+  {
+   "q": "What does NaCl(aq) mean?",
+   "right": "Sodium chloride dissolved in water",
+   "wrong": [
+    [
+     "Solid sodium chloride crystals sitting at the bottom of water",
+     "That would be (s)."
+    ],
+    [
+     "Melted sodium chloride",
+     "That's (l)."
+    ],
+    [
+     "Sodium chloride gas",
+     "That's (g)."
+    ]
+   ],
+   "exp": "Aqueous = dissolved in water."
+  }
+ ],
+ "Law of conservation of mass": [
+  {
+   "q": "10.0 g of A reacts completely with 6.0 g of B in a sealed jar. What is the mass of the products?",
+   "right": "16.0 g",
+   "wrong": [
+    [
+     "4.0 g, because the smaller mass is used up by the bigger one",
+     "Mass adds; nothing is lost."
+    ],
+    [
+     "10.0 g",
+     "B's mass is also in the products."
+    ],
+    [
+     "60. g",
+     "Masses add, not multiply."
+    ]
+   ],
+   "exp": "Mass of products = mass of reactants: 16.0 g."
+  }
+ ],
+ "Balanced equation": [
+  {
+   "q": "Which equation is balanced?",
+   "right": "2H₂O → 2H₂ + O₂",
+   "wrong": [
+    [
+     "H₂O → H₂ + O₂, because each element appears on both sides",
+     "O: 1 on the left, 2 on the right."
+    ],
+    [
+     "2H₂O → H₂ + O₂",
+     "H: 4 vs 2."
+    ],
+    [
+     "H₂O → 2H₂ + O₂",
+     "H: 2 vs 4."
+    ]
+   ],
+   "exp": "4 H and 2 O on each side."
+  }
+ ],
+ "Balance with coefficients only": [
+  {
+   "q": "A student balances Na + Cl₂ → NaCl as Na + Cl₂ → NaCl₂. What's wrong?",
+   "right": "NaCl₂ is not sodium chloride",
+   "wrong": [
+    [
+     "Nothing; the chlorine atoms now match on both sides",
+     "It changed the product's identity."
+    ],
+    [
+     "Na needs a subscript",
+     "Never change subscripts."
+    ],
+    [
+     "Cl₂ should be Cl",
+     "Chlorine is diatomic."
+    ]
+   ],
+   "exp": "Correct: 2Na + Cl₂ → 2NaCl."
+  }
+ ],
+ "Diatomic elements": [
+  {
+   "q": "Which formula is correct for nitrogen gas on its own?",
+   "right": "N₂",
+   "wrong": [
+    [
+     "N, because a single element has only one atom in it",
+     "Nitrogen is diatomic."
+    ],
+    [
+     "N₃",
+     "Not the element."
+    ],
+    [
+     "NH₃",
+     "That's ammonia."
+    ]
+   ],
+   "exp": "N, O, H and the halogens stand alone as two-atom molecules."
+  }
+ ],
+ "Lowest whole-number ratio": [
+  {
+   "q": "Which set of coefficients is correct for N₂ + H₂ → NH₃?",
+   "right": "1, 3, 2",
+   "wrong": [
+    [
+     "2, 6, 4, since it also has equal atoms on both sides of the arrow",
+     "Balanced, but not lowest terms."
+    ],
+    [
+     "1, 1, 1",
+     "H doesn't balance."
+    ],
+    [
+     "1, 3, 1",
+     "N doesn't balance."
+    ]
+   ],
+   "exp": "N₂ + 3H₂ → 2NH₃, in lowest terms."
+  }
+ ],
+ "Synthesis": [
+  {
+   "q": "Which reaction is a synthesis?",
+   "right": "4Rb + O₂ → 2Rb₂O",
+   "wrong": [
+    [
+     "2H₂O → 2H₂ + O₂, since it involves the elements hydrogen and oxygen",
+     "One compound breaking apart: decomposition."
+    ],
+    [
+     "Zn + 2HCl → ZnCl₂ + H₂",
+     "Single displacement."
+    ],
+    [
+     "CH₄ + 2O₂ → CO₂ + 2H₂O",
+     "Combustion."
+    ]
+   ],
+   "exp": "Two reactants combine into one product."
+  }
+ ],
+ "Decomposition": [
+  {
+   "q": "Which reaction is a decomposition?",
+   "right": "2KClO₃ → 2KCl + 3O₂",
+   "wrong": [
+    [
+     "CaO + CO₂ → CaCO₃, because it has carbon and oxygen in it",
+     "Two combine into one: synthesis."
+    ],
+    [
+     "Cl₂ + 2KI → 2KCl + I₂",
+     "Single displacement."
+    ],
+    [
+     "NaOH + HCl → NaCl + H₂O",
+     "Double displacement."
+    ]
+   ],
+   "exp": "One reactant breaks into two products."
+  }
+ ],
+ "Single displacement": [
+  {
+   "q": "Which reaction is a single displacement?",
+   "right": "Fe + CuSO₄ → FeSO₄ + Cu",
+   "wrong": [
+    [
+     "AgNO₃ + NaCl → AgCl + NaNO₃, because silver switches its partner",
+     "Two compounds swap: double."
+    ],
+    [
+     "2Mg + O₂ → 2MgO",
+     "Synthesis."
+    ],
+    [
+     "CaCO₃ → CaO + CO₂",
+     "Decomposition."
+    ]
+   ],
+   "exp": "An element replaces another element in a compound."
+  }
+ ],
+ "Double displacement": [
+  {
+   "q": "Which reaction is a double displacement?",
+   "right": "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl",
+   "wrong": [
+    [
+     "Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag, because there are two products",
+     "An element reacts: single displacement."
+    ],
+    [
+     "2H₂ + O₂ → 2H₂O",
+     "Synthesis."
+    ],
+    [
+     "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+     "Combustion."
+    ]
+   ],
+   "exp": "Two compounds swap partners."
+  }
+ ],
+ "Combustion": [
+  {
+   "q": "Which reaction is combustion?",
+   "right": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O",
+   "wrong": [
+    [
+     "2Mg + O₂ → 2MgO, because magnesium burns with a bright flame",
+     "No hydrocarbon; it's a synthesis by the class pattern."
+    ],
+    [
+     "CaCO₃ → CaO + CO₂",
+     "Decomposition."
+    ],
+    [
+     "H₂CO₃ → H₂O + CO₂",
+     "Decomposition."
+    ]
+   ],
+   "exp": "A CₓHᵧ(OH) fuel + O₂ → CO₂ + H₂O."
+  }
+ ],
+ "Metal + nonmetal synthesis": [
+  {
+   "q": "Predict the product: Ca + Cl₂ →",
+   "right": "CaCl₂",
+   "wrong": [
+    [
+     "CaCl, because one calcium atom pairs with one chlorine atom",
+     "Ca²⁺ needs two Cl⁻."
+    ],
+    [
+     "Ca₂Cl",
+     "Wrong ratio."
+    ],
+    [
+     "CaCl₂ + H₂",
+     "No hydrogen in the reactants."
+    ]
+   ],
+   "exp": "Ca²⁺ and Cl⁻ crisscross to CaCl₂."
+  }
+ ],
+ "Metal oxide + water": [
+  {
+   "q": "What forms when Na₂O reacts with water?",
+   "right": "NaOH, a base",
+   "wrong": [
+    [
+     "H₂SO₄, an acid, because water always makes acids with oxides",
+     "Metal oxides make bases."
+    ],
+    [
+     "Na + H₂O₂",
+     "Not the pattern."
+    ],
+    [
+     "NaCl",
+     "No chlorine."
+    ]
+   ],
+   "exp": "Metal oxide + water → metal hydroxide (base): Na₂O + H₂O → 2NaOH."
+  }
+ ],
+ "Nonmetal oxide + water": [
+  {
+   "q": "What forms when CO₂ reacts with water?",
+   "right": "H₂CO₃, an acid",
+   "wrong": [
+    [
+     "A metal hydroxide base, because water is part of every base",
+     "Nonmetal oxides make acids."
+    ],
+    [
+     "C + H₂O₂",
+     "Not the pattern."
+    ],
+    [
+     "CH₄ + O₂",
+     "Not the pattern."
+    ]
+   ],
+   "exp": "Nonmetal oxide + water → acid: CO₂ + H₂O → H₂CO₃."
+  }
+ ],
+ "Binary compound decomposing": [
+  {
+   "q": "Predict the products: 2NaCl → (electricity)",
+   "right": "2Na + Cl₂",
+   "wrong": [
+    [
+     "Na₂ + Cl, keeping the same number of atoms as written",
+     "Na is monatomic; chlorine is diatomic."
+    ],
+    [
+     "NaCl₂",
+     "That's not decomposing."
+    ],
+    [
+     "Na + Cl",
+     "Chlorine must be Cl₂."
+    ]
+   ],
+   "exp": "A binary compound breaks into its elements; chlorine is diatomic."
+  }
+ ],
+ "Metal carbonate decomposing": [
+  {
+   "q": "Heating MgCO₃ produces…",
+   "right": "MgO + CO₂",
+   "wrong": [
+    [
+     "Mg + C + O₃, because every element separates when it is heated",
+     "Carbonates give an oxide and CO₂."
+    ],
+    [
+     "MgO + CO",
+     "It's CO₂."
+    ],
+    [
+     "Mg(OH)₂ + CO₂",
+     "No hydrogen."
+    ]
+   ],
+   "exp": "Carbonate → metal oxide + carbon dioxide."
+  }
+ ],
+ "Metal chlorate decomposing": [
+  {
+   "q": "Heating NaClO₃ produces…",
+   "right": "NaCl + O₂",
+   "wrong": [
+    [
+     "NaO + ClO₂, because the chlorate group splits in half",
+     "Chlorates give a chloride and O₂."
+    ],
+    [
+     "Na + Cl₂ + O₂",
+     "The chloride stays together."
+    ],
+    [
+     "NaClO + O",
+     "Oxygen is O₂."
+    ]
+   ],
+   "exp": "Chlorate → chloride + oxygen: 2NaClO₃ → 2NaCl + 3O₂."
+  }
+ ],
+ "Metal hydroxide decomposing": [
+  {
+   "q": "Heating Mg(OH)₂ produces…",
+   "right": "MgO + H₂O",
+   "wrong": [
+    [
+     "Mg + H₂ + O₂, since the compound breaks all the way into elements",
+     "Hydroxides give an oxide and water."
+    ],
+    [
+     "MgH₂ + O₂",
+     "Not the pattern."
+    ],
+    [
+     "MgO + H₂",
+     "Water forms, not H₂."
+    ]
+   ],
+   "exp": "Hydroxide → metal oxide + water."
+  }
+ ],
+ "Combustion products": [
+  {
+   "q": "What are the products when butane, C₄H₁₀, burns completely?",
+   "right": "CO₂ and H₂O",
+   "wrong": [
+    [
+     "C and H₂, because the fuel breaks back into its elements",
+     "Combustion adds oxygen."
+    ],
+    [
+     "CO₂ and H₂",
+     "Hydrogen ends up in water."
+    ],
+    [
+     "CH₄ and O₂",
+     "Not products."
+    ]
+   ],
+   "exp": "Every hydrocarbon burns to CO₂ + H₂O."
+  }
+ ],
+ "Balancing combustion": [
+  {
+   "q": "Balance CH₄ + O₂ → CO₂ + H₂O. What is O₂'s coefficient?",
+   "right": "2",
+   "wrong": [
+    [
+     "1, since there is only one methane molecule reacting here",
+     "4 O are needed on the right."
+    ],
+    [
+     "3",
+     "Count O: 2 + 2 = 4."
+    ],
+    [
+     "4",
+     "4 O atoms is 2 O₂."
+    ]
+   ],
+   "exp": "CH₄ + 2O₂ → CO₂ + 2H₂O: right side has 4 O, so 2 O₂."
+  }
+ ],
+ "Activity series": [
+  {
+   "q": "On the activity series, Zn is above Cu. What does that tell you?",
+   "right": "Zn can replace Cu in its compounds",
+   "wrong": [
+    [
+     "Cu can replace Zn in its compounds, since it's more valuable",
+     "Lower metals can't replace higher ones."
+    ],
+    [
+     "Zn and Cu never react",
+     "Zn displaces Cu²⁺."
+    ],
+    [
+     "Cu is more reactive",
+     "Higher = more reactive."
+    ]
+   ],
+   "exp": "A metal replaces any metal below it."
+  }
+ ],
+ "More reactive metal replaces less reactive": [
+  {
+   "q": "Predict: Ni + Pb(NO₃)₂ →",
+   "right": "Ni(NO₃)₂ + Pb",
+   "wrong": [
+    [
+     "NR, because nickel and lead are both transition-type metals",
+     "Ni is above Pb, so it reacts."
+    ],
+    [
+     "NiPb + NO₃",
+     "Not the pattern."
+    ],
+    [
+     "Ni(NO₃)₂ + PbO",
+     "Lead comes out as an element."
+    ]
+   ],
+   "exp": "Ni is above Pb: it takes lead's place."
+  }
+ ],
+ "No reaction (NR)": [
+  {
+   "q": "Predict: Ag + KNO₃ →",
+   "right": "NR",
+   "wrong": [
+    [
+     "AgNO₃ + K, since silver is a metal that can replace potassium",
+     "Ag is far below K."
+    ],
+    [
+     "Ag₂O + KN",
+     "No such pattern."
+    ],
+    [
+     "AgK + NO₃",
+     "No."
+    ]
+   ],
+   "exp": "Silver can't replace a more reactive metal: no reaction."
+  }
+ ],
+ "Metals above hydrogen": [
+  {
+   "q": "Which metal will make H₂ bubbles in hydrochloric acid?",
+   "right": "Magnesium",
+   "wrong": [
+    [
+     "Copper, because copper is a good conductor of electricity",
+     "Cu is below H."
+    ],
+    [
+     "Silver",
+     "Below H."
+    ],
+    [
+     "Gold",
+     "Below H."
+    ]
+   ],
+   "exp": "Metals above H replace hydrogen from acids: Mg + 2HCl → MgCl₂ + H₂."
+  }
+ ],
+ "Metals below hydrogen": [
+  {
+   "q": "A copper wire is placed in HCl. What happens?",
+   "right": "No reaction",
+   "wrong": [
+    [
+     "CuCl₂ and H₂ gas form, since copper is a reactive metal",
+     "Cu is below H."
+    ],
+    [
+     "Copper melts",
+     "Not from HCl."
+    ],
+    [
+     "Chlorine gas bubbles off",
+     "No."
+    ]
+   ],
+   "exp": "Cu is below hydrogen, so it can't replace H from acids."
+  }
+ ],
+ "Most active metals and water": [
+  {
+   "q": "Predict: 2K + 2H₂O →",
+   "right": "2KOH + H₂",
+   "wrong": [
+    [
+     "K₂O + H₂, since metals always form an oxide in water",
+     "The most active metals make hydroxides."
+    ],
+    [
+     "NR",
+     "K reacts with cold water."
+    ],
+    [
+     "2KH + O₂",
+     "No."
+    ]
+   ],
+   "exp": "Very active metals + cold water → hydroxide + hydrogen gas."
+  }
+ ],
+ "Less reactive metals lose electrons less readily": [
+  {
+   "q": "Why does gold stay shiny for centuries?",
+   "right": "It holds its electrons tightly and rarely reacts",
+   "wrong": [
+    [
+     "It is so soft that rust and tarnish simply rub off it",
+     "Gold doesn't form rust to begin with."
+    ],
+    [
+     "It's coated with oil",
+     "No."
+    ],
+    [
+     "It's very reactive",
+     "It's at the bottom."
+    ]
+   ],
+   "exp": "Metals low on the series lose electrons less readily."
+  }
+ ],
+ "Halogen activity order": [
+  {
+   "q": "Which halogen is the most reactive?",
+   "right": "Fluorine",
+   "wrong": [
+    [
+     "Iodine, because it is the largest halogen and holds the most",
+     "Reactivity decreases down the group."
+    ],
+    [
+     "Bromine",
+     "Below Cl."
+    ],
+    [
+     "Chlorine",
+     "Below F."
+    ]
+   ],
+   "exp": "F₂ > Cl₂ > Br₂ > I₂."
+  }
+ ],
+ "Halogen replaces a lower halide": [
+  {
+   "q": "Predict: Br₂ + 2NaCl →",
+   "right": "NR",
+   "wrong": [
+    [
+     "2NaBr + Cl₂, because bromine is the newer element in the mix",
+     "Br₂ is below Cl₂, so it can't replace it."
+    ],
+    [
+     "NaBrCl",
+     "No."
+    ],
+    [
+     "2Na + BrCl",
+     "No."
+    ]
+   ],
+   "exp": "A halogen only replaces halides below it."
+  }
+ ],
+ "Driving force": [
+  {
+   "q": "KNO₃(aq) + NaCl(aq) → KCl + NaNO₃. All products are soluble. What happens?",
+   "right": "No reaction",
+   "wrong": [
+    [
+     "A white precipitate forms, because two salts were mixed together",
+     "All products stay dissolved."
+    ],
+    [
+     "Gas bubbles",
+     "No gas forms."
+    ],
+    [
+     "Water forms",
+     "No H⁺ or OH⁻."
+    ]
+   ],
+   "exp": "No precipitate, water or gas: NR."
+  }
+ ],
+ "Carbonic acid breaks down": [
+  {
+   "q": "Na₂CO₃ + 2HCl → 2NaCl + H₂CO₃. What do you actually see?",
+   "right": "Bubbling, from CO₂ gas",
+   "wrong": [
+    [
+     "A solid H₂CO₃ precipitate forming at the bottom of the test tube",
+     "H₂CO₃ breaks apart, it doesn't settle."
+    ],
+    [
+     "Nothing",
+     "Gas forms."
+    ],
+    [
+     "A color change",
+     "No color change listed."
+    ]
+   ],
+   "exp": "H₂CO₃ → H₂O + CO₂(g), so it fizzes."
+  }
+ ],
+ "Mole": [
+  {
+   "q": "Why do chemists count in moles?",
+   "right": "Atoms are far too small to count one by one",
+   "wrong": [
+    [
+     "A mole is the mass of exactly one atom of carbon on a balance",
+     "A mole is a count, not one atom's mass."
+    ],
+    [
+     "Moles are larger than atoms",
+     "A mole is a number."
+    ],
+    [
+     "Grams can't be measured",
+     "They can."
+    ]
+   ],
+   "exp": "A mole groups 6.022 × 10²³ particles, like a giant dozen."
+  }
+ ],
+ "Avogadro's number": [
+  {
+   "q": "How many molecules are in 1.00 mol of water?",
+   "right": "6.022 × 10²³",
+   "wrong": [
+    [
+     "18.0 molecules, because that's the molar mass of water",
+     "That's grams per mole."
+    ],
+    [
+     "3 molecules",
+     "3 atoms per molecule."
+    ],
+    [
+     "6.022 × 10⁻²³",
+     "Negative exponent is wrong."
+    ]
+   ],
+   "exp": "One mole of anything = 6.022 × 10²³ particles."
+  }
+ ],
+ "Moles to particles": [
+  {
+   "q": "How many atoms are in 2.50 mol of iron?",
+   "right": "1.51 × 10²⁴ atoms",
+   "wrong": [
+    [
+     "2.41 × 10²³ atoms because you divide by Avogadro's number",
+     "Multiply moles by Avogadro."
+    ],
+    [
+     "1.51 × 10²³ atoms",
+     "2.5 × 6.022 = 15.06 → 1.51 × 10²⁴."
+    ],
+    [
+     "2.50 atoms",
+     "Moles aren't atoms."
+    ]
+   ],
+   "exp": "2.50 × 6.022 × 10²³ = 1.51 × 10²⁴."
+  }
+ ],
+ "Particles to moles": [
+  {
+   "q": "How many moles is 1.204 × 10²⁴ molecules of CO₂?",
+   "right": "2.000 mol",
+   "wrong": [
+    [
+     "7.25 × 10⁴⁷ mol because you multiply by Avogadro's number",
+     "Divide particles by Avogadro."
+    ],
+    [
+     "0.500 mol",
+     "Upside down."
+    ],
+    [
+     "1.204 mol",
+     "Must divide."
+    ]
+   ],
+   "exp": "1.204 × 10²⁴ ÷ 6.022 × 10²³ = 2.000 mol."
+  }
+ ],
+ "Coefficients as moles": [
+  {
+   "q": "In N₂ + 3H₂ → 2NH₃, how many moles of H₂ react with 1 mol N₂?",
+   "right": "3 mol",
+   "wrong": [
+    [
+     "2 mol, because that's the number in front of the product",
+     "That's NH₃'s coefficient."
+    ],
+    [
+     "1 mol",
+     "Read H₂'s coefficient."
+    ],
+    [
+     "6 mol",
+     "That's H atoms in 3 H₂."
+    ]
+   ],
+   "exp": "Coefficients give mole amounts: 3 mol H₂."
+  }
+ ],
+ "Mole ratio": [
+  {
+   "q": "For 2Al + 3Cl₂ → 2AlCl₃, which mole ratio converts mol Cl₂ to mol AlCl₃?",
+   "right": "2 mol AlCl₃ / 3 mol Cl₂",
+   "wrong": [
+    [
+     "3 mol Cl₂ / 2 mol AlCl₃, since Cl₂ is the one given in the problem",
+     "Given goes on the bottom."
+    ],
+    [
+     "1 mol AlCl₃ / 1 mol Cl₂",
+     "Use the coefficients."
+    ],
+    [
+     "6 mol AlCl₃ / 1 mol Cl₂",
+     "No such ratio."
+    ]
+   ],
+   "exp": "Wanted on top, given on the bottom."
+  }
+ ],
+ "Mole-to-mole conversion": [
+  {
+   "q": "2H₂ + O₂ → 2H₂O. How many moles of water form from 4.0 mol O₂?",
+   "right": "8.0 mol",
+   "wrong": [
+    [
+     "2.0 mol, because you divide by the coefficient of water",
+     "Ratio is 2 H₂O : 1 O₂."
+    ],
+    [
+     "4.0 mol",
+     "Ratio isn't 1:1."
+    ],
+    [
+     "16 mol",
+     "Ratio is 2, not 4."
+    ]
+   ],
+   "exp": "4.0 mol O₂ × 2 mol H₂O / 1 mol O₂ = 8.0 mol."
+  }
+ ],
+ "Moles to molecules of another substance": [
+  {
+   "q": "N₂ + 3H₂ → 2NH₃. How many NH₃ molecules form from 0.50 mol N₂?",
+   "right": "6.0 × 10²³",
+   "wrong": [
+    [
+     "3.0 × 10²³, because 0.50 mol is half of Avogadro's number",
+     "Use the 2:1 ratio first: 1.0 mol NH₃."
+    ],
+    [
+     "1.0",
+     "That's moles."
+    ],
+    [
+     "1.2 × 10²⁴",
+     "Ratio is 2, not 4."
+    ]
+   ],
+   "exp": "0.50 mol N₂ × 2 = 1.0 mol NH₃ × 6.022 × 10²³ = 6.0 × 10²³."
+  }
+ ]
+}

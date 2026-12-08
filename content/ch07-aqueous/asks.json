@@ -1,0 +1,920 @@
+{
+ "Aqueous solution": [
+  {
+   "q": "Which label means \"dissolved in water\"?",
+   "right": "(aq)",
+   "wrong": [
+    [
+     "(l), since water itself is a liquid at room temperature",
+     "(l) is a pure liquid."
+    ],
+    [
+     "(s)",
+     "Solid."
+    ],
+    [
+     "(g)",
+     "Gas."
+    ]
+   ],
+   "exp": "Aqueous = (aq)."
+  }
+ ],
+ "Dissociation": [
+  {
+   "q": "What particles are in a solution of CaCl₂(aq)?",
+   "right": "Ca²⁺ and Cl⁻ ions",
+   "wrong": [
+    [
+     "Whole CaCl₂ molecules floating among the water molecules",
+     "Ionic compounds come apart."
+    ],
+    [
+     "Ca and Cl₂",
+     "Not atoms or molecules."
+    ],
+    [
+     "Ca⁺ and Cl₂⁻",
+     "Wrong ions."
+    ]
+   ],
+   "exp": "CaCl₂ → Ca²⁺ + 2Cl⁻."
+  }
+ ],
+ "Electrolyte": [
+  {
+   "q": "Why does salt water light a conductivity bulb but sugar water doesn't?",
+   "right": "Salt water has ions that move charge",
+   "wrong": [
+    [
+     "Sugar water is thicker, so it blocks the electric current",
+     "Thickness isn't why."
+    ],
+    [
+     "Sugar is a metal",
+     "It isn't."
+    ],
+    [
+     "Salt water is warmer",
+     "Not the reason."
+    ]
+   ],
+   "exp": "Dissolved ions conduct; sugar stays as neutral molecules."
+  }
+ ],
+ "Strong electrolyte": [
+  {
+   "q": "Which is a strong electrolyte?",
+   "right": "KNO₃(aq)",
+   "wrong": [
+    [
+     "C₁₂H₂₂O₁₁(aq), because sugar dissolves completely in water",
+     "Sugar doesn't form ions."
+    ],
+    [
+     "H₂O(l)",
+     "Pure water barely conducts."
+    ],
+    [
+     "AgCl(s)",
+     "Doesn't dissolve."
+    ]
+   ],
+   "exp": "A soluble salt breaks completely into ions."
+  }
+ ],
+ "Driving force: a solid forms": [
+  {
+   "q": "Two clear solutions are mixed and the mix turns cloudy yellow. Which driving force?",
+   "right": "A solid forms",
+   "wrong": [
+    [
+     "Electrons transfer, because a color change always means redox",
+     "Cloudiness means a precipitate."
+    ],
+    [
+     "Water forms",
+     "No acid and base."
+    ],
+    [
+     "A gas forms",
+     "No bubbles."
+    ]
+   ],
+   "exp": "Cloudiness = a precipitate."
+  }
+ ],
+ "Driving force: water forms": [
+  {
+   "q": "HNO₃(aq) + KOH(aq) → ? Which driving force makes it happen?",
+   "right": "Water forms",
+   "wrong": [
+    [
+     "A solid forms, since potassium nitrate settles to the bottom",
+     "KNO₃ is soluble."
+    ],
+    [
+     "A gas forms",
+     "No gas."
+    ],
+    [
+     "Nothing; it's NR",
+     "H⁺ + OH⁻ make water."
+    ]
+   ],
+   "exp": "Acid + base → water + salt."
+  }
+ ],
+ "Driving force: electrons transfer": [
+  {
+   "q": "Zinc metal in CuSO₄ solution turns coated with copper. Which driving force?",
+   "right": "Electrons transfer",
+   "wrong": [
+    [
+     "Water forms, because the reaction happens in a water solution",
+     "No acid-base."
+    ],
+    [
+     "A gas forms",
+     "No gas."
+    ],
+    [
+     "A solid precipitate forms from two solutions",
+     "Only one solution; a metal reacts."
+    ]
+   ],
+   "exp": "Zn loses electrons to Cu²⁺: redox."
+  }
+ ],
+ "Driving force: a gas forms": [
+  {
+   "q": "Na₂CO₃(aq) + HCl(aq) fizzes. Which driving force?",
+   "right": "A gas forms",
+   "wrong": [
+    [
+     "A solid forms, because sodium chloride drops out as a solid",
+     "NaCl is soluble."
+    ],
+    [
+     "Electrons transfer",
+     "No charge changes."
+    ],
+    [
+     "None",
+     "Bubbles show CO₂."
+    ]
+   ],
+   "exp": "H₂CO₃ breaks into CO₂ gas and water."
+  }
+ ],
+ "Precipitate": [
+  {
+   "q": "In AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq), what is the precipitate?",
+   "right": "AgCl",
+   "wrong": [
+    [
+     "NaNO₃, because it is the second product written in the equation",
+     "NaNO₃ is (aq)."
+    ],
+    [
+     "AgNO₃",
+     "A reactant."
+    ],
+    [
+     "NaCl",
+     "A reactant."
+    ]
+   ],
+   "exp": "The (s) product is the precipitate."
+  }
+ ],
+ "Precipitation reaction": [
+  {
+   "q": "Which reaction is a precipitation reaction?",
+   "right": "BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq)",
+   "wrong": [
+    [
+     "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l), since a new salt is made",
+     "Water forms, not a solid: acid-base."
+    ],
+    [
+     "Zn + 2HCl → ZnCl₂ + H₂",
+     "Redox with gas."
+    ],
+    [
+     "2H₂ + O₂ → 2H₂O",
+     "Synthesis."
+    ]
+   ],
+   "exp": "Two solutions form a solid."
+  }
+ ],
+ "Apply the rules in order": [
+  {
+   "q": "AgNO₃: nitrates are soluble (an early rule), but silver makes halides insoluble. Is AgNO₃ soluble?",
+   "right": "Yes; the nitrate rule applies first",
+   "wrong": [
+    [
+     "No, because any compound with silver in it is insoluble in water",
+     "Silver's exception is for halides and sulfates."
+    ],
+    [
+     "Only when heated",
+     "It's soluble."
+    ],
+    [
+     "It depends on the amount",
+     "Rules say soluble."
+    ]
+   ],
+   "exp": "Use the first rule that fits: nitrates are soluble."
+  }
+ ],
+ "Alkali metal and ammonium compounds": [
+  {
+   "q": "Which compound is soluble?",
+   "right": "Na₂CO₃",
+   "wrong": [
+    [
+     "CaCO₃, since calcium is a metal like sodium is",
+     "Carbonates are insoluble unless group 1 or NH₄⁺."
+    ],
+    [
+     "BaCO₃",
+     "Insoluble."
+    ],
+    [
+     "PbCO₃",
+     "Insoluble."
+    ]
+   ],
+   "exp": "Sodium compounds are always soluble."
+  },
+  {
+   "q": "KBr(aq) + (NH₄)₂S(aq) are mixed. What happens?",
+   "right": "No precipitate forms",
+   "wrong": [
+    [
+     "K₂S precipitates, because sulfides are usually insoluble in water",
+     "K⁺ and NH₄⁺ compounds are soluble."
+    ],
+    [
+     "NH₄Br precipitates",
+     "Soluble."
+    ],
+    [
+     "A gas forms",
+     "No."
+    ]
+   ],
+   "exp": "Both possible products have K⁺ or NH₄⁺: all soluble."
+  }
+ ],
+ "Nitrates": [
+  {
+   "q": "Pb(NO₃)₂(aq) + AgNO₃(aq) are mixed. Precipitate?",
+   "right": "None; every possible product is a nitrate",
+   "wrong": [
+    [
+     "PbAg forms, because two metals always combine in solution",
+     "Metals don't pair up."
+    ],
+    [
+     "Ag₂O",
+     "No oxide."
+    ],
+    [
+     "PbO",
+     "No oxide."
+    ]
+   ],
+   "exp": "Both share the nitrate ion: nothing new forms."
+  }
+ ],
+ "Acetates": [
+  {
+   "q": "Is NH₄C₂H₃O₂ soluble?",
+   "right": "Yes",
+   "wrong": [
+    [
+     "No, because the acetate ion has carbon in it like a carbonate",
+     "Acetate isn't carbonate."
+    ],
+    [
+     "Only in acid",
+     "It's soluble."
+    ],
+    [
+     "Only when hot",
+     "It's soluble."
+    ]
+   ],
+   "exp": "Ammonium and acetate compounds are soluble."
+  }
+ ],
+ "Halides": [
+  {
+   "q": "Which halide is insoluble?",
+   "right": "PbI₂",
+   "wrong": [
+    [
+     "KI, since iodides are always insoluble in water",
+     "Halides are usually soluble."
+    ],
+    [
+     "NaCl",
+     "Soluble."
+    ],
+    [
+     "NH₄Br",
+     "Soluble."
+    ]
+   ],
+   "exp": "Halides of Ag⁺, Pb²⁺ and Hg₂²⁺ are insoluble."
+  },
+  {
+   "q": "Pb(NO₃)₂(aq) + 2NaCl(aq) → ? Which product precipitates?",
+   "right": "PbCl₂",
+   "wrong": [
+    [
+     "NaNO₃, because sodium and nitrate pair together as a solid",
+     "Nitrates and sodium are soluble."
+    ],
+    [
+     "PbNa₂",
+     "Not a compound."
+    ],
+    [
+     "Cl₂",
+     "Not formed."
+    ]
+   ],
+   "exp": "Pb²⁺ is an exception to the halide rule."
+  }
+ ],
+ "Sulfates": [
+  {
+   "q": "Which sulfate is insoluble?",
+   "right": "BaSO₄",
+   "wrong": [
+    [
+     "Na₂SO₄, since sulfates are generally insoluble compounds",
+     "Sulfates are usually soluble."
+    ],
+    [
+     "CuSO₄",
+     "Soluble."
+    ],
+    [
+     "MgSO₄",
+     "Soluble."
+    ]
+   ],
+   "exp": "Ba, Sr, Ca, Pb, Ag sulfates are insoluble."
+  }
+ ],
+ "Hydroxides": [
+  {
+   "q": "Which hydroxide is soluble?",
+   "right": "KOH",
+   "wrong": [
+    [
+     "Cu(OH)₂, because copper compounds dissolve to give blue solutions",
+     "Cu(OH)₂ is insoluble."
+    ],
+    [
+     "Fe(OH)₃",
+     "Insoluble."
+    ],
+    [
+     "Mg(OH)₂",
+     "Insoluble."
+    ]
+   ],
+   "exp": "Hydroxides dissolve only with alkali metals or NH₄⁺."
+  },
+  {
+   "q": "Zn(NO₃)₂(aq) + 2NaOH(aq) → ? What forms?",
+   "right": "A Zn(OH)₂ precipitate",
+   "wrong": [
+    [
+     "No reaction, because zinc and sodium are both metals",
+     "Zn(OH)₂ is insoluble."
+    ],
+    [
+     "NaZn",
+     "Not a compound."
+    ],
+    [
+     "H₂ gas",
+     "No acid."
+    ]
+   ],
+   "exp": "Zn(OH)₂ is an insoluble hydroxide."
+  }
+ ],
+ "Carbonates": [
+  {
+   "q": "Which carbonate is insoluble?",
+   "right": "CaCO₃",
+   "wrong": [
+    [
+     "(NH₄)₂CO₃, since ammonium is a large polyatomic ion",
+     "NH₄⁺ compounds are soluble."
+    ],
+    [
+     "Na₂CO₃",
+     "Soluble."
+    ],
+    [
+     "K₂CO₃",
+     "Soluble."
+    ]
+   ],
+   "exp": "Carbonates are insoluble unless group 1 or NH₄⁺."
+  }
+ ],
+ "Phosphates": [
+  {
+   "q": "3CaCl₂(aq) + 2Na₃PO₄(aq) → ? What precipitates?",
+   "right": "Ca₃(PO₄)₂",
+   "wrong": [
+    [
+     "NaCl, because table salt crystals form when the two are mixed",
+     "NaCl is soluble."
+    ],
+    [
+     "CaNa",
+     "Not a compound."
+    ],
+    [
+     "Cl₃PO₄",
+     "Not a compound."
+    ]
+   ],
+   "exp": "Calcium phosphate is insoluble."
+  }
+ ],
+ "Sulfides": [
+  {
+   "q": "CaS(aq) + Al(NO₃)₃(aq) are mixed. Which product is the precipitate?",
+   "right": "Aluminum sulfide",
+   "wrong": [
+    [
+     "Calcium nitrate, because calcium compounds are usually insoluble",
+     "Nitrates are soluble."
+    ],
+    [
+     "Calcium sulfide",
+     "A reactant."
+    ],
+    [
+     "Aluminum nitrate",
+     "A reactant."
+    ]
+   ],
+   "exp": "Sulfides are insoluble except group 1 and NH₄⁺: Al₂S₃ precipitates."
+  }
+ ],
+ "Molecular equation": [
+  {
+   "q": "Which is a molecular equation?",
+   "right": "AgNO₃(aq) + KCl(aq) → AgCl(s) + KNO₃(aq)",
+   "wrong": [
+    [
+     "Ag⁺(aq) + Cl⁻(aq) → AgCl(s), since it shows the actual reaction",
+     "That's the net ionic equation."
+    ],
+    [
+     "Ag⁺ + NO₃⁻ + K⁺ + Cl⁻ → AgCl + K⁺ + NO₃⁻",
+     "Complete ionic."
+    ],
+    [
+     "Ag + Cl → AgCl",
+     "Missing charges."
+    ]
+   ],
+   "exp": "Molecular equations show whole formulas."
+  }
+ ],
+ "Complete ionic equation": [
+  {
+   "q": "How is 2KNO₃(aq) written in a complete ionic equation?",
+   "right": "2K⁺(aq) + 2NO₃⁻(aq)",
+   "wrong": [
+    [
+     "K₂(NO₃)₂, since the coefficient becomes a subscript on each ion",
+     "Coefficients stay in front of each ion."
+    ],
+    [
+     "K⁺ + NO₃⁻",
+     "Lost the 2."
+    ],
+    [
+     "2K + 2N + 6O",
+     "Polyatomic ions stay whole."
+    ]
+   ],
+   "exp": "Split into ions, keeping the coefficient."
+  }
+ ],
+ "Net ionic equation": [
+  {
+   "q": "Net ionic equation for Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq)?",
+   "right": "Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)",
+   "wrong": [
+    [
+     "2K⁺(aq) + 2NO₃⁻(aq) → 2KNO₃(aq), the soluble product formed",
+     "Those are spectators."
+    ],
+    [
+     "Pb²⁺ + 2NO₃⁻ → Pb(NO₃)₂",
+     "Reactant, not reaction."
+    ],
+    [
+     "PbI₂(s) → Pb²⁺ + 2I⁻",
+     "Backward."
+    ]
+   ],
+   "exp": "Only the ions that form the precipitate."
+  }
+ ],
+ "Spectator ions": [
+  {
+   "q": "In NaCl(aq) + AgNO₃(aq) → AgCl(s) + NaNO₃(aq), which are the spectators?",
+   "right": "Na⁺ and NO₃⁻",
+   "wrong": [
+    [
+     "Ag⁺ and Cl⁻, because they are the ions that show up on the left",
+     "They form the precipitate."
+    ],
+    [
+     "Na⁺ and Cl⁻",
+     "Cl⁻ reacts."
+    ],
+    [
+     "Ag⁺ and NO₃⁻",
+     "Ag⁺ reacts."
+    ]
+   ],
+   "exp": "Na⁺ and NO₃⁻ appear unchanged on both sides."
+  }
+ ],
+ "Keep solids, liquids and gases together": [
+  {
+   "q": "In a complete ionic equation, how is the precipitate BaSO₄(s) written?",
+   "right": "BaSO₄(s), as one formula",
+   "wrong": [
+    [
+     "Ba²⁺(aq) + SO₄²⁻(aq), because it's an ionic compound",
+     "A solid isn't dissolved; it stays together."
+    ],
+    [
+     "Ba + S + 4O",
+     "No."
+    ],
+    [
+     "BaSO₄(aq)",
+     "It's a solid."
+    ]
+   ],
+   "exp": "Only (aq) strong electrolytes split into ions."
+  }
+ ],
+ "Keep polyatomic ions whole": [
+  {
+   "q": "How does Na₂SO₄(aq) split into ions?",
+   "right": "2Na⁺ + SO₄²⁻",
+   "wrong": [
+    [
+     "2Na⁺ + S²⁻ + 4O²⁻, splitting every element into its own ion",
+     "Polyatomic ions stay whole."
+    ],
+    [
+     "Na₂⁺ + SO₄⁻",
+     "Wrong charges."
+    ],
+    [
+     "2Na + SO₄",
+     "Charges are missing."
+    ]
+   ],
+   "exp": "Sulfate stays together as SO₄²⁻."
+  }
+ ],
+ "Coefficients carry into ions": [
+  {
+   "q": "How many Cl⁻ ions come from 3CaCl₂(aq)?",
+   "right": "6Cl⁻",
+   "wrong": [
+    [
+     "3Cl⁻, because there are three CaCl₂ units in the equation",
+     "Each CaCl₂ has 2 Cl⁻."
+    ],
+    [
+     "2Cl⁻",
+     "Forgot the 3."
+    ],
+    [
+     "Cl₆⁻",
+     "Not how ions are written."
+    ]
+   ],
+   "exp": "3 × 2 = 6 Cl⁻."
+  }
+ ],
+ "Steps for a net ionic equation": [
+  {
+   "q": "A student writes the net ionic equation before checking which product is solid. What step was skipped?",
+   "right": "Adding states with the solubility rules",
+   "wrong": [
+    [
+     "Balancing the equation, which must always come as the very last step",
+     "States come before splitting."
+    ],
+    [
+     "Naming the compounds",
+     "Not a step."
+    ],
+    [
+     "Finding the molar mass",
+     "Not needed."
+    ]
+   ],
+   "exp": "You must know which product is (s) to know what stays together."
+  }
+ ],
+ "Arrhenius acid": [
+  {
+   "q": "Which substance is an Arrhenius acid?",
+   "right": "HNO₃",
+   "wrong": [
+    [
+     "NaOH, because it contains hydrogen in its formula",
+     "It gives OH⁻: a base."
+    ],
+    [
+     "NaCl",
+     "A salt."
+    ],
+    [
+     "CH₄",
+     "Doesn't release H⁺."
+    ]
+   ],
+   "exp": "An Arrhenius acid gives H⁺ in water."
+  }
+ ],
+ "Arrhenius base": [
+  {
+   "q": "Which substance is an Arrhenius base?",
+   "right": "KOH",
+   "wrong": [
+    [
+     "HCl, because it dissolves completely into ions in water",
+     "It gives H⁺: an acid."
+    ],
+    [
+     "KCl",
+     "A salt."
+    ],
+    [
+     "H₂O₂",
+     "Not a base."
+    ]
+   ],
+   "exp": "An Arrhenius base gives OH⁻ in water."
+  }
+ ],
+ "Strong acids": [
+  {
+   "q": "Which is a strong acid from your notes?",
+   "right": "H₂SO₄",
+   "wrong": [
+    [
+     "H₂O, since water has hydrogen and can give away H⁺ ions",
+     "Water isn't a strong acid."
+    ],
+    [
+     "NaOH",
+     "A strong base."
+    ],
+    [
+     "NH₃",
+     "Not an acid."
+    ]
+   ],
+   "exp": "Strong acids in your notes: HCl, HNO₃, H₂SO₄."
+  }
+ ],
+ "Strong bases": [
+  {
+   "q": "Which is a strong base from your notes?",
+   "right": "NaOH",
+   "wrong": [
+    [
+     "HNO₃, since it breaks apart completely into ions in water",
+     "A strong acid."
+    ],
+    [
+     "NaCl",
+     "A salt."
+    ],
+    [
+     "H₂SO₄",
+     "A strong acid."
+    ]
+   ],
+   "exp": "Strong bases in your notes: NaOH, KOH."
+  }
+ ],
+ "Neutralization": [
+  {
+   "q": "What are the products of HCl + KOH?",
+   "right": "KCl + H₂O",
+   "wrong": [
+    [
+     "KH + ClOH, because the ions simply trade places with each other",
+     "Products are a salt and water."
+    ],
+    [
+     "K + Cl + H₂",
+     "No."
+    ],
+    [
+     "No reaction",
+     "Water forms."
+    ]
+   ],
+   "exp": "Acid + base → salt + water."
+  }
+ ],
+ "Salt": [
+  {
+   "q": "H₂SO₄ + 2NaOH → ? + 2H₂O. What is the salt?",
+   "right": "Na₂SO₄",
+   "wrong": [
+    [
+     "NaSO₄, since one sodium matches the one sulfate in the acid",
+     "Sulfate is 2−: needs 2 Na⁺."
+    ],
+    [
+     "NaOH",
+     "A reactant."
+    ],
+    [
+     "H₂S",
+     "Not a salt."
+    ]
+   ],
+   "exp": "Cation from the base (Na⁺) + anion from the acid (SO₄²⁻)."
+  }
+ ],
+ "Acid-base net ionic equation": [
+  {
+   "q": "What is the net ionic equation for HNO₃(aq) + KOH(aq)?",
+   "right": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+   "wrong": [
+    [
+     "K⁺(aq) + NO₃⁻(aq) → KNO₃(s), since a salt is a product",
+     "KNO₃ is soluble; K⁺ and NO₃⁻ are spectators."
+    ],
+    [
+     "HNO₃ + KOH → KNO₃ + H₂O",
+     "That's the molecular equation."
+    ],
+    [
+     "H₂ + O₂ → H₂O",
+     "No."
+    ]
+   ],
+   "exp": "Every strong acid + strong base nets to H⁺ + OH⁻ → H₂O."
+  }
+ ],
+ "Oxidation": [
+  {
+   "q": "Mg becomes Mg²⁺. What happened to magnesium?",
+   "right": "It was oxidized",
+   "wrong": [
+    [
+     "It was reduced, because it gained a positive two charge",
+     "Charge up = electrons lost = oxidized."
+    ],
+    [
+     "Nothing",
+     "Its charge changed."
+    ],
+    [
+     "It gained electrons",
+     "It lost 2."
+    ]
+   ],
+   "exp": "Losing electrons raises the charge: oxidation."
+  }
+ ],
+ "Reduction": [
+  {
+   "q": "Cu²⁺ becomes Cu. What happened to copper?",
+   "right": "It was reduced",
+   "wrong": [
+    [
+     "It was oxidized, because it lost its positive charge entirely",
+     "Gaining electrons lowers the charge: reduction."
+    ],
+    [
+     "It lost electrons",
+     "It gained 2."
+    ],
+    [
+     "Nothing",
+     "Its charge changed."
+    ]
+   ],
+   "exp": "Charge down = gained electrons = reduced."
+  }
+ ],
+ "Redox reaction": [
+  {
+   "q": "In 2Na + Cl₂ → 2NaCl, which is oxidized and which is reduced?",
+   "right": "Na oxidized; Cl reduced",
+   "wrong": [
+    [
+     "Cl oxidized and Na reduced, since chlorine is the more reactive one",
+     "Na goes 0 → +1; Cl goes 0 → −1."
+    ],
+    [
+     "Both oxidized",
+     "One must be reduced."
+    ],
+    [
+     "Neither; it's synthesis",
+     "Electrons move."
+    ]
+   ],
+   "exp": "Na loses an electron (0 → +1); Cl gains one (0 → −1)."
+  }
+ ],
+ "Charge of a free element": [
+  {
+   "q": "What is the charge (oxidation number) of the Cl atoms in Cl₂?",
+   "right": "0",
+   "wrong": [
+    [
+     "−1, because chlorine always forms ions with a negative one charge",
+     "Only in compounds; the free element is 0."
+    ],
+    [
+     "−2",
+     "Not chlorine."
+    ],
+    [
+     "+1",
+     "Not here."
+    ]
+   ],
+   "exp": "Uncombined elements have an oxidation number of 0."
+  }
+ ],
+ "Hydrogen and oxygen in compounds": [
+  {
+   "q": "In CH₄, H is +1. What is carbon's charge (oxidation number)?",
+   "right": "−4",
+   "wrong": [
+    [
+     "+4, because carbon is in group 4A of the periodic table",
+     "4 H at +1 = +4, so C must be −4."
+    ],
+    [
+     "0",
+     "Only as a free element."
+    ],
+    [
+     "−1",
+     "Must total 0."
+    ]
+   ],
+   "exp": "C + 4(+1) = 0 → C = −4. In CO₂ it's +4, so burning CH₄ oxidizes C."
+  }
+ ],
+ "Single displacements are redox": [
+  {
+   "q": "Zn + 2HCl → ZnCl₂ + H₂. Which is reduced?",
+   "right": "Hydrogen (H⁺ → H₂)",
+   "wrong": [
+    [
+     "Zinc, because it becomes part of a compound with chlorine",
+     "Zn: 0 → +2 is oxidation."
+    ],
+    [
+     "Chlorine",
+     "Stays −1: spectator."
+    ],
+    [
+     "Nothing",
+     "Electrons move."
+    ]
+   ],
+   "exp": "H⁺ gains electrons (+1 → 0): reduced."
+  }
+ ]
+}

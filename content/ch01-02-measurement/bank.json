@@ -1,0 +1,331 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "questions": [
+    {
+     "id": "MB-01-1",
+     "type": "mcq",
+     "topic": "Ch 1: Scientific method",
+     "stem": "A student says, \"If I add more salt, the water will boil at a higher temperature,\" then tests it. What is the statement?",
+     "options": [
+      "A theory",
+      "A hypothesis",
+      "A scientific law",
+      "An observation"
+     ],
+     "ans": 1,
+     "exp": "A testable prediction made before the experiment is a hypothesis.",
+     "why": [
+      "A theory is a well-tested explanation, not one untested guess.",
+      "",
+      "A law summarizes many observations; it isn't one untested guess.",
+      "Nothing has been observed yet."
+     ]
+    },
+    {
+     "id": "MB-01-2",
+     "type": "mcq",
+     "topic": "Ch 1: Variables",
+     "stem": "A student times how long sugar takes to dissolve in water at 20 °C, 40 °C and 60 °C. What is the dependent variable?",
+     "options": [
+      "The water temperature",
+      "The amount of sugar",
+      "The type of cup",
+      "The time to dissolve"
+     ],
+     "ans": 3,
+     "exp": "The dependent variable is what is measured in response to the change.",
+     "why": [
+      "That's what the student changes: independent.",
+      "Kept the same: a control.",
+      "Kept the same.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-01-3",
+     "type": "mcq",
+     "topic": "Ch 2: Sig figs",
+     "stem": "How many significant figures are in 0.004050 g?",
+     "options": [
+      "7 (every digit)",
+      "3",
+      "2",
+      "4"
+     ],
+     "ans": 3,
+     "exp": "Leading zeros don't count; 4, 0, 5 and the trailing 0 do: 4.",
+     "why": [
+      "Leading zeros are never significant.",
+      "The trailing zero after the decimal counts.",
+      "Zeros between and after nonzero digits count here.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-01-4",
+     "type": "mcq",
+     "topic": "Ch 2: Sig figs",
+     "stem": "What is 12.0 cm × 3.1 cm, with the right sig figs?",
+     "options": [
+      "37 cm²",
+      "37.20 cm²",
+      "37.2 cm²",
+      "40 cm²"
+     ],
+     "ans": 0,
+     "exp": "37.2 → 2 sig figs (from 3.1) = 37 cm².",
+     "why": [
+      "",
+      "Multiplying uses fewest sig figs, not decimal places.",
+      "3.1 has only 2 sig figs.",
+      "That's 1 sig fig."
+     ]
+    },
+    {
+     "id": "MB-01-5",
+     "type": "mcq",
+     "topic": "Ch 2: Sig figs",
+     "stem": "What is 15.25 g + 2.1 g, with the right sig figs?",
+     "options": [
+      "17.35 g",
+      "17 g",
+      "17.4 g",
+      "17.3 g"
+     ],
+     "ans": 2,
+     "exp": "17.35 → one decimal place = 17.4 g.",
+     "why": [
+      "Adding keeps the fewest decimal places: one.",
+      "Too few: 2.1 has one decimal place.",
+      "",
+      "17.35 rounds to 17.4."
+     ]
+    },
+    {
+     "id": "MB-01-6",
+     "type": "mcq",
+     "topic": "Ch 2: Scientific notation",
+     "stem": "Which is 0.000 520 m in scientific notation?",
+     "options": [
+      "5.2 × 10⁴ m",
+      "0.520 × 10⁻³ m",
+      "5.20 × 10⁻⁴ m",
+      "5.20 × 10⁻³ m"
+     ],
+     "ans": 2,
+     "exp": "Move the decimal 4 places right: 5.20 × 10⁻⁴, keeping 3 sig figs.",
+     "why": [
+      "Small numbers get a negative exponent, and the trailing 0 counts.",
+      "The first number must be 1 to 10.",
+      "",
+      "The decimal moves 4 places."
+     ]
+    },
+    {
+     "id": "MB-01-7",
+     "type": "mcq",
+     "topic": "Ch 2: Accuracy and precision",
+     "stem": "The true mass is 5.00 g. Trials read 4.61, 4.60 and 4.62 g. The results are:",
+     "options": [
+      "Accurate and precise",
+      "Accurate but not precise",
+      "Precise but not accurate",
+      "Neither accurate nor precise"
+     ],
+     "ans": 2,
+     "exp": "Close together = precise; far from the true value = not accurate.",
+     "why": [
+      "Agreeing is precision; they're far from 5.00 g.",
+      "They agree closely, so they are precise.",
+      "",
+      "They agree: precise."
+     ]
+    },
+    {
+     "id": "MB-01-8",
+     "type": "mcq",
+     "topic": "Ch 2: Percent error",
+     "stem": "A sample's true density is 2.70 g/cm³; a student measures 2.43 g/cm³. Percent error?",
+     "options": [
+      "11.1%",
+      "10.0%",
+      "0.27%",
+      "−10.0%"
+     ],
+     "ans": 1,
+     "exp": "|2.43 − 2.70| ÷ 2.70 × 100 = 10.0%.",
+     "why": [
+      "Divide by the true value, not the measured one.",
+      "",
+      "That's the error, not a percent.",
+      "Percent error uses the size of the error, so it isn't negative."
+     ]
+    },
+    {
+     "id": "MB-01-9",
+     "type": "mcq",
+     "topic": "Ch 2: Metric conversions",
+     "stem": "How many milligrams are in 0.0450 kg?",
+     "options": [
+      "4.50 × 10⁴ mg",
+      "4.50 × 10⁻⁵ mg",
+      "45.0 mg",
+      "4.50 × 10³ mg"
+     ],
+     "ans": 0,
+     "exp": "0.0450 kg × 10⁶ mg/kg = 4.50 × 10⁴ mg.",
+     "why": [
+      "",
+      "kg → mg is a larger number of smaller units.",
+      "That's 0.0450 g.",
+      "kg → mg is × 10⁶."
+     ]
+    },
+    {
+     "id": "MB-01-10",
+     "type": "mcq",
+     "topic": "Ch 2: Metric conversions",
+     "stem": "Which is the longest length?",
+     "options": [
+      "0.5 km",
+      "6000 cm",
+      "400 m",
+      "9 × 10⁴ mm"
+     ],
+     "ans": 0,
+     "exp": "0.5 km = 500 m beats 400 m, 90 m and 60 m.",
+     "why": [
+      "",
+      "6000 cm = 60 m.",
+      "0.5 km = 500 m.",
+      "= 90 m."
+     ]
+    },
+    {
+     "id": "MB-01-11",
+     "type": "mcq",
+     "topic": "Ch 2: Dimensional analysis",
+     "stem": "A road is 26.2 miles long. How many kilometers is it? (1 mi = 1.609 km)",
+     "options": [
+      "42.2 km",
+      "16.3 km",
+      "42.16 km",
+      "4.22 km"
+     ],
+     "ans": 0,
+     "exp": "26.2 × 1.609 = 42.2 km (3 sig figs).",
+     "why": [
+      "",
+      "Miles → km multiplies by 1.609.",
+      "Too many sig figs: 3.",
+      "Decimal slipped."
+     ]
+    },
+    {
+     "id": "MB-01-12",
+     "type": "mcq",
+     "topic": "Ch 2: Dimensional analysis",
+     "stem": "A car goes 60.0 mi/h. What is that in m/s? (1 mi = 1.609 km)",
+     "options": [
+      "96.5 m/s",
+      "26.8 m/s",
+      "1.61 m/s",
+      "26.82 m/s"
+     ],
+     "ans": 1,
+     "exp": "60.0 × 1.609 km × 1000 m ÷ 3600 s = 26.8 m/s.",
+     "why": [
+      "96.5 is km/h; hours must become seconds too.",
+      "",
+      "Wrong factors.",
+      "Too many sig figs: 60.0 has 3."
+     ]
+    },
+    {
+     "id": "MB-01-13",
+     "type": "mcq",
+     "topic": "Ch 2: Temperature",
+     "stem": "Liquid nitrogen boils at −196 °C. What is that in kelvins?",
+     "options": [
+      "−469 K",
+      "469 K",
+      "77 K",
+      "196 K"
+     ],
+     "ans": 2,
+     "exp": "−196 + 273 = 77 K.",
+     "why": [
+      "K = °C + 273.",
+      "Sign error: −196 + 273.",
+      "",
+      "Must add 273."
+     ]
+    },
+    {
+     "id": "MB-01-14",
+     "type": "mcq",
+     "topic": "Ch 2: Density",
+     "stem": "A 45.0 g metal is dropped in a cylinder; water rises from 20.0 mL to 25.0 mL. Its density?",
+     "options": [
+      "1.80 g/mL",
+      "0.111 g/mL",
+      "225 g/mL",
+      "9.00 g/mL"
+     ],
+     "ans": 3,
+     "exp": "45.0 g ÷ 5.0 mL = 9.0 g/mL.",
+     "why": [
+      "Use the change in volume: 5.0 mL.",
+      "Volume ÷ mass, flipped.",
+      "Mass × volume.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-01-15",
+     "type": "mcq",
+     "topic": "Ch 2: Density",
+     "stem": "Ice (0.92 g/cm³) is put in oil (0.80 g/cm³) and in water (1.00 g/cm³). What happens?",
+     "options": [
+      "Floats in oil and floats on water",
+      "Sinks in oil; floats on water",
+      "Floats in oil; sinks in water",
+      "Sinks in both"
+     ],
+     "ans": 1,
+     "exp": "Less dense floats, more dense sinks.",
+     "why": [
+      "Ice is denser than this oil.",
+      "",
+      "Reversed.",
+      "Ice is less dense than water."
+     ]
+    },
+    {
+     "id": "MB-01-16",
+     "type": "mcq",
+     "topic": "Ch 2: Density",
+     "stem": "Gold is 19.3 g/cm³. What volume does 96.5 g of gold take up?",
+     "options": [
+      "1860 cm³",
+      "0.200 cm³",
+      "50.0 cm³",
+      "5.00 cm³"
+     ],
+     "ans": 3,
+     "exp": "96.5 ÷ 19.3 = 5.00 cm³.",
+     "why": [
+      "V = m ÷ D.",
+      "That's D ÷ m.",
+      "Decimal slipped.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "flows": [
+  {
+   "id": "F1",
+   "title": "Writing a net ionic equation (your notes' steps)",
+   "deck": 3,
+   "steps": [
+    "Predict the products (swap partners)",
+    "Write states with the solubility rules",
+    "Balance the molecular equation",
+    "Complete ionic: split every (aq) strong electrolyte into ions",
+    "Cancel ions that appear unchanged on both sides (spectators)",
+    "What's left is the net ionic equation"
+   ]
+  },
+  {
+   "id": "F2",
+   "title": "Oxidized or reduced?",
+   "deck": 4,
+   "steps": [
+    "Free element: 0",
+    "Ion: its charge; H with nonmetals +1; O usually −2",
+    "Charges in a compound add to 0",
+    "Charge went up → oxidized (lost e⁻)",
+    "Charge went down → reduced (gained e⁻)"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Solubility rules (apply in order)",
+   "deck": 2,
+   "rows": [
+    [
+     "Ion",
+     "Rule",
+     "Exceptions"
+    ],
+    [
+     "Li⁺, Na⁺, K⁺ (group 1), NH₄⁺",
+     "Soluble",
+     "None"
+    ],
+    [
+     "NO₃⁻",
+     "Soluble",
+     "None"
+    ],
+    [
+     "C₂H₃O₂⁻",
+     "Soluble",
+     "None"
+    ],
+    [
+     "Cl⁻, Br⁻, I⁻",
+     "Soluble",
+     "Ag⁺, Pb²⁺, Hg₂²⁺"
+    ],
+    [
+     "SO₄²⁻",
+     "Soluble",
+     "Ba²⁺, Sr²⁺, Ca²⁺, Pb²⁺, Ag⁺"
+    ],
+    [
+     "OH⁻",
+     "Insoluble",
+     "Group 1, NH₄⁺"
+    ],
+    [
+     "CO₃²⁻",
+     "Insoluble",
+     "Group 1, NH₄⁺"
+    ],
+    [
+     "PO₄³⁻",
+     "Insoluble",
+     "Group 1, NH₄⁺"
+    ],
+    [
+     "S²⁻",
+     "Insoluble",
+     "Group 1, NH₄⁺"
+    ]
+   ]
+  },
+  {
+   "title": "The four driving forces",
+   "deck": 1,
+   "rows": [
+    [
+     "Force",
+     "Reaction",
+     "Sign"
+    ],
+    [
+     "A solid forms",
+     "Precipitation",
+     "Cloudy"
+    ],
+    [
+     "Water forms",
+     "Acid-base",
+     "Heat; no visible change"
+    ],
+    [
+     "Electrons transfer",
+     "Redox",
+     "Metal coats or dissolves"
+    ],
+    [
+     "A gas forms",
+     "Gas-forming",
+     "Bubbles"
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Key rules",
+   "kind": "list",
+   "items": [
+    "(aq) strong electrolytes split into ions; (s), (l), (g) stay together",
+    "Polyatomic ions stay whole; coefficients carry into ion counts",
+    "Spectators: unchanged on both sides; cancel them",
+    "Strong acids: HCl, HNO₃, H₂SO₄. Strong bases: NaOH, KOH",
+    "Strong acid + strong base → salt + water; net: H⁺ + OH⁻ → H₂O",
+    "Oxidation = lose e⁻ (charge up); reduction = gain e⁻ (charge down)",
+    "Free elements are 0; H +1 with nonmetals; O usually −2"
+   ]
+  }
+ ]
+}

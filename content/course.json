@@ -12,10 +12,18 @@
     "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)",
     "mins": 120,
     "mc": 40,
-    "verify": "Date and time: school schedule (Science day). Units from David (Dec 4): Chapters 1–7; the kit has 3–5. Format not known; mock is a 40-question placeholder.",
-    "note": "It covers Chapters 1 to 7. This kit has Chapters 3, 4 and 5 so far; Chapters 1, 2, 6 and 7 come when their notes are added."
+    "verify": "Date and time: school schedule (Science day). Length: 2 hours (David, Dec 8). Units from David (Dec 4): Chapters 1–7. Format not known: the mock is 40 multiple choice drawn from all six chapter kits.",
+    "note": "It covers Chapters 1 to 7. The mock draws 40 multiple-choice questions from every chapter in this kit."
   },
   "units": [
+    {
+      "id": "ch01",
+      "dir": "ch01-02-measurement",
+      "label": "Chapters 1–2",
+      "title": "Measurements and Calculations",
+      "blurb": "The scientific method, lab safety and equipment, scientific notation, SI units and prefixes, significant figures, accuracy and precision, dimensional analysis, temperature and density.",
+      "learnMix": true
+    },
     {
       "id": "ch03",
       "dir": "ch03-matter",
@@ -26,7 +34,8 @@
         "kit": "chem3_matter_kit_v1",
         "pt": "chem3_matter_pt_v1"
       },
-      "learnMix": true
+      "learnMix": true,
+      "recall": true
     },
     {
       "id": "ch04",
@@ -43,6 +52,24 @@
       "label": "Chapter 5",
       "title": "Nomenclature",
       "blurb": "Naming compounds and writing formulas: Type I and II ionic compounds, covalent prefixes, polyatomic ions, acids and hydrates (sections 5.1 to 5.6).",
+      "learnMix": true,
+      "recall": true
+    },
+    {
+      "id": "ch06",
+      "dir": "ch06-reactions",
+      "label": "Chapter 6",
+      "title": "Chemical Reactions",
+      "blurb": "Writing and balancing equations, the five reaction types, the activity series and predicting products, and moles and mole ratios.",
+      "learnMix": true,
+      "recall": true
+    },
+    {
+      "id": "ch07",
+      "dir": "ch07-aqueous",
+      "label": "Chapter 7",
+      "title": "Reactions in Aqueous Solutions",
+      "blurb": "Electrolytes, the four driving forces, solubility rules and precipitates, molecular, complete ionic and net ionic equations, acids and bases, and oxidation and reduction.",
       "learnMix": true,
       "recall": true
     }
