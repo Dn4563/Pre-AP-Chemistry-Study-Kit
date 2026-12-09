@@ -12,17 +12,17 @@
      "stem": "A student boils salt water, cools the vapor in a tube and collects a clear liquid; white crystals stay in the flask. Which BEST describes what happened?",
      "options": [
       "A chemical change that made salt and water",
+      "A physical separation by boiling point",
       "Filtration, because the salt stayed behind",
-      "Chromatography of the solution",
-      "A physical separation by boiling point"
+      "Chromatography of the solution"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "Distillation separates by boiling point: a physical method, no chemical change.",
      "why": [
       "Salt and water were already there; no bonds broke.",
+      "",
       "Filtration uses filter paper and can't remove dissolved salt.",
-      "Chromatography uses a mobile and fixed phase.",
-      ""
+      "Chromatography uses a mobile and fixed phase."
      ]
     },
     {
@@ -32,17 +32,17 @@
      "stem": "A mixture holds sand, table salt and iron filings. Which order separates all three?",
      "options": [
       "Filter first to hold back the salt and sand",
-      "Magnet; dissolve and filter; evaporate",
       "Evaporate first; then use a magnet",
-      "Centrifuge, then distill"
+      "Centrifuge, then distill",
+      "Magnet; dissolve and filter; evaporate"
      ],
-     "ans": 1,
+     "ans": 3,
      "exp": "Magnet pulls the iron, water dissolves the salt, filtering removes sand, and evaporating leaves the salt.",
      "why": [
       "Dissolved salt passes through filter paper.",
-      "",
       "Nothing is dissolved yet to evaporate.",
-      "Not the simplest path, and it misses the iron."
+      "Not the simplest path, and it misses the iron.",
+      ""
      ]
     },
     {
@@ -53,16 +53,16 @@
      "options": [
       "Heat energy added mass to the steel wool",
       "The steel wool melted, a physical change",
-      "Iron combined with oxygen",
-      "The iron decomposed into lighter parts"
+      "The iron decomposed into lighter parts",
+      "Iron combined with oxygen"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "Burning steel wool forms iron(III) oxide; the added oxygen atoms raise the mass.",
      "why": [
       "Heat doesn't add mass.",
       "Burning formed a new substance.",
-      "",
-      "Decomposition wouldn't raise the mass."
+      "Decomposition wouldn't raise the mass.",
+      ""
      ]
     },
     {
@@ -72,16 +72,16 @@
      "stem": "A light beam is visible in liquid A but not in liquid B. Neither settles after a day. What are they MOST likely?",
      "options": [
       "A is a suspension; B is a colloid",
-      "A is a colloid; B is a solution",
       "A is a solution; B is a colloid",
+      "A is a colloid; B is a solution",
       "Both are colloids"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "Only colloids scatter light (Tyndall effect) and they don't settle; true solutions don't scatter.",
      "why": [
       "Suspensions settle; A didn't.",
-      "",
       "Reversed: colloids scatter light.",
+      "",
       "B didn't show the Tyndall effect."
      ]
     },
@@ -91,17 +91,17 @@
      "topic": "Ch 3: Colloids",
      "stem": "A dairy wants to separate cream from milk. Which method works, and why?",
      "options": [
-      "A centrifuge, since milk is a colloid",
       "Filter paper, since cream particles are big",
       "A magnet, since fat is magnetic",
+      "A centrifuge, since milk is a colloid",
       "Leaving it to settle"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "Colloids don't settle or filter out; spinning in a centrifuge separates them.",
      "why": [
-      "",
       "Colloids can't be separated by simple filtration.",
       "Fat isn't magnetic.",
+      "",
       "Colloids are stable and don't settle."
      ]
     },
@@ -111,16 +111,16 @@
      "topic": "Ch 3: Colloids",
      "stem": "Fog is tiny water droplets spread through air. What kind of colloid is it?",
      "options": [
-      "A foam",
       "An aerosol",
+      "A foam",
       "An emulsion",
       "A sol"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "Liquid dispersed in a gas is an aerosol (fog, mist, clouds).",
      "why": [
-      "A foam is gas in a liquid; fog is liquid in a gas.",
       "",
+      "A foam is gas in a liquid; fog is liquid in a gas.",
       "That's liquid in liquid.",
       "That's solid in liquid."
      ]
@@ -132,16 +132,16 @@
      "stem": "A label reads C₆H₁₂O₆ & H₂O. How should it be classified?",
      "options": [
       "One compound made of three elements",
-      "An element, since it has subscripts",
       "A mixture of two compounds",
+      "An element, since it has subscripts",
       "A mixture of three elements"
      ],
-     "ans": 2,
+     "ans": 1,
      "exp": "& signals a mixture; each part has two or more capital letters, so each is a compound.",
      "why": [
       "The & means separate substances sitting together.",
-      "Subscripts don't make something an element.",
       "",
+      "Subscripts don't make something an element.",
       "The parts are compounds, not elements."
      ]
     },
@@ -151,16 +151,16 @@
      "topic": "Ch 3: Particles",
      "stem": "A particle drawing shows a box filled only with identical Br₂ units. The sample is:",
      "options": [
-      "An element made of molecules",
       "A compound of two bonded atoms",
+      "An element made of molecules",
       "A mixture of bromine atoms",
       "A single atom"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "One type of atom means element; two bonded atoms make a molecule. Atom does not equal element.",
      "why": [
-      "",
       "Both atoms are Br: one kind of atom.",
+      "",
       "All units are identical.",
       "Bulk sample vs. particle: it's many molecules."
      ]
@@ -171,16 +171,16 @@
      "topic": "Ch 3: Properties",
      "stem": "Two clear liquids of unknown identity have different volumes. Which measurement would BEST tell whether they're the same substance?",
      "options": [
-      "Their masses on a balance",
       "Their boiling points",
+      "Their masses on a balance",
       "Their volumes",
       "How much mass they lose when burned"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "Intensive properties like boiling point don't depend on amount, so they identify substances.",
      "why": [
-      "Mass depends on the amount: extensive.",
       "",
+      "Mass depends on the amount: extensive.",
       "Volume depends on the amount.",
       "That measure depends on amount and changes the sample."
      ]
@@ -192,17 +192,17 @@
      "stem": "Which observation ALONE is NOT good evidence of a chemical change?",
      "options": [
       "A solid forming when two liquids mix",
+      "A new odor coming from the mixture",
       "Bubbles of a new gas",
-      "The mixture getting hot on its own",
-      "A new odor coming from the mixture"
+      "The mixture getting hot on its own"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "Odor is a physical property, so a smell alone isn't a sign.",
      "why": [
       "A precipitate is a sign of a new substance.",
+      "",
       "A sign of a chemical change.",
-      "A sign of a chemical change.",
-      ""
+      "A sign of a chemical change."
      ]
     },
     {
@@ -251,17 +251,17 @@
      "topic": "Ch 3: Reactions",
      "stem": "Two clear solutions are mixed and a solid forms as the positive ions trade partners. Which reaction type is this?",
      "options": [
-      "Double displacement",
       "Single displacement of an element",
       "Synthesis",
+      "Double displacement",
       "Decomposition"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "In double displacement the positive parts switch places between two compounds.",
      "why": [
-      "",
       "Here two compounds swap partners.",
       "Not just combining two things into one.",
+      "",
       "Nothing breaks down."
      ]
     },
@@ -273,16 +273,16 @@
      "options": [
       "Boil at different temperatures",
       "Are different sizes than the filter holes",
-      "Stick to the paper by different amounts",
-      "Have different magnetic strengths"
+      "Have different magnetic strengths",
+      "Stick to the paper by different amounts"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "In chromatography the mobile phase carries parts across the fixed phase; each sticks by a different amount.",
      "why": [
       "That's the idea behind distillation.",
       "That's filtration.",
-      "",
-      "That's magnetism."
+      "That's magnetism.",
+      ""
      ]
     },
     {
@@ -303,6 +303,66 @@
       "0 K is −273.15 °C.",
       "They move least.",
       "Nothing can be colder."
+     ]
+    },
+    {
+     "id": "MB-03-16",
+     "type": "mcq",
+     "topic": "Ch 3: Mixtures",
+     "stem": "Which of these is a heterogeneous mixture?",
+     "options": [
+      "Sand stirred into water",
+      "Salt fully dissolved in water",
+      "Brass, a blend of copper and zinc",
+      "Air in a closed room"
+     ],
+     "ans": 0,
+     "exp": "You can see the sand and it settles: different regions, so heterogeneous.",
+     "why": [
+      "",
+      "Dissolved salt is the same throughout: homogeneous.",
+      "An alloy is uniform: homogeneous.",
+      "Air is a solution of gases: homogeneous."
+     ]
+    },
+    {
+     "id": "MB-03-17",
+     "type": "mcq",
+     "topic": "Ch 3: Mixtures",
+     "stem": "Sugar dissolved completely in tea is BEST classified as:",
+     "options": [
+      "A heterogeneous mixture",
+      "A homogeneous mixture",
+      "A compound, because it's uniform",
+      "A pure element"
+     ],
+     "ans": 1,
+     "exp": "A solution: the same throughout, and the parts can be separated physically.",
+     "why": [
+      "You can't see separate parts: it's uniform.",
+      "",
+      "Sugar and tea aren't bonded; the amounts can vary.",
+      "It holds several substances."
+     ]
+    },
+    {
+     "id": "MB-03-18",
+     "type": "mcq",
+     "topic": "Ch 3: Mixtures",
+     "stem": "Muddy water is a suspension. Which fact shows it is heterogeneous?",
+     "options": [
+      "Its particles settle out",
+      "It looks the same in every spot",
+      "It contains a compound, water",
+      "Stirring it makes a brand-new substance"
+     ],
+     "ans": 0,
+     "exp": "A suspension settles on standing, so its regions differ: heterogeneous.",
+     "why": [
+      "",
+      "That would make it homogeneous.",
+      "Solutions contain water too.",
+      "Stirring is physical; no new substance forms."
      ]
     }
    ]

@@ -442,6 +442,29 @@
  ],
  "cheat": [
   {
+   "title": "Big ideas",
+   "kind": "list",
+   "items": [
+    "Every compound's name tells you its formula, and every formula tells you its name: first decide which type it is.",
+    "Ionic compounds are neutral: the charges add to zero, so the subscripts come from the charges.",
+    "Covalent (two nonmetals) names use prefixes because the subscripts can't be worked out from charges.",
+    "Polyatomic ions are a unit: their names and formulas never change."
+   ]
+  },
+  {
+   "title": "Must-know terms",
+   "kind": "list",
+   "items": [
+    "Type I: main-group metal + nonmetal, no Roman numeral (NaCl, sodium chloride)",
+    "Type II: variable-charge metal + nonmetal, Roman numeral gives the charge (FeCl₃, iron(III) chloride)",
+    "Type III: two nonmetals, prefixes (N₂O₄, dinitrogen tetroxide)",
+    "Type IV: contains a polyatomic ion (CaCO₃, calcium carbonate)",
+    "Type V: acid, H first and (aq) (HCl(aq), hydrochloric acid)",
+    "Crisscross: the charge numbers become the other ion's subscripts",
+    "Hydrate: a compound with water attached (CuSO₄·5H₂O)"
+   ]
+  },
+  {
    "title": "Rules in one line each",
    "kind": "list",
    "items": [
@@ -505,6 +528,42 @@
      "hydrobromic acid",
      "No oxygen → hydro-"
     ]
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "Pair",
+     "Difference"
+    ],
+    [
+     "Ionic vs. covalent names",
+     "No prefixes, charges set subscripts vs. prefixes give subscripts"
+    ],
+    [
+     "-ate vs. -ite",
+     "One more oxygen vs. one fewer (NO₃⁻ nitrate, NO₂⁻ nitrite)"
+    ],
+    [
+     "Binary acid vs. oxyacid",
+     "hydro-…-ic acid (HCl) vs. no hydro-: -ate → -ic, -ite → -ous"
+    ],
+    [
+     "Roman numeral vs. subscript",
+     "The metal's charge vs. how many atoms"
+    ]
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "Zn, Ag and Cd never get a Roman numeral; Pb and Sn always do.",
+    "Ionic formulas reduce (Ca₂O₂ → CaO); covalent formulas don't (N₂O₄ stays).",
+    "Use parentheses only for more than one polyatomic ion: Ca(OH)₂, but NaOH.",
+    "Never use mono- on the first element: CO is carbon monoxide."
    ]
   }
  ]

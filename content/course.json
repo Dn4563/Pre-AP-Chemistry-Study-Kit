@@ -11,9 +11,54 @@
     "time": "8–10 A.M.",
     "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)",
     "mins": 120,
-    "mc": 40,
-    "verify": "Date and time: school schedule (Science day). Length: 2 hours (David, Dec 8). Units from David (Dec 4): Chapters 1–7. Format not known: the mock is 40 multiple choice drawn from all six chapter kits.",
-    "note": "It covers Chapters 1 to 7. The mock draws 40 multiple-choice questions from every chapter in this kit."
+    "mc": 65,
+    "verify": "Date and time: school schedule (Science day). Format (65 multiple choice + 7 free response, 2 hours), topics and allowed sheets: David's handwritten midterm checklist. How many questions come from each chapter isn't given; the mock weights the checklist topics (Chapters 6 and 7 most).",
+    "note": "It covers Chapters 1 to 7. The mock is 65 multiple choice weighted to your checklist topics, plus 7 written questions on equations, ionic equations, redox and moles.",
+    "mcPer": {
+      "ch01": 3,
+      "ch03": 8,
+      "ch04": 10,
+      "ch05": 8,
+      "ch06": 18,
+      "ch07": 18
+    },
+    "frq": {
+      "n": 7,
+      "units": [
+        "ch06",
+        "ch07"
+      ],
+      "self": true
+    },
+    "format": "65 multiple choice + 7 free response",
+    "scope": "Chapters 1–7, weighted to your checklist: writing neutral compounds into an equation, states of matter, predicting products, does the reaction occur (activity series and solubility), complete ionic and net ionic equations, spectator ions, oxidation and reduction, mole conversions, homogeneous vs. heterogeneous mixtures.",
+    "cheat": [
+      {
+        "title": "Allowed on the test",
+        "kind": "list",
+        "items": [
+          "Periodic table without element names (know the symbols)",
+          "Polyatomic ions sheet",
+          "Solubility rules",
+          "Activity series",
+          "Metric conversions",
+          "Metric–English conversions",
+          "Avogadro's number"
+        ]
+      },
+      {
+        "title": "Not on your sheets: know these cold",
+        "kind": "list",
+        "items": [
+          "Element names for each symbol (the table has none)",
+          "Diatomic elements: H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂",
+          "Charges by group: 1 → +1, 2 → +2, 13 → +3, 15 → −3, 16 → −2, 17 → −1",
+          "Naming rules and prefixes (Chapter 5)",
+          "State symbols: (s), (l), (g), (aq)",
+          "Oxidation = lose e⁻, charge up; reduction = gain e⁻, charge down"
+        ]
+      }
+    ]
   },
   "units": [
     {

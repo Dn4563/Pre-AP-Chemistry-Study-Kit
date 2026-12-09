@@ -624,6 +624,106 @@
    ]
   },
   {
+   "name": "Midterm written practice",
+   "mode": "practice",
+   "tips": [
+    "These match the written part of your midterm checklist: word equations to formulas with states, does it react, ionic equations, redox and moles.",
+    "Self-mark against the model, or use Grade with Gemini if you've set it up."
+   ],
+   "questions": [
+    {
+     "id": "X1",
+     "type": "frq",
+     "topic": "Net ionic",
+     "title": "Does it react? Then all three equations",
+     "stem": "Aqueous calcium chloride is mixed with aqueous sodium carbonate.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Does a reaction occur? Use the solubility rules.",
+       "model": "Yes: CaCO₃ is insoluble (carbonates precipitate except with group 1 and NH₄⁺), so a solid forms."
+      },
+      {
+       "k": "b",
+       "prompt": "Balanced molecular equation with states",
+       "model": "CaCl₂(aq) + Na₂CO₃(aq) → CaCO₃(s) + 2NaCl(aq)"
+      },
+      {
+       "k": "c",
+       "prompt": "Complete ionic equation",
+       "model": "Ca²⁺(aq) + 2Cl⁻(aq) + 2Na⁺(aq) + CO₃²⁻(aq) → CaCO₃(s) + 2Na⁺(aq) + 2Cl⁻(aq)"
+      },
+      {
+       "k": "d",
+       "prompt": "Net ionic equation",
+       "model": "Ca²⁺(aq) + CO₃²⁻(aq) → CaCO₃(s)"
+      },
+      {
+       "k": "e",
+       "prompt": "Spectator ions",
+       "model": "Na⁺ and Cl⁻"
+      }
+     ]
+    },
+    {
+     "id": "X2",
+     "type": "frq",
+     "topic": "Activity series",
+     "title": "Does it react? (activity series)",
+     "stem": "Solid copper is placed in aqueous zinc nitrate. In a second beaker, solid zinc is placed in aqueous copper(II) nitrate.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Copper in zinc nitrate: reaction or NR? Why?",
+       "model": "NR: copper is below zinc on the activity series, so it can't replace zinc."
+      },
+      {
+       "k": "b",
+       "prompt": "Zinc in copper(II) nitrate: balanced equation with states",
+       "model": "Zn(s) + Cu(NO₃)₂(aq) → Zn(NO₃)₂(aq) + Cu(s)"
+      },
+      {
+       "k": "c",
+       "prompt": "Net ionic equation for the zinc beaker",
+       "model": "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)"
+      },
+      {
+       "k": "d",
+       "prompt": "Which is oxidized and which is reduced?",
+       "model": "Zn is oxidized (0 → +2, loses electrons); Cu²⁺ is reduced (+2 → 0, gains electrons)."
+      }
+     ]
+    },
+    {
+     "id": "X3",
+     "type": "frq",
+     "topic": "Net ionic",
+     "title": "Does it react? (no precipitate)",
+     "stem": "Aqueous potassium nitrate is mixed with aqueous sodium chloride.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Predict the products with states",
+       "model": "KCl(aq) + NaNO₃(aq)"
+      },
+      {
+       "k": "b",
+       "prompt": "Does a reaction occur? Why?",
+       "model": "No: KCl and NaNO₃ are both soluble (group 1 and nitrates), so no solid, gas or water forms. Write NR."
+      },
+      {
+       "k": "c",
+       "prompt": "What is left in the beaker?",
+       "model": "K⁺, NO₃⁻, Na⁺ and Cl⁻ ions, all still dissolved: every ion is a spectator."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "Mock test",
    "mode": "exam",
    "exam": "Mock test",

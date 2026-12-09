@@ -700,6 +700,91 @@
    ]
   },
   {
+   "name": "Midterm written practice",
+   "mode": "practice",
+   "tips": [
+    "These match the written part of your midterm checklist: word equations to formulas with states, does it react, ionic equations, redox and moles.",
+    "Self-mark against the model, or use Grade with Gemini if you've set it up."
+   ],
+   "questions": [
+    {
+     "id": "X1",
+     "type": "frq",
+     "topic": "Word equations",
+     "title": "Words to a balanced equation",
+     "stem": "Aluminum metal reacts with oxygen gas to form solid aluminum oxide.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Balanced equation with states",
+       "model": "4Al(s) + 3O₂(g) → 2Al₂O₃(s)"
+      },
+      {
+       "k": "b",
+       "prompt": "Why is the product Al₂O₃ and not AlO?",
+       "model": "Al forms Al³⁺ and O forms O²⁻. The compound must be neutral: 2(+3) + 3(−2) = 0."
+      },
+      {
+       "k": "c",
+       "prompt": "What type of reaction is it?",
+       "model": "Synthesis: two substances join into one product."
+      }
+     ]
+    },
+    {
+     "id": "X2",
+     "type": "frq",
+     "topic": "Word equations",
+     "title": "Words to a balanced equation",
+     "stem": "Solid sodium is dropped into liquid water, forming aqueous sodium hydroxide and hydrogen gas.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Balanced equation with states",
+       "model": "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)"
+      },
+      {
+       "k": "b",
+       "prompt": "Why is hydrogen written H₂, not H?",
+       "model": "Hydrogen is diatomic: alone it exists as H₂ molecules."
+      },
+      {
+       "k": "c",
+       "prompt": "What type of reaction is it?",
+       "model": "Single displacement: Na replaces one H in water."
+      }
+     ]
+    },
+    {
+     "id": "X3",
+     "type": "frq",
+     "topic": "Moles",
+     "title": "Mole conversions",
+     "stem": "A sample holds 9.00 g of water, H₂O (molar mass 18.0 g/mol). Use Avogadro's number, 6.022 × 10²³.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Moles of water",
+       "model": "9.00 g ÷ 18.0 g/mol = 0.500 mol"
+      },
+      {
+       "k": "b",
+       "prompt": "Molecules of water",
+       "model": "0.500 mol × 6.022 × 10²³ = 3.01 × 10²³ molecules"
+      },
+      {
+       "k": "c",
+       "prompt": "Atoms of hydrogen",
+       "model": "2 H per molecule: 6.02 × 10²³ H atoms"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "Mock test",
    "mode": "exam",
    "exam": "Mock test",

@@ -80,3 +80,4 @@ def write(g):
     r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts/asks-src/mkasks.py"), g["__file__"], udir, "--write"], capture_output=True, text=True)
     print(r.stdout.strip())
     if "wrote asks.json" not in r.stdout: sys.exit("asks.json NOT written")
+    import cheats; cheats.apply(g["UNIT"])

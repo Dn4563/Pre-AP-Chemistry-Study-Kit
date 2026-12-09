@@ -356,6 +356,25 @@ PRACTICE = [
  ]),
 ]
 
+MIDTERM_TIPS = ["These match the written part of your midterm checklist: word equations to formulas with states, does it react, ionic equations, redox and moles.", "Self-mark against the model, or use Grade with Gemini if you've set it up."]
+PRACTICE.insert(len(PRACTICE) - 1, dict(name="Midterm written practice", mode="practice", tips=MIDTERM_TIPS, questions=[
+  frq("X1", "Word equations", "Words to a balanced equation", "Aluminum metal reacts with oxygen gas to form solid aluminum oxide.", [
+   ("Balanced equation with states", "4Al(s) + 3O2(g) -> 2Al2O3(s)"),
+   ("Why is the product Al₂O₃ and not AlO?", "Al forms Al³⁺ and O forms O²⁻. The compound must be neutral: 2(+3) + 3(−2) = 0."),
+   ("What type of reaction is it?", "Synthesis: two substances join into one product."),
+  ]),
+  frq("X2", "Word equations", "Words to a balanced equation", "Solid sodium is dropped into liquid water, forming aqueous sodium hydroxide and hydrogen gas.", [
+   ("Balanced equation with states", "2Na(s) + 2H2O(l) -> 2NaOH(aq) + H2(g)"),
+   ("Why is hydrogen written H₂, not H?", "Hydrogen is diatomic: alone it exists as H₂ molecules."),
+   ("What type of reaction is it?", "Single displacement: Na replaces one H in water."),
+  ]),
+  frq("X3", "Moles", "Mole conversions", "A sample holds 9.00 g of water, H2O (molar mass 18.0 g/mol). Use Avogadro's number, 6.022 × 10²³.", [
+   ("Moles of water", "9.00 g ÷ 18.0 g/mol = 0.500 mol"),
+   ("Molecules of water", "0.500 mol × 6.022 × 10²³ = 3.01 × 10²³ molecules"),
+   ("Atoms of hydrogen", "2 H per molecule: 6.02 × 10²³ H atoms"),
+  ]),
+ ]))
+
 GUIDE = {
  "flows": [
   {"id": "F1", "title": "Balancing an equation", "deck": 1, "steps": ["Write correct formulas (diatomic elements as X₂)", "Count atoms of each element on both sides", "Change coefficients only, one element at a time (save H and O, or O₂, for last)", "Treat a polyatomic ion that appears on both sides as one unit", "Check every element; reduce to the lowest whole numbers"]},

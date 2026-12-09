@@ -145,6 +145,30 @@
  ],
  "cheat": [
   {
+   "title": "Big ideas",
+   "kind": "list",
+   "items": [
+    "A chemical equation is a recipe: reactants → products, with a state symbol for each.",
+    "Mass is conserved, so atoms must balance: change coefficients, never subscripts.",
+    "Five reaction types let you predict products: synthesis, decomposition, single and double displacement, combustion.",
+    "The activity series decides whether a single displacement happens at all.",
+    "Coefficients are mole ratios: they turn moles of one substance into moles of another."
+   ]
+  },
+  {
+   "title": "Must-know terms",
+   "kind": "list",
+   "items": [
+    "Word equation: the reaction in words (\"hydrogen plus oxygen yields water\")",
+    "(s) solid, (l) pure liquid, (g) gas, (aq) dissolved in water",
+    "Coefficient: the number in front; it multiplies the whole formula",
+    "Diatomic elements: H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂ when alone",
+    "Activity series: metals ranked most to least reactive",
+    "No reaction (NR): the lone element is below the one it would replace",
+    "Mole ratio: coefficient of the wanted ÷ coefficient of the given"
+   ]
+  },
+  {
    "title": "Equation basics",
    "kind": "list",
    "items": [
@@ -175,6 +199,77 @@
     "1 mol = 6.022 × 10²³ particles",
     "Mole ratio = coefficient wanted / coefficient given",
     "mol → molecules: × 6.022 × 10²³; molecules → mol: ÷"
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "Pair",
+     "Difference"
+    ],
+    [
+     "Single vs. double displacement",
+     "An element swaps into a compound vs. two compounds trade partners"
+    ],
+    [
+     "Synthesis vs. decomposition",
+     "Many → one vs. one → many"
+    ],
+    [
+     "Coefficient vs. subscript",
+     "How many units (change to balance) vs. what the substance is (never change)"
+    ]
+   ]
+  },
+  {
+   "title": "Does it react? (single displacement)",
+   "kind": "table",
+   "rows": [
+    [
+     "You see",
+     "Then"
+    ],
+    [
+     "Metal above the metal in the compound",
+     "It replaces that metal"
+    ],
+    [
+     "Metal below it",
+     "NR"
+    ],
+    [
+     "Metal above H + acid",
+     "Salt + H₂(g)"
+    ],
+    [
+     "Metal below H (Cu, Ag, Au) + acid",
+     "NR"
+    ],
+    [
+     "Higher halogen + lower halide",
+     "The halogen replaces it: Cl₂ + 2KI → 2KCl + I₂"
+    ]
+   ]
+  },
+  {
+   "title": "Writing a word equation",
+   "kind": "list",
+   "items": [
+    "Write each compound's neutral formula first (charges add to zero), then the elements (diatomic ones as X₂).",
+    "Add the state from the words: solid (s), liquid (l), gas (g), aqueous (aq).",
+    "Balance last, with coefficients only."
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "Forgetting diatomics: hydrogen gas is H₂(g), not H.",
+    "Balancing by changing a subscript changes the substance.",
+    "Copper and silver are below hydrogen: no H₂ with acids.",
+    "Moles → particles: × 6.022 × 10²³; particles → moles: ÷."
    ]
   }
  ]

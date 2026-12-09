@@ -117,6 +117,31 @@
  ],
  "cheat": [
   {
+   "title": "Big ideas",
+   "kind": "list",
+   "items": [
+    "Soluble ionic compounds split into ions in water; reactions in water happen between those ions.",
+    "A double displacement happens only if something leaves the solution: a solid, water or a gas.",
+    "The solubility rules tell you which product (if any) is the solid.",
+    "Net ionic equations show only the ions that change; spectators drop out.",
+    "Redox reactions move electrons: one thing is oxidized, another reduced."
+   ]
+  },
+  {
+   "title": "Must-know terms",
+   "kind": "list",
+   "items": [
+    "Aqueous (aq): dissolved in water",
+    "Strong electrolyte: breaks completely into ions (soluble salts, strong acids and bases)",
+    "Precipitate: the insoluble solid that forms when solutions mix",
+    "Complete ionic equation: every (aq) strong electrolyte split into ions",
+    "Net ionic equation: the complete ionic equation minus the spectators",
+    "Spectator ion: unchanged on both sides",
+    "Oxidation: losing electrons, charge goes up",
+    "Reduction: gaining electrons, charge goes down"
+   ]
+  },
+  {
    "title": "Key rules",
    "kind": "list",
    "items": [
@@ -127,6 +152,88 @@
     "Strong acid + strong base → salt + water; net: H⁺ + OH⁻ → H₂O",
     "Oxidation = lose e⁻ (charge up); reduction = gain e⁻ (charge down)",
     "Free elements are 0; H +1 with nonmetals; O usually −2"
+   ]
+  },
+  {
+   "title": "Solubility rules",
+   "kind": "table",
+   "rows": [
+    [
+     "Ions",
+     "Rule"
+    ],
+    [
+     "Group 1 (Li⁺, Na⁺, K⁺), NH₄⁺",
+     "Always soluble"
+    ],
+    [
+     "NO₃⁻, C₂H₃O₂⁻",
+     "Always soluble"
+    ],
+    [
+     "Cl⁻, Br⁻, I⁻",
+     "Soluble except with Ag⁺, Pb²⁺, Hg₂²⁺"
+    ],
+    [
+     "SO₄²⁻",
+     "Soluble except with Ba²⁺, Sr²⁺, Ca²⁺, Pb²⁺, Ag⁺"
+    ],
+    [
+     "OH⁻, CO₃²⁻, PO₄³⁻, S²⁻",
+     "Insoluble except with group 1 and NH₄⁺"
+    ]
+   ]
+  },
+  {
+   "title": "Net ionic in five steps",
+   "kind": "list",
+   "items": [
+    "Predict the products of the double displacement.",
+    "Add states from the solubility rules: (s) for the precipitate, (aq) for soluble ones.",
+    "Balance the molecular equation.",
+    "Complete ionic: split every (aq) into ions; keep (s), (l), (g) and polyatomic ions whole.",
+    "Cancel the spectators. If every ion cancels, write NR."
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "Pair",
+     "Difference"
+    ],
+    [
+     "Complete vs. net ionic",
+     "All ions shown vs. only the ions that react"
+    ],
+    [
+     "Oxidized vs. reduced",
+     "Loses e⁻, charge up (the free metal) vs. gains e⁻, charge down (the metal ion)"
+    ],
+    [
+     "Soluble vs. insoluble product",
+     "Stays as ions (aq) vs. stays together as (s)"
+    ]
+   ]
+  },
+  {
+   "title": "Cause and effect",
+   "kind": "list",
+   "items": [
+    "An insoluble product forms → it drops out as a precipitate → the reaction happens.",
+    "Every product is soluble → nothing leaves the solution → NR.",
+    "A strong acid meets a strong base → water forms → net ionic is H⁺ + OH⁻ → H₂O."
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "Never split a solid, liquid or gas into ions.",
+    "Coefficients carry into ion counts: 3Ca(NO₃)₂ → 3Ca²⁺ + 6NO₃⁻.",
+    "Write NR when all four ions are spectators.",
+    "A free element is 0: a charge going up is oxidation, not reduction."
    ]
   }
  ]

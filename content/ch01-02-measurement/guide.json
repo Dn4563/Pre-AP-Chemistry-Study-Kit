@@ -171,6 +171,31 @@
  ],
  "cheat": [
   {
+   "title": "Big ideas",
+   "kind": "list",
+   "items": [
+    "Every measurement has a number, a unit and some uncertainty: record one estimated digit past the smallest marking.",
+    "Significant figures carry that uncertainty through a calculation, so an answer is never more exact than the data.",
+    "Dimensional analysis turns one unit into another by multiplying by conversion factors that equal 1.",
+    "Density ties mass to volume, so it identifies a substance and predicts floating or sinking."
+   ]
+  },
+  {
+   "title": "Must-know terms",
+   "kind": "list",
+   "items": [
+    "Hypothesis: a testable prediction, often if… then…",
+    "Independent variable: the one you change on purpose",
+    "Dependent variable: the one you measure",
+    "Theory: explains why something happens",
+    "Natural law: describes what happens, without saying why",
+    "Accuracy: how close to the accepted value",
+    "Precision: how close repeated trials are to each other",
+    "Meniscus: the curve of a liquid; read its bottom at eye level",
+    "SI base units: meter, kilogram, second, kelvin"
+   ]
+  },
+  {
    "title": "Formulas",
    "kind": "list",
    "items": [
@@ -211,6 +236,52 @@
     "Purpose → hypothesis → experiment → observations → analysis → conclusion",
     "Independent variable: you change it. Dependent: you measure it",
     "Theory explains why; law describes what"
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "Pair",
+     "Difference"
+    ],
+    [
+     "Accuracy vs. precision",
+     "Near the true value vs. near each other (you can be precise but not accurate)"
+    ],
+    [
+     "Theory vs. law",
+     "Why it happens vs. what happens"
+    ],
+    [
+     "Mass vs. volume",
+     "Amount of matter (g) vs. space taken up (mL or cm³)"
+    ],
+    [
+     "+/− vs. ×/÷ sig figs",
+     "Fewest decimal places vs. fewest significant figures"
+    ]
+   ]
+  },
+  {
+   "title": "Cause and effect",
+   "kind": "list",
+   "items": [
+    "Density less than water's (1.0 g/mL) → the object floats; more → it sinks.",
+    "Moving the decimal left → the exponent goes up; right → it goes down.",
+    "Zero kelvin is absolute zero → no negative kelvin temperatures."
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "Leading zeros (0.0045) never count; trailing zeros count only with a decimal point.",
+    "Counted numbers and exact conversions don't limit sig figs.",
+    "Percent error uses the accepted value on the bottom, and the absolute value.",
+    "Kelvin has no degree sign: 300 K, not 300 °K.",
+    "Line up conversion factors so the unit you don't want cancels."
    ]
   }
  ]

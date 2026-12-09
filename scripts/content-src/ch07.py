@@ -313,6 +313,28 @@ PRACTICE = [
  ]),
 ]
 
+MIDTERM_TIPS = ["These match the written part of your midterm checklist: word equations to formulas with states, does it react, ionic equations, redox and moles.", "Self-mark against the model, or use Grade with Gemini if you've set it up."]
+PRACTICE.insert(len(PRACTICE) - 1, dict(name="Midterm written practice", mode="practice", tips=MIDTERM_TIPS, questions=[
+  frq("X1", "Net ionic", "Does it react? Then all three equations", "Aqueous calcium chloride is mixed with aqueous sodium carbonate.", [
+   ("Does a reaction occur? Use the solubility rules.", "Yes: CaCO₃ is insoluble (carbonates precipitate except with group 1 and NH₄⁺), so a solid forms."),
+   ("Balanced molecular equation with states", "CaCl2(aq) + Na2CO3(aq) -> CaCO3(s) + 2NaCl(aq)"),
+   ("Complete ionic equation", "Ca²⁺(aq) + 2Cl⁻(aq) + 2Na⁺(aq) + CO₃²⁻(aq) → CaCO₃(s) + 2Na⁺(aq) + 2Cl⁻(aq)"),
+   ("Net ionic equation", "Ca²⁺(aq) + CO₃²⁻(aq) → CaCO₃(s)"),
+   ("Spectator ions", "Na⁺ and Cl⁻"),
+  ]),
+  frq("X2", "Activity series", "Does it react? (activity series)", "Solid copper is placed in aqueous zinc nitrate. In a second beaker, solid zinc is placed in aqueous copper(II) nitrate.", [
+   ("Copper in zinc nitrate: reaction or NR? Why?", "NR: copper is below zinc on the activity series, so it can't replace zinc."),
+   ("Zinc in copper(II) nitrate: balanced equation with states", "Zn(s) + Cu(NO3)2(aq) -> Zn(NO3)2(aq) + Cu(s)"),
+   ("Net ionic equation for the zinc beaker", "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)"),
+   ("Which is oxidized and which is reduced?", "Zn is oxidized (0 → +2, loses electrons); Cu²⁺ is reduced (+2 → 0, gains electrons)."),
+  ]),
+  frq("X3", "Net ionic", "Does it react? (no precipitate)", "Aqueous potassium nitrate is mixed with aqueous sodium chloride.", [
+   ("Predict the products with states", "KCl(aq) + NaNO3(aq)"),
+   ("Does a reaction occur? Why?", "No: KCl and NaNO₃ are both soluble (group 1 and nitrates), so no solid, gas or water forms. Write NR."),
+   ("What is left in the beaker?", "K⁺, NO₃⁻, Na⁺ and Cl⁻ ions, all still dissolved: every ion is a spectator."),
+  ]),
+ ]))
+
 GUIDE = {
  "flows": [
   {"id": "F1", "title": "Writing a net ionic equation (your notes' steps)", "deck": 3, "steps": ["Predict the products (swap partners)", "Write states with the solubility rules", "Balance the molecular equation", "Complete ionic: split every (aq) strong electrolyte into ions", "Cancel ions that appear unchanged on both sides (spectators)", "What's left is the net ionic equation"]},

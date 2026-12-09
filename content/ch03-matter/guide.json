@@ -264,6 +264,30 @@
   ],
   "cheat": [
     {
+      "title": "Big ideas",
+      "kind": "list",
+      "items": [
+        "Matter is either a pure substance (element or compound) or a mixture of substances.",
+        "Mixtures are homogeneous (same throughout) or heterogeneous (parts you can see), and separate by physical means.",
+        "A physical change keeps the substance; a chemical change makes a new one.",
+        "Particle motion explains the states of matter and every change of state."
+      ]
+    },
+    {
+      "title": "Must-know terms",
+      "kind": "list",
+      "items": [
+        "Element: one kind of atom; can't be broken down chemically",
+        "Compound: two or more elements bonded in a fixed ratio",
+        "Homogeneous mixture: the same throughout, also called a solution (salt water, air, brass)",
+        "Heterogeneous mixture: parts you can see, regions that differ (sand in water, salad)",
+        "Suspension: a heterogeneous mixture that settles on standing (mud)",
+        "Colloid: particles that stay spread out and scatter a light beam",
+        "Intensive property: doesn't depend on the amount (density, color)",
+        "Extensive property: depends on the amount (mass, volume)"
+      ]
+    },
+    {
       "title": "Classify matter in order",
       "kind": "list",
       "items": [
@@ -460,6 +484,41 @@
         "In a mixture each substance keeps its own properties. A compound has properties unlike its elements.",
         "Intensive properties (density, color, melting point) do not depend on amount; extensive ones (mass, volume) do.",
         "Electrolysis of water splits a compound into hydrogen and oxygen. Boiling water does not."
+      ]
+    },
+    {
+      "title": "Comparisons",
+      "kind": "table",
+      "rows": [
+        [
+          "Pair",
+          "Difference"
+        ],
+        [
+          "Homogeneous vs. heterogeneous",
+          "Uniform, one phase vs. visible parts, different regions"
+        ],
+        [
+          "Compound vs. mixture",
+          "Fixed ratio, new properties vs. any amounts, parts keep their properties"
+        ],
+        [
+          "Solution vs. suspension",
+          "Never settles, no light beam vs. settles on standing"
+        ],
+        [
+          "Physical vs. chemical change",
+          "Same substance after vs. new substance after"
+        ]
+      ]
+    },
+    {
+      "title": "Cause and effect",
+      "kind": "list",
+      "items": [
+        "More energy → particles move faster → solid melts, liquid boils (less order).",
+        "Different boiling points → distillation can separate two liquids.",
+        "A new substance forms → evidence like a precipitate, gas, color, heat or light."
       ]
     }
   ],

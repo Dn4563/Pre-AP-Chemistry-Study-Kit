@@ -13,16 +13,16 @@
      "options": [
       "16 p, 16 n, 14 e (2 lost)",
       "16 p, 32 n, 18 e",
-      "16 p, 16 n, 18 e",
-      "18 p, 16 n, 16 e"
+      "18 p, 16 n, 16 e",
+      "16 p, 16 n, 18 e"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "Z = 16 protons; 32 − 16 = 16 neutrons; a 2− ion has 2 extra electrons: 18.",
      "why": [
       "A negative ion gained electrons.",
       "Neutrons = 32 − 16.",
-      "",
-      "The nucleus doesn't change in an ion."
+      "The nucleus doesn't change in an ion.",
+      ""
      ]
     },
     {
@@ -32,17 +32,17 @@
      "stem": "⁴⁰₁₈Ar and ⁴⁰₂₀Ca have the same mass number. They are:",
      "options": [
       "Isotopes of the same element",
-      "Different elements",
       "Two ions of one element",
-      "One element with two charges"
+      "One element with two charges",
+      "Different elements"
      ],
-     "ans": 1,
+     "ans": 3,
      "exp": "Only a shared atomic number (Z) means the same element.",
      "why": [
       "Isotopes share Z, not A.",
-      "",
       "Different atomic numbers.",
-      "Z differs."
+      "Z differs.",
+      ""
      ]
     },
     {
@@ -52,17 +52,17 @@
      "stem": "An element has two isotopes: 20.0% with mass 10.0 amu and 80.0% with mass 11.0 amu. What is its average atomic mass?",
      "options": [
       "10.50 amu",
+      "10.8 amu",
       "10.2 amu",
-      "11.0 amu",
-      "10.8 amu"
+      "11.0 amu"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "0.200 × 10.0 + 0.800 × 11.0 = 2.00 + 8.80 = 10.8 amu.",
      "why": [
       "That's the simple average; weight each mass by its abundance.",
+      "",
       "The 80% isotope is the heavier one.",
-      "The lighter isotope still counts.",
-      ""
+      "The lighter isotope still counts."
      ]
     },
     {
@@ -71,16 +71,16 @@
      "topic": "Ch 4: Isotopes",
      "stem": "Compared with carbon-12, an atom of carbon-14 has:",
      "options": [
-      "Two more neutrons",
       "Two more protons",
+      "Two more neutrons",
       "Two more electrons",
       "A different atomic number"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "C-12 has 6 neutrons; C-14 has 8.",
      "why": [
-      "",
       "Both are carbon: 6 protons.",
+      "",
       "Neutral carbon has 6 electrons either way.",
       "Same element, same Z."
      ]
@@ -92,16 +92,16 @@
      "stem": "Rhenium has atomic number 75. How many neutrons are in Re-187?",
      "options": [
       "187",
-      "75",
       "112",
+      "75",
       "75 + 187"
      ],
-     "ans": 2,
+     "ans": 1,
      "exp": "187 − 75 = 112 neutrons.",
      "why": [
       "That's the mass number: protons + neutrons.",
-      "That's the proton count.",
       "",
+      "That's the proton count.",
       "Subtract, don't add."
      ]
     },
@@ -111,18 +111,18 @@
      "topic": "Ch 4: Ions",
      "stem": "Barium (Z = 56) is in group 2. How many electrons does its usual ion have?",
      "options": [
+      "54",
       "58",
       "55",
-      "56 (no change)",
-      "54"
+      "56 (no change)"
      ],
-     "ans": 3,
+     "ans": 0,
      "exp": "Ba loses 2 valence electrons: Ba²⁺ has 56 − 2 = 54.",
      "why": [
+      "",
       "Metals lose electrons; they don't gain them.",
       "Group 2 loses two, not one.",
-      "That's the neutral atom; Ba²⁺ lost two.",
-      ""
+      "That's the neutral atom; Ba²⁺ lost two."
      ]
     },
     {
@@ -133,16 +133,16 @@
      "options": [
       "P³⁺ with only 12 electrons",
       "P⁵⁺ with 10 electrons",
-      "P³⁻ with 12 electrons",
-      "P³⁻ with 18 electrons"
+      "P³⁻ with 18 electrons",
+      "P³⁻ with 12 electrons"
      ],
-     "ans": 3,
+     "ans": 2,
      "exp": "Group 15 nonmetals gain 3 electrons: 15 + 3 = 18.",
      "why": [
       "Nonmetals gain electrons.",
       "It gains 3 rather than losing 5.",
-      "Gaining 3 gives 18.",
-      ""
+      "",
+      "Gaining 3 gives 18."
      ]
     },
     {
@@ -151,17 +151,17 @@
      "topic": "Ch 4: Ions",
      "stem": "Why does chlorine form Cl⁻ rather than Cl⁷⁺?",
      "options": [
-      "Gaining 1 electron completes its octet",
       "Chlorine is a metal, so it loses electrons",
       "Its nucleus gains a proton",
+      "Gaining 1 electron completes its octet",
       "It is a noble gas"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "Halogens have 7 valence electrons; gaining one completes the octet.",
      "why": [
-      "",
       "Chlorine is a nonmetal, right of the staircase.",
       "Ions change electrons, not the nucleus.",
+      "",
       "Chlorine is a halogen."
      ]
     },
@@ -171,18 +171,18 @@
      "topic": "Ch 4: Ions",
      "stem": "Neon rarely forms ions. The BEST explanation is that:",
      "options": [
-      "Its valence shell is already full",
       "Its nucleus has no neutrons to change",
       "It is a metal",
-      "It has only one electron"
+      "It has only one electron",
+      "Its valence shell is already full"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "Group 18 already has a complete valence shell.",
      "why": [
-      "",
       "Neon has neutrons; the reason is its full shell.",
       "It's a noble gas.",
-      "Neon has 10."
+      "Neon has 10.",
+      ""
      ]
     },
     {
@@ -191,17 +191,17 @@
      "topic": "Ch 4: Formulas",
      "stem": "Aluminum (group 13) bonds with sulfur (group 16). What is the formula?",
      "options": [
+      "Al₂S₃",
       "AlS, one to one",
       "Al₃S₂",
-      "Al₂S₃",
       "AlS₃"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "Al³⁺ and S²⁻ cross over: Al₂S₃ (+6 and −6).",
      "why": [
+      "",
       "Charges must add to zero: +3 and −2.",
       "Subscripts are swapped.",
-      "",
       "Charges don't balance."
      ]
     },
@@ -211,16 +211,16 @@
      "topic": "Ch 4: Formulas",
      "stem": "A white solid melts at a high temperature and conducts electricity only when dissolved in water. It is MOST likely:",
      "options": [
-      "A covalent compound",
       "An ionic compound",
+      "A covalent compound",
       "A metal element",
       "A mixture of two gases"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "Ionic compounds are brittle with high melting points and conduct only when melted or dissolved.",
      "why": [
-      "Ionic compounds have high melting points and conduct when dissolved.",
       "",
+      "Ionic compounds have high melting points and conduct when dissolved.",
       "Metals conduct as solids.",
       "It's a solid."
      ]
@@ -231,17 +231,17 @@
      "topic": "Ch 4: Moles",
      "stem": "MgCl₂ has a molar mass of 95.21 g/mol. How many moles of chlorine atoms are in 190.42 g of MgCl₂?",
      "options": [
-      "4.000 mol",
       "0.5000 mol",
       "2.000 mol",
+      "4.000 mol",
       "8.000 mol"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "190.42 ÷ 95.21 = 2.000 mol MgCl₂; × 2 Cl = 4.000 mol Cl.",
      "why": [
-      "",
       "That divides molar mass by mass, upside down.",
       "That's moles of MgCl₂; multiply by the subscript 2 for Cl.",
+      "",
       "Multiply by 2 only once."
      ]
     },
@@ -271,18 +271,78 @@
      "topic": "Ch 4: Molar mass",
      "stem": "How many atoms of each element are in one formula unit of Ca(CN)₂?",
      "options": [
-      "1 Ca, 1 C and 2 N",
       "1 Ca, 2 C, 2 N",
+      "1 Ca, 1 C and 2 N",
       "2 Ca, 2 C, 2 N",
       "1 Ca, 2 C, 1 N"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "A subscript after a bracketed group multiplies everything inside it.",
      "why": [
-      "The subscript after parentheses multiplies everything inside.",
       "",
+      "The subscript after parentheses multiplies everything inside.",
       "The 2 doesn't reach Ca.",
       "N is inside the parentheses too."
+     ]
+    },
+    {
+     "id": "MB-04-15",
+     "type": "mcq",
+     "topic": "Ch 4: Moles",
+     "stem": "How many moles are in 36.0 g of H₂O (18.0 g/mol)?",
+     "options": [
+      "2.00 mol",
+      "648 mol",
+      "0.500 mol",
+      "1.20 × 10²⁴ mol"
+     ],
+     "ans": 0,
+     "exp": "36.0 g ÷ 18.0 g/mol = 2.00 mol.",
+     "why": [
+      "",
+      "That multiplied by the molar mass instead of dividing.",
+      "That divided molar mass by grams: flipped.",
+      "Avogadro's number gives particles, not moles."
+     ]
+    },
+    {
+     "id": "MB-04-16",
+     "type": "mcq",
+     "topic": "Ch 4: Moles",
+     "stem": "How many molecules are in 2.00 mol of O₂?",
+     "options": [
+      "3.01 × 10²³",
+      "2.41 × 10²⁴ (atoms)",
+      "12.0",
+      "1.20 × 10²⁴"
+     ],
+     "ans": 3,
+     "exp": "2.00 × 6.022 × 10²³ = 1.20 × 10²⁴ molecules.",
+     "why": [
+      "That divided by 2 instead of multiplying.",
+      "That counts atoms: 2 per molecule.",
+      "Avogadro's number is 6.022 × 10²³, not 6.022.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-04-17",
+     "type": "mcq",
+     "topic": "Ch 4: Moles",
+     "stem": "What is the mass of 0.250 mol of NaCl (58.44 g/mol)?",
+     "options": [
+      "234 g",
+      "0.00428 g",
+      "14.6 g",
+      "1.51 × 10²³ g"
+     ],
+     "ans": 2,
+     "exp": "0.250 mol × 58.44 g/mol = 14.6 g.",
+     "why": [
+      "That divided by the moles instead of multiplying.",
+      "That divided moles by molar mass.",
+      "",
+      "Avogadro's number gives particles, not grams."
      ]
     }
    ]

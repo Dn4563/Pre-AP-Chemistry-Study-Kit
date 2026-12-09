@@ -266,6 +266,31 @@
   ],
   "cheat": [
     {
+      "title": "Big ideas",
+      "kind": "list",
+      "items": [
+        "An atom is a tiny nucleus (protons and neutrons) with electrons around it.",
+        "The number of protons decides the element; neutrons change the isotope; electrons change the charge.",
+        "Atoms gain or lose electrons to form ions, and ions of opposite charge make neutral ionic compounds.",
+        "The mole counts atoms by weighing: grams → moles → particles."
+      ]
+    },
+    {
+      "title": "Must-know terms",
+      "kind": "list",
+      "items": [
+        "Atomic number (Z): the number of protons",
+        "Mass number: protons + neutrons",
+        "Isotope: same element, different number of neutrons",
+        "Cation: positive ion, lost electrons (metals)",
+        "Anion: negative ion, gained electrons (nonmetals)",
+        "Average atomic mass: the abundance-weighted mean of the isotopes",
+        "Mole: 6.022 × 10²³ particles (Avogadro's number)",
+        "Molar mass: grams in one mole (g/mol)",
+        "Formula unit: the smallest repeating piece of an ionic compound"
+      ]
+    },
+    {
       "title": "Count the particles",
       "kind": "list",
       "items": [
@@ -362,6 +387,47 @@
           "Modern model",
           "Orbitals: likely regions, not exact paths"
         ]
+      ]
+    },
+    {
+      "title": "Comparisons",
+      "kind": "table",
+      "rows": [
+        [
+          "Pair",
+          "Difference"
+        ],
+        [
+          "Isotope vs. ion",
+          "Different neutrons vs. different electrons"
+        ],
+        [
+          "Mass number vs. atomic mass",
+          "One isotope's count vs. the average of all isotopes"
+        ],
+        [
+          "Molecule vs. formula unit",
+          "Covalent particle vs. ionic repeating piece"
+        ]
+      ]
+    },
+    {
+      "title": "Cause and effect",
+      "kind": "list",
+      "items": [
+        "Losing electrons → more protons than electrons → a positive ion.",
+        "Atoms gain or lose electrons to match the nearest noble gas → a group's usual charge.",
+        "One isotope is far more common → the average atomic mass sits near that isotope's mass."
+      ]
+    },
+    {
+      "title": "Common traps",
+      "kind": "list",
+      "items": [
+        "Electrons = Z − charge: a 2− ion has 2 MORE electrons than protons.",
+        "Grams ÷ molar mass gives moles; multiplying is the most common slip.",
+        "Avogadro's number changes moles into particles, never into grams.",
+        "Count atoms in a formula: the subscript after parentheses multiplies everything inside."
       ]
     }
   ],

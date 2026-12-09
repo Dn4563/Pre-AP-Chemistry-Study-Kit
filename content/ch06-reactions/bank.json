@@ -12,16 +12,16 @@
      "stem": "When C₃H₈ + O₂ → CO₂ + H₂O is balanced with the smallest whole numbers, what is the coefficient of O₂?",
      "options": [
       "10",
-      "5",
       "3",
+      "5",
       "7"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.",
      "why": [
       "That doubles every coefficient: not the smallest.",
-      "",
       "3 CO₂ and 4 H₂O need 10 O atoms: 5 O₂.",
+      "",
       "Count the O: 6 + 4 = 10, so 5 O₂."
      ]
     },
@@ -31,18 +31,18 @@
      "topic": "Ch 6: Balancing",
      "stem": "Al + O₂ → Al₂O₃. Which balanced equation is right?",
      "options": [
-      "4Al + 3O₂ → 2Al₂O₃",
       "2Al + 1.5O₂ → Al₂O₃",
       "2Al + 3O₂ → Al₂O₃",
-      "4Al + 3O₂ → Al₄O₆"
+      "4Al + 3O₂ → Al₄O₆",
+      "4Al + 3O₂ → 2Al₂O₃"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "Balance only with coefficients: 4 Al, 6 O on each side.",
      "why": [
-      "",
       "Atoms balance, but coefficients must be whole numbers.",
       "6 O on the left, 3 on the right.",
-      "Changing the product's subscripts makes a new substance."
+      "Changing the product's subscripts makes a new substance.",
+      ""
      ]
     },
     {
@@ -52,16 +52,16 @@
      "stem": "Fe + Cl₂ → FeCl₃. What are the smallest whole-number coefficients, in order?",
      "options": [
       "1, 3, 1 (Fe first)",
-      "2, 3, 1",
       "2, 3, 2",
+      "2, 3, 1",
       "1, 1, 1"
      ],
-     "ans": 2,
+     "ans": 1,
      "exp": "2Fe + 3Cl₂ → 2FeCl₃: 6 Cl on each side.",
      "why": [
       "3 Cl₂ gives 6 Cl, but 1 FeCl₃ has 3.",
-      "Fe and Cl don't match.",
       "",
+      "Fe and Cl don't match.",
       "Cl isn't balanced."
      ]
     },
@@ -71,16 +71,16 @@
      "topic": "Ch 6: Reaction types",
      "stem": "2KClO₃ → 2KCl + 3O₂ is what type of reaction?",
      "options": [
-      "Single displacement",
       "Decomposition",
+      "Single displacement",
       "Synthesis",
       "Combustion"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "One reactant → two or more products.",
      "why": [
-      "Nothing replaces anything: one reactant breaks apart.",
       "",
+      "Nothing replaces anything: one reactant breaks apart.",
       "That joins substances into one.",
       "No fuel burns in O₂."
      ]
@@ -91,16 +91,16 @@
      "topic": "Ch 6: Reaction types",
      "stem": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O is what type of reaction?",
      "options": [
-      "Double displacement",
       "Combustion",
+      "Double displacement",
       "Decomposition",
       "Synthesis"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "A fuel with C and H burns in O₂ to CO₂ and H₂O.",
      "why": [
-      "No ions swap: a fuel burns in O₂.",
       "",
+      "No ions swap: a fuel burns in O₂.",
       "There are two reactants.",
       "There are two products."
      ]
@@ -111,17 +111,17 @@
      "topic": "Ch 6: Reaction types",
      "stem": "Which is a synthesis reaction?",
      "options": [
-      "CaO + H₂O → Ca(OH)₂",
       "2H₂O → 2H₂ + O₂",
       "Mg + 2HCl → MgCl₂ + H₂",
+      "CaO + H₂O → Ca(OH)₂",
       "NaOH + HCl → NaCl + H₂O"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "Two reactants join into one product.",
      "why": [
-      "",
       "One reactant breaks apart: decomposition.",
       "Single displacement.",
+      "",
       "Double displacement."
      ]
     },
@@ -133,16 +133,16 @@
      "options": [
       "AgNa + ClNO₃",
       "Ag + Cl + NaNO₃",
-      "AgCl + NaNO₃",
-      "AgCl₂ + NaNO₃"
+      "AgCl₂ + NaNO₃",
+      "AgCl + NaNO₃"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "Switch partners: Ag⁺ with Cl⁻, Na⁺ with NO₃⁻.",
      "why": [
       "Cations swap partners: cation with anion.",
       "Ions stay paired.",
-      "",
-      "Ag⁺ and Cl⁻ pair 1:1."
+      "Ag⁺ and Cl⁻ pair 1:1.",
+      ""
      ]
     },
     {
@@ -152,16 +152,16 @@
      "stem": "Which reaction happens?",
      "options": [
       "Cu + ZnSO₄ →",
-      "Ag + HCl(aq) →",
       "Zn + CuSO₄ →",
+      "Ag + HCl(aq) →",
       "Cu + FeSO₄ →"
      ],
-     "ans": 2,
+     "ans": 1,
      "exp": "A metal replaces only metals below it in the activity series; zinc is above copper.",
      "why": [
       "Copper is below zinc: no reaction.",
-      "Silver is below hydrogen: no reaction.",
       "",
+      "Silver is below hydrogen: no reaction.",
       "Copper is below iron: no reaction."
      ]
     },
@@ -171,16 +171,16 @@
      "topic": "Ch 6: Activity series",
      "stem": "A strip of metal X is placed in a solution of Y²⁺ ions, and Y coats the strip. What does that show?",
      "options": [
-      "X is more active than Y",
       "Y is more active than X",
+      "X is more active than Y",
       "X and Y are equally active",
       "X is a halogen"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "Only a more active metal can replace a metal ion in solution.",
      "why": [
-      "",
       "The more active metal goes into solution; X did.",
+      "",
       "Then nothing would happen.",
       "X is a metal."
      ]
@@ -193,16 +193,16 @@
      "options": [
       "No reaction",
       "2NaCl + 2Br⁻ ions",
-      "2NaCl + Br₂",
-      "NaClBr₂"
+      "NaClBr₂",
+      "2NaCl + Br₂"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "A halogen replaces any halogen below it: Cl₂ replaces Br⁻.",
      "why": [
       "Chlorine is above bromine, so it replaces it.",
       "Bromine is diatomic: Br₂.",
-      "",
-      "Not a compound."
+      "Not a compound.",
+      ""
      ]
     },
     {
@@ -212,16 +212,16 @@
      "stem": "What are the products when sodium reacts with water?",
      "options": [
       "Na₂O + H₂O",
-      "NaOH + H₂",
       "NaH + O₂",
+      "NaOH + H₂",
       "No reaction"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "2Na + 2H₂O → 2NaOH + H₂.",
      "why": [
       "Active metals in water make a hydroxide and H₂ gas.",
-      "",
       "Not what forms.",
+      "",
       "Sodium is very active."
      ]
     },
@@ -232,17 +232,17 @@
      "stem": "N₂ + 3H₂ → 2NH₃. How many moles of NH₃ form from 6.0 mol H₂?",
      "options": [
       "9.0 mol",
+      "4.0 mol",
       "6.0 mol",
-      "12.0 mol",
-      "4.0 mol"
+      "12.0 mol"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "6.0 mol H₂ × (2 NH₃ / 3 H₂) = 4.0 mol NH₃.",
      "why": [
       "Ratio is 2 NH₃ : 3 H₂, not 3 : 2.",
+      "",
       "The coefficients aren't 1 : 1.",
-      "Multiplied by 2 only.",
-      ""
+      "Multiplied by 2 only."
      ]
     },
     {
@@ -293,15 +293,135 @@
      "options": [
       "0.27 mol",
       "0.40 mol",
-      "1.20 mol Cu",
-      "0.60 mol"
+      "0.60 mol",
+      "1.20 mol Cu"
      ],
-     "ans": 3,
+     "ans": 2,
      "exp": "0.40 × (3 / 2) = 0.60 mol Cu.",
      "why": [
       "Flipped ratio: it's 3 Cu : 2 Al.",
       "The coefficients aren't 1 : 1.",
-      "Multiplied by 3 only.",
+      "",
+      "Multiplied by 3 only."
+     ]
+    },
+    {
+     "id": "MB-06-16",
+     "type": "mcq",
+     "topic": "Ch 6: Word equations",
+     "stem": "Solid zinc is added to aqueous copper(II) sulfate, forming aqueous zinc sulfate and solid copper. Which equation matches?",
+     "options": [
+      "Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)",
+      "Zn(aq) + CuSO₄(s) → ZnSO₄(s) + Cu(aq)",
+      "Zn(s) + Cu₂SO₄(aq) → Zn₂SO₄(aq) + Cu(s)",
+      "Zn(s) + CuS(aq) → ZnS(aq) + Cu(s)"
+     ],
+     "ans": 0,
+     "exp": "Write each neutral formula first, then add the states the words give.",
+     "why": [
+      "",
+      "Every state is swapped.",
+      "Cu²⁺ and Zn²⁺ each pair with one SO₄²⁻.",
+      "Sulfate is SO₄²⁻, not sulfide S²⁻."
+     ]
+    },
+    {
+     "id": "MB-06-17",
+     "type": "mcq",
+     "topic": "Ch 6: Word equations",
+     "stem": "Hydrogen gas reacts with chlorine gas to make hydrogen chloride gas. Which balanced equation is right?",
+     "options": [
+      "H₂(g) + Cl₂(g) → 2HCl(g)",
+      "H(g) + Cl(g) → HCl(g)",
+      "H₂(g) + Cl₂(g) → H₂Cl₂(g)",
+      "2H(g) + 2Cl(g) → 2HCl(g), balanced"
+     ],
+     "ans": 0,
+     "exp": "Diatomic elements stay H₂ and Cl₂; the product is HCl, balanced with a 2.",
+     "why": [
+      "",
+      "H and Cl are diatomic: H₂ and Cl₂.",
+      "H⁺ and Cl⁻ make HCl; balance with coefficients.",
+      "Atoms balance, but H and Cl must be H₂ and Cl₂."
+     ]
+    },
+    {
+     "id": "MB-06-18",
+     "type": "mcq",
+     "topic": "Ch 6: States",
+     "stem": "In 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g), what does (aq) after NaOH tell you?",
+     "options": [
+      "It is a pure liquid, like water",
+      "It is dissolved in water",
+      "It is a gas leaving the mixture",
+      "It is a solid that settles"
+     ],
+     "ans": 1,
+     "exp": "(aq) means aqueous: dissolved in water.",
+     "why": [
+      "That's (l).",
+      "",
+      "That's (g).",
+      "That's (s)."
+     ]
+    },
+    {
+     "id": "MB-06-19",
+     "type": "mcq",
+     "topic": "Ch 6: Activity series",
+     "stem": "Which single displacement does NOT occur?",
+     "options": [
+      "Zn(s) + CuSO₄(aq)",
+      "Mg(s) + 2HCl(aq)",
+      "Cu(s) + ZnSO₄(aq)",
+      "Cl₂(g) + 2NaBr(aq)"
+     ],
+     "ans": 2,
+     "exp": "Cu is below Zn on the activity series: NR.",
+     "why": [
+      "Zn is above Cu, so it replaces Cu.",
+      "Mg is above H, so H₂ forms.",
+      "",
+      "Cl₂ is above Br₂, so it replaces Br⁻."
+     ]
+    },
+    {
+     "id": "MB-06-20",
+     "type": "mcq",
+     "topic": "Ch 6: Activity series",
+     "stem": "Br₂ is added to aqueous NaCl. What happens?",
+     "options": [
+      "No reaction (NR)",
+      "Br₂ replaces Cl⁻: NaBr + Cl₂",
+      "A precipitate of NaBr forms",
+      "NaCl breaks into Na and Cl₂"
+     ],
+     "ans": 0,
+     "exp": "Halogen order F₂ > Cl₂ > Br₂ > I₂: a lower halogen can't replace a higher one.",
+     "why": [
+      "",
+      "Br₂ is below Cl₂, so it can't push Cl⁻ out.",
+      "NaBr is soluble, and nothing reacts.",
+      "Nothing supplies the energy to split it."
+     ]
+    },
+    {
+     "id": "MB-06-21",
+     "type": "mcq",
+     "topic": "Ch 6: Activity series",
+     "stem": "Silver metal is dropped into hydrochloric acid. What happens?",
+     "options": [
+      "AgCl(s) and H₂(g) form",
+      "Ag dissolves; H₂ bubbles",
+      "Ag⁺ and Cl₂ form",
+      "Nothing: no reaction"
+     ],
+     "ans": 3,
+     "exp": "Ag is below H on the activity series: NR.",
+     "why": [
+      "Silver is below hydrogen, so it can't replace H.",
+      "Only metals above H do that.",
+      "Cl⁻ isn't oxidized here.",
       ""
      ]
     }
